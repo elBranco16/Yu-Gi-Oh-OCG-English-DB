@@ -415,12 +415,32 @@ def _parse_jsonl_text(text: str) -> list[dict[str, Any]]:
     return [json.loads(line) for line in text.splitlines() if line.strip()]
 
 
+# Owner convention: an empty TCG/dub name means the official name equals the current
+# ocg_name, so renaming a row must copy the old ocg_name into this column.
+TCG_BACKFILL_COLUMNS = {
+    "cards": "tcg_name",
+    "rush_cards": "tcg_name",
+    "gba_cards": "tcg_name",
+    "archetypes": "tcg_name",
+    "series": "tcg_name",
+    "characters": "tcg_dub_name",
+}
+
+
 def diff_dump_ids(
     dump_dir: Path = DUMP_DIR,
     base_ref: str = "HEAD",
     repo_root: Path = ROOT,
+    allow_null_tcg: set[str] | None = None,
 ) -> dict[str, Any]:
-    """Compare dump/*.jsonl primary keys in the working tree against a Git ref (default: HEAD)."""
+    """Compare dump/*.jsonl primary keys in the working tree against a Git ref (default: HEAD).
+
+    Also reports ``tcg_backfill_violations``: rows whose ``ocg_name`` changed while their
+    TCG/dub name column was empty before and is still empty (the old name was lost).
+    PKs in ``allow_null_tcg`` (as ``table:pk`` or bare ``pk``) are exempt.
+    """
+    allow = allow_null_tcg or set()
+    tcg_violations: list[dict[str, Any]] = []
     dump_abs = dump_dir.resolve()
     root_abs = repo_root.resolve()
     try:
@@ -481,6 +501,25 @@ def diff_dump_ids(
                     if before_map[k].get(col) != after_map[k].get(col)
                 )
                 modified.append({"id": k, "fields": changed_cols})
+                tcg_col = TCG_BACKFILL_COLUMNS.get(table)
+                b_row, a_row = before_map[k], after_map[k]
+                if (
+                    tcg_col
+                    and b_row.get("ocg_name") != a_row.get("ocg_name")
+                    and b_row.get(tcg_col) is None
+                    and a_row.get(tcg_col) is None
+                    and k not in allow
+                    and f"{table}:{k}" not in allow
+                ):
+                    tcg_violations.append(
+                        {
+                            "table": table,
+                            "id": k,
+                            "column": tcg_col,
+                            "old_ocg_name": b_row.get("ocg_name"),
+                            "new_ocg_name": a_row.get("ocg_name"),
+                        }
+                    )
 
         if added or modified or deleted:
             tables_out[table] = {
@@ -502,6 +541,7 @@ def diff_dump_ids(
             "deleted": total_deleted,
         },
         "tables": tables_out,
+        "tcg_backfill_violations": tcg_violations,
     }
 
 
@@ -1247,6 +1287,15 @@ def print_diff_ids(report: dict[str, Any], as_json: bool = False) -> None:
                 print(f"  modified ({', '.join(fields)}): {', '.join(ids)}")
         if info["deleted"]:
             print(f"  deleted : {', '.join(info['deleted'])}")
+    violations = report.get("tcg_backfill_violations") or []
+    if violations:
+        print(
+            f"\nTCG backfill violations: {len(violations)} renamed row(s) lost their implied "
+            "TCG name (empty TCG name = old ocg_name; set it to the old name, or pass "
+            "--allow-null-tcg for a verified OCG-only row):"
+        )
+        for v in violations:
+            print(f"  [{v['table']}] {v['id']}: {v['column']} should be {v['old_ocg_name']!r} (renamed to {v['new_ocg_name']!r})")
 
 
 def main() -> None:
@@ -1257,6 +1306,13 @@ def main() -> None:
     parser.add_argument("--force", action="store_true", help="[import] Overwrite --db even if it differs from dump/*.jsonl.")
     parser.add_argument("--base", default="HEAD", help="[diff-ids] Git ref to compare dump/*.jsonl against (default: HEAD).")
     parser.add_argument("--json", action="store_true", help="[diff-ids] Print machine-readable JSON output.")
+    parser.add_argument(
+        "--allow-null-tcg",
+        nargs="+",
+        default=[],
+        metavar="PK",
+        help="[diff-ids] Renamed rows (pk or table:pk) verified to have no TCG/dub release; exempt from the TCG backfill gate.",
+    )
     parser.add_argument("--dry-run", action="store_true", help="[check] Preview overriden_check changes without modifying dump/*.jsonl.")
     parser.add_argument("--skip-yugipedia", action="store_true", help="[check] Skip Yugipedia overriden_check pass and run offline validation only.")
     parser.add_argument("--sync-db", action="store_true", help="[check] Rebuild --db via import_db() if dump/*.jsonl was updated.")
@@ -1295,8 +1351,10 @@ def main() -> None:
     elif args.command == "import":
         import_db(args.db, dump_dir=args.dump_dir, force=args.force)
     elif args.command == "diff-ids":
-        report = diff_dump_ids(dump_dir=args.dump_dir, base_ref=args.base)
+        report = diff_dump_ids(dump_dir=args.dump_dir, base_ref=args.base, allow_null_tcg=set(args.allow_null_tcg))
         print_diff_ids(report, as_json=args.json)
+        if report["tcg_backfill_violations"]:
+            sys.exit(1)
     elif args.command == "check":
         check_dump(
             dump_dir=args.dump_dir,
