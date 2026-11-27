@@ -47,12 +47,13 @@ Authoritative log of baseline policy rulings and resolved batch precedents for `
   3. **Step 3 — Custom translation (protecting owner `9663984` creations):** Used when Steps 1–2 fail or collide (`Ore` → `Primal Ore`, `Deviritual` colliding with `ritua` → `Devilitual`, `Ai` → `Ai-`, `Weather` → `Clime`). Every Bucket A edit **and** every Bucket B option must have `0` collisions in `audit_archetypes.py --strict`.
   - **Bounded polish & anti-doubling:** Apply only the four bounded refinements in `translate-card-name` §2 (broken literalisms via Bucket B; real-word katakana etymology typos when OCG katakana itself is unclipped; intra-family compound spacing; and **generalized kanji + katakana same-word anti-doubling**, rendering the kanji half with an accurate synonym whenever paired with its exact katakana English equivalent, e.g. `竜`+`ドラゴン` → `Wyrm`+`Dragon`, `4077` `海月－ジェリーフィッシュ－` → `Sea Moon —Jellyfish—`). Respect the §5 **DO NOT TOUCH** guardrails.
 
-### DEC-006 — Display-Name Romanization (`ou`/`uu`/`oo` Hepburn on Cards/Archetypes/Series; Macronless on `characters.jsonl`)
-- **Date:** 2026-11-26 (v2)
+### DEC-006 — Display-Name Romanization (TCG Japanese Romanization First; `ou`/`uu`/`oo` Hepburn Otherwise; Macronless on `characters.jsonl`)
+- **Date:** 2026-11-26 (v2; amended 2026-11-27 by `DEC-017`)
 - **Status:** Active
 - **Scope:** `archetypes.jsonl`, `series.jsonl`, `cards.jsonl`, `rush_cards.jsonl`, `gba_cards.jsonl`, and `characters.jsonl`
 - **Ruling:**
-  - **Archetypes, Series, and Cards:** Render romanized Japanese words in Modified Hepburn **with explicit typed long vowels (no macrons)**, overriding Yugipedia and TCG whenever they dropped `u`/`o` or added unprompted hyphens: `おう` → `ou` (`Gouki`, `Houkai`, `Harukeshou`, `Ninpou`, `yousenjuu`), `おお` → `oo` (`Oookami`, `Koori`), `うう` → `uu` (`Ryuuge` overriding `Ryuge`/`Ryu-Ge`, `Juunishishi`, `Rokubushuu`), `えい` → `ei`, `いい` → `ii`, `ああ` → `aa`, `ええ` → `ee`; `n` before `b`/`m`/`p`, `n'` before vowels/`y`; `cch` before `ch`; `ぢ`/`づ` → `ji`/`zu`.
+  - **TCG-Already-Japanese Names (`DEC-017`):** When the official TCG name already keeps a Japanese word romanized (`Gouki`, `Ryu-Ge`, `Yosenju` [`yosenju`], `Bujin`, `Shiranui`, `Karakuri`, `Tenpai`, `Rikka`, `Mitsurugi`, `Mikanko`, `Mayakashi`, `Goyo`), **follow the official TCG romanization** (subject to smart case rules such as lowercase-initial `yosenju`).
+  - **Other Romanized Japanese on Archetypes, Series, and Cards:** When the TCG translated or replaced the Japanese word into English (`Cubic`, `Zoodiac`, `Ninjitsu Art`, `Dual Avatar`) and the OCG name uses romanized Japanese, render it in Modified Hepburn **with explicit typed long vowels (no macrons)**: `おう` → `ou` (`Houkai`, `Ninpou`, `Souten`), `おお` → `oo` (`Oookami`, `Koori`), `うう` → `uu` (`Juunishishi`), `えい` → `ei`, `いい` → `ii`, `ああ` → `aa`, `ええ` → `ee`; `n` before `b`/`m`/`p`, `n'` before vowels/`y`; `cch` before `ch`; `ぢ`/`づ` → `ji`/`zu`.
   - **`characters.jsonl` Only:** Keep macronless Modified Hepburn (`ou`/`oo` → `o`, `uu` → `u`, Given-Family order: `Yugi Muto`, `Chikuzen Oka`, `Asuka Tenjoin`, `Jun'ya Kakizoe`).
 
 ### DEC-007 — Normal Monster Prose Flavor Text Review Boundary
@@ -110,4 +111,32 @@ Authoritative log of baseline policy rulings and resolved batch precedents for `
 
 ## Batch Precedents (v2)
 
-*(Append newly settled `DEC-017+` rulings here as `REVIEW_QUEUE.md` sweeps are resolved.)*
+### DEC-017 — TCG-Romanized Japanese Names Follow Official TCG Romanization (Amends `DEC-006`)
+- **Date:** 2026-11-27
+- **Status:** Active
+- **Scope:** `archetypes.jsonl`, `series.jsonl`, `cards.jsonl`, `rush_cards.jsonl`, `gba_cards.jsonl`
+- **Ruling:** Whenever the official TCG name is already romanized Japanese (`ryuuge` → `Ryu-Ge`, `yousenjuu` → `yosenju`, `gouki` → `Gouki`), follow the official TCG romanization (preserving smart case rules such as lowercase-initial `yosenju`) rather than re-romanizing with `ou`/`uu`/`oo` Hepburn. Apply typed-long-vowel Hepburn (`ou`/`uu`/`oo`) only when the TCG replaced the Japanese term with English (`Houkai`, `Juunishishi`, `Ninpou`, `Souten`).
+
+### DEC-018 — Sole §4.5 Leading-Article Exemption: Three Egyptian Gods & Three Sacred Beasts
+- **Date:** 2026-11-27
+- **Status:** Active
+- **Scope:** `archetypes.jsonl`, `cards.jsonl`, `rush_cards.jsonl`, `gba_cards.jsonl`
+- **Ruling:** The Three Egyptian God cards (`三幻神`, notably `The Winged Divine Dragon of Ra` and its forms) and the Three Sacred Beast cards (`三幻魔`, `Three Mythic Demons` / `Uria`, `Hamon`, `Raviel`) are the **only** noun-phrase exceptions to the §4.5 headline zero-article rule (retaining leading `The` without katakana `ザ`). All other noun-phrase card and archetype names strip unprompted leading `The`/`A`/`An` (finite verb clauses remain exempt per §4.5).
+
+### DEC-019 — Stage 0a `archetypes.jsonl` Settlement Sweep (`615 / 615` Complete)
+- **Date:** 2026-11-27
+- **Status:** Active
+- **Scope:** `dump/archetypes.jsonl`, `dump/cards.jsonl`
+- **Ruling:** Completed full Stage 0a `archetypes.jsonl` review with `36` total owner-approved, `0`-collision archetype renames (`483` Master cards renamed + `563` `ocg_text` rows updated across two commits):
+  - **First sweep (`33` archetypes):** `genouryuu` → `Phantasmagoric Dragon`, `genseki` → `Primoredial`, `gensou` → `Fantasia`, `gensounootohime` → `Fantasia Princess`, `gouki` → `Gouki`, `gunkan` → `Suship`, `hakai` → `Hakai`, `hakaishin` → `Hakaishin`, `harukeshou` → `Vernalizer Fairy`, `houkai` → `Houkai`, `ikai` → `Ikai△`, `juunishishi` → `Juunishishi`, `kagerokubushuu` → `Shadow Six Warmen`, `rokubushuu` → `Six Warmen`, `kenran` → `Magnifistorm`, `kowakuma` → `Mesmerizing Maneater`, `nekurosu` → `Necloth`, `ninpou` → `Ninpou`, `rankuappumajikku` → `Rank-Up-Magic`, `rankudaunmajikku` → `Rank-Down-Magic`, `ryuuge` → `Ryu-Ge`, `seireijuu` → `Noble Spirit Beast`, `souten` → `Souten`, `takemitsu` → `Bamboo Sword`, `tenki` → `Weathery`, `densetsunokishi` → `Knight of Legend`, `ereki` → `Elek`, `genma` → `Mythic Demon`, `sangenma` → `Three Mythic Demons`, `jishakunosenshi` → `Lodestone Combatant`, `majutsushi` → `Spellcaster` (distinct from `魔法使い族` `Magician` in `terms.jsonl`), `surasshubasutaa` → `/Buster` (unspaced `/`), and `touki` → `Battle Tool`.
+  - **Conflict follow-up (`3` renames + `1` keep):** `rokubushiki` → `Six Warstyle` (avoiding `Six Warmen` overlap), `jemu` kept `Gem` (`0` FPs, avoiding `Counter Gem` FN), `keiyakusho` → `Covenant` (renaming non-member `15722` `Vouirescence of Covenant Light` → `Radiant Vouirescence`), and `retsuou` → `of Kings` (renaming `21215` → `Psalms of Kings`, avoiding `Flame Kings` / `Twin Kings` / `of the Kings` FPs).
+
+### DEC-020 — Stage 0b `series.jsonl` Settlement Sweep (`369 / 369` Complete)
+- **Date:** 2026-11-27
+- **Status:** Active
+- **Scope:** `dump/series.jsonl`, `dump/cards.jsonl`, `dump/rush_cards.jsonl`
+- **Ruling:** Completed full Stage 0b `series.jsonl` review with `22` owner-approved, `0`-collision series renames (`18` Master cards renamed + `33` Rush Duel cards renamed + `42` `ocg_text` rows updated across `cards` and `rush_cards`):
+  - **Stage 0a alignment & mythic symmetry (`4`):** `shinrokubushuu` → `True Six Warmen`, `tokinokuromajutsushi` → `Black Time Spellcaster`, `cataclysmic_charmer` → `Cataclysmic Spirit Charmer`, and `sangenshin` (`三幻神`) → `Three Mythic Gods` (paralleling `sangenma` = `Three Mythic Demons`).
+  - **Step 1 Yugipedia / redirects, Greek glyph, punctuation & Rush literal fidelity (`11`):** `arufabaan` → `α Burn`, `chouetsuryuu` → `Transcendrake`, `itookashihime` → `Delight Princess`, `jaken` → `Wicked Dog` (verified redirect), `pii` → `:P`, `ryuutoatorantisu` → `Atlantis, the Dragon City`, `shinkai` → `Deep Sea`, `tenmashin` → `Sky Demon God`, `youkaishoujo` → `Yokai Girl`, `keirai` → `Blessed Lightning`, and `kobito` → `Little Person`.
+  - **Broken literalism & §4.6 Standard Title Case (`7`):** `hissatsuwaza` → `Signature Move`, `matchikiru` → `Match Kill`, `aged_counterpart` → `Aged Counterpart`, `duel_winner` → `Duel Winner`, `player_killer_of_darkness_s_monsters` → `Player Killer of Darkness's Monsters`, `recolored_counterpart` → `Recolored Counterpart`, and `zexal_shout` → `ZEXAL Shout`.
+  - **Gaia family kept (`2`):** `kishigaia` stays `Knight Gaia` and `ryuukishigaia` stays `Dragon Knight Gaia`, aligning with locked Stage 0a archetype `ankokukishigaia` (`Dark Knight Gaia`).

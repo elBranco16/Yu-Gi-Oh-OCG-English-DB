@@ -2,7 +2,7 @@
 {"series_id": "aatsuenjeru", "ja_base": null, "ja_kana": "アーツエンジェル", "ocg_name": "Arts Angel", "tcg_name": "Art Angel"}
 {"series_id": "abisukaito", "ja_base": null, "ja_kana": "アビスカイト", "ocg_name": "Abysskite", "tcg_name": null}
 {"series_id": "abisureiyaa", "ja_base": null, "ja_kana": "アビスレイヤー", "ocg_name": "Abysslayer", "tcg_name": null}
-{"series_id": "aged_counterpart", "ja_base": null, "ja_kana": null, "ocg_name": "Aged counterpart", "tcg_name": null}
+{"series_id": "aged_counterpart", "ja_base": null, "ja_kana": null, "ocg_name": "Aged Counterpart", "tcg_name": "Aged counterpart"}
 {"series_id": "aizu_doragon", "ja_base": null, "ja_kana": "アイズ・ドラゴン", "ocg_name": "-Eyes Dragon", "tcg_name": null}
 {"series_id": "akuseruwandaa", "ja_base": null, "ja_kana": "アクセルワンダー", "ocg_name": "Accel Wonder", "tcg_name": null}
 {"series_id": "anazaa_baasu", "ja_base": null, "ja_kana": "アナザー・バース", "ocg_name": "Anotherverse", "tcg_name": null}
@@ -12,7 +12,7 @@
 {"series_id": "antiiku_gia_rush", "ja_base": "古代の機械", "ja_kana": "アンティーク・ギア", "ocg_name": "Antique Gear (Rush Duel series)", "tcg_name": "Ancient Gear (Rush Duel series)"}
 {"series_id": "aokimeno", "ja_base": "青き眼の", "ja_kana": "あおきめの", "ocg_name": "With Eyes of Blue", "tcg_name": null}
 {"series_id": "arubasunoryuu", "ja_base": "アルバスの竜", "ja_kana": "アルバスのりゅう", "ocg_name": "Albus Dragon", "tcg_name": "Albaz Dragon"}
-{"series_id": "arufabaan", "ja_base": "αバーン", "ja_kana": "アルファバーン", "ocg_name": "Alpha Burn", "tcg_name": null}
+{"series_id": "arufabaan", "ja_base": "αバーン", "ja_kana": "アルファバーン", "ocg_name": "α Burn", "tcg_name": "Alpha Burn"}
 {"series_id": "arutene", "ja_base": null, "ja_kana": "アルテネ", "ocg_name": "Arthenée", "tcg_name": null}
 {"series_id": "arutimetto_insekuto", "ja_base": null, "ja_kana": "アルティメット・インセクト", "ocg_name": "Ultimate Insect", "tcg_name": null}
 {"series_id": "attribute_booster", "ja_base": null, "ja_kana": null, "ocg_name": "Attribute Booster", "tcg_name": null}
@@ -33,10 +33,10 @@
 {"series_id": "burakku", "ja_base": "暗黒", "ja_kana": "ブラック", "ocg_name": "Black", "tcg_name": null}
 {"series_id": "burakku_majishan_rush", "ja_base": null, "ja_kana": "ブラック・マジシャン", "ocg_name": "Black Magician (Rush Duel series)", "tcg_name": "Dark Magician (Rush Duel series)"}
 {"series_id": "burasudesu", "ja_base": null, "ja_kana": "ブラスデス", "ocg_name": "Brassdes", "tcg_name": null}
-{"series_id": "cataclysmic_charmer", "ja_base": null, "ja_kana": null, "ocg_name": "Cataclysmic Charmer", "tcg_name": null}
+{"series_id": "cataclysmic_charmer", "ja_base": null, "ja_kana": null, "ocg_name": "Cataclysmic Spirit Charmer", "tcg_name": "Cataclysmic Charmer"}
 {"series_id": "chea", "ja_base": null, "ja_kana": "チェア", "ocg_name": "Chair", "tcg_name": null}
 {"series_id": "chemistry", "ja_base": null, "ja_kana": null, "ocg_name": "Chemistry", "tcg_name": null}
-{"series_id": "chouetsuryuu", "ja_base": "超越竜", "ja_kana": "ちょうえつりゅう", "ocg_name": "Transcendosaurus", "tcg_name": null}
+{"series_id": "chouetsuryuu", "ja_base": "超越竜", "ja_kana": "ちょうえつりゅう", "ocg_name": "Transcendrake", "tcg_name": "Transcendosaurus"}
 {"series_id": "choukyodai", "ja_base": "超巨大", "ja_kana": "ちょうきょだい", "ocg_name": "Supercolossal", "tcg_name": null}
 {"series_id": "choumadou", "ja_base": "超魔導", "ja_kana": "ちょうまどう", "ocg_name": "Super Spellcraft", "tcg_name": "Ultimate Magical"}
 {"series_id": "cosmic_synchro_monster", "ja_base": null, "ja_kana": null, "ocg_name": "Cosmic Synchro Monster", "tcg_name": null}
@@ -65,7 +65,7 @@
 {"series_id": "dorein", "ja_base": null, "ja_kana": "ドレイン", "ocg_name": "Drain", "tcg_name": null}
 {"series_id": "doriaado", "ja_base": null, "ja_kana": "ドリアード", "ocg_name": "Doriado", "tcg_name": null}
 {"series_id": "douseidoumeidoumei", "ja_base": "同姓同名同盟", "ja_kana": "どうせいどうめいどうめい", "ocg_name": "League of Uniform Nomenclature", "tcg_name": "Uniform Nomenclature"}
-{"series_id": "duel_winner", "ja_base": null, "ja_kana": null, "ocg_name": "Duel winner", "tcg_name": null}
+{"series_id": "duel_winner", "ja_base": null, "ja_kana": null, "ocg_name": "Duel Winner", "tcg_name": "Duel winner"}
 {"series_id": "dyueru_doragon", "ja_base": "決闘竜", "ja_kana": "デュエル・ドラゴン", "ocg_name": "Duel Dragon", "tcg_name": null}
 {"series_id": "eetuzi", "ja_base": "ＡｔｏＺ", "ja_kana": "エートゥズィ", "ocg_name": "A-to-Z", "tcg_name": null}
 {"series_id": "efudanosanjuushi", "ja_base": "絵札の三銃士", "ja_kana": "えふだのさんじゅうし", "ocg_name": "Three Musketeers of Face Cards", "tcg_name": null}
@@ -130,7 +130,7 @@
 {"series_id": "hikarinoougonhitsu", "ja_base": "光の黄金櫃", "ja_kana": "ひかりのおうごんひつ", "ocg_name": "Gold Chest of Light", "tcg_name": "Shining Sarcophagus"}
 {"series_id": "hikaritoyaminogishiki", "ja_base": "光と闇の儀式", "ja_kana": "ひかりとやみのぎしき", "ocg_name": "Light and Darkness Rite", "tcg_name": "Light and Darkness Ritual"}
 {"series_id": "himitsusousakan", "ja_base": "秘密捜査官", "ja_kana": "ひみつそうさかん", "ocg_name": "Secret Investigator", "tcg_name": "Agent"}
-{"series_id": "hissatsuwaza", "ja_base": "必殺技", "ja_kana": "ひっさつわざ", "ocg_name": "Sure-kill move", "tcg_name": "Signature move"}
+{"series_id": "hissatsuwaza", "ja_base": "必殺技", "ja_kana": "ひっさつわざ", "ocg_name": "Signature Move", "tcg_name": "Signature move"}
 {"series_id": "hitokuimushi", "ja_base": "人喰い虫", "ja_kana": "ひとくいムシ", "ocg_name": "Man-Eater Bug", "tcg_name": null}
 {"series_id": "hitsugi", "ja_base": "棺", "ja_kana": "ひつぎ", "ocg_name": "Sarcophagus", "tcg_name": null}
 {"series_id": "honoonokenshi", "ja_base": "炎の剣士", "ja_kana": "ほのおのけんし", "ocg_name": "Flame Swordsman", "tcg_name": null}
@@ -143,12 +143,12 @@
 {"series_id": "inumaron", "ja_base": "犬マロン", "ja_kana": "いぬマロン", "ocg_name": "Dog Marron", "tcg_name": null}
 {"series_id": "iruka", "ja_base": null, "ja_kana": "イルカ", "ocg_name": "Dolphin", "tcg_name": null}
 {"series_id": "itazura", "ja_base": null, "ja_kana": "いたずら", "ocg_name": "Mischief", "tcg_name": null}
-{"series_id": "itookashihime", "ja_base": null, "ja_kana": "いとをかしひめ", "ocg_name": "Itowokashi", "tcg_name": "Grace Princess"}
+{"series_id": "itookashihime", "ja_base": null, "ja_kana": "いとをかしひめ", "ocg_name": "Delight Princess", "tcg_name": "Grace Princess"}
 {"series_id": "itsu", "ja_base": null, "ja_kana": "イツ", "ocg_name": "Itsu", "tcg_name": null}
 {"series_id": "itsuwarinonanbaazu", "ja_base": "偽りのＮｏ．", "ja_kana": "いつわりのナンバーズ", "ocg_name": "Fake Numbers", "tcg_name": "Barian Number"}
 {"series_id": "jaaji", "ja_base": null, "ja_kana": "ジャージ", "ocg_name": "Jersey", "tcg_name": null}
 {"series_id": "jaiantokakumei", "ja_base": "ジャイアント革命", "ja_kana": "ジャイアントかくめい", "ocg_name": "Gi-ant Revolution", "tcg_name": null}
-{"series_id": "jaken", "ja_base": "邪犬", "ja_kana": "じゃけん", "ocg_name": "Mean Mutt", "tcg_name": null}
+{"series_id": "jaken", "ja_base": "邪犬", "ja_kana": "じゃけん", "ocg_name": "Wicked Dog", "tcg_name": "Mean Mutt"}
 {"series_id": "jamu", "ja_base": null, "ja_kana": "ジャム", "ocg_name": "JAM", "tcg_name": null}
 {"series_id": "jashin", "ja_base": "邪神", "ja_kana": "じゃしん", "ocg_name": "Wicked God", "tcg_name": null}
 {"series_id": "jibakukairei", "ja_base": "地縛戒隷", "ja_kana": "じばくかいれい", "ocg_name": "Earthbound Servant", "tcg_name": null}
@@ -169,7 +169,7 @@
 {"series_id": "kaosu_sorujaa_rush", "ja_base": null, "ja_kana": "カオス・ソルジャー", "ocg_name": "Chaos Soldier (Rush Duel series)", "tcg_name": "Black Luster Soldier (Rush Duel series)"}
 {"series_id": "kappa", "ja_base": "河童", "ja_kana": "かっぱ", "ocg_name": "Kappa", "tcg_name": null}
 {"series_id": "kashin", "ja_base": "家臣", "ja_kana": "かしん", "ocg_name": "Vassal", "tcg_name": null}
-{"series_id": "keirai", "ja_base": "恵雷", "ja_kana": "けいらい", "ocg_name": "Lightning Bringer", "tcg_name": null}
+{"series_id": "keirai", "ja_base": "恵雷", "ja_kana": "けいらい", "ocg_name": "Blessed Lightning", "tcg_name": "Lightning Bringer"}
 {"series_id": "kekkaizou", "ja_base": "結界像", "ja_kana": "けっかいぞう", "ocg_name": "Barrier Statue", "tcg_name": null}
 {"series_id": "ketsuki", "ja_base": "血鬼", "ja_kana": "けつき", "ocg_name": "Blooded Oni", "tcg_name": "Oni"}
 {"series_id": "kidou", "ja_base": "起動", "ja_kana": "きどう", "ocg_name": "Boot-Up", "tcg_name": null}
@@ -182,7 +182,7 @@
 {"series_id": "kingu_rekkusu", "ja_base": null, "ja_kana": "キング・レックス", "ocg_name": "King Rex", "tcg_name": null}
 {"series_id": "kingusu", "ja_base": null, "ja_kana": "キングス", "ocg_name": "King's", "tcg_name": null}
 {"series_id": "kishigaia", "ja_base": "騎士ガイア", "ja_kana": "きしガイア", "ocg_name": "Knight Gaia", "tcg_name": "Gaia Knight"}
-{"series_id": "kobito", "ja_base": "小人", "ja_kana": "こびと", "ocg_name": "Lilliputian", "tcg_name": null}
+{"series_id": "kobito", "ja_base": "小人", "ja_kana": "こびと", "ocg_name": "Little Person", "tcg_name": "Lilliputian"}
 {"series_id": "kokusetsu", "ja_base": "黒刹", "ja_kana": "こくせつ", "ocg_name": "Black Realm", "tcg_name": "Hollowed Grounds"}
 {"series_id": "kokuukai", "ja_base": "虚空海", "ja_kana": "こくうかい", "ocg_name": "Void Sea", "tcg_name": null}
 {"series_id": "konami_arcade_games", "ja_base": null, "ja_kana": null, "ocg_name": "Konami Arcade Games", "tcg_name": null}
@@ -211,7 +211,7 @@
 {"series_id": "martial_art_spirit", "ja_base": null, "ja_kana": null, "ocg_name": "Martial Art Spirit", "tcg_name": null}
 {"series_id": "mashou", "ja_base": "魔将", "ja_kana": "ましょう", "ocg_name": "Demon Commander", "tcg_name": "Three Rulers"}
 {"series_id": "masou", "ja_base": "魔装", "ja_kana": "まそう", "ocg_name": "Magic-Equip", "tcg_name": "Empower"}
-{"series_id": "matchikiru", "ja_base": null, "ja_kana": "マッチキル", "ocg_name": "Match kill", "tcg_name": "Match winner"}
+{"series_id": "matchikiru", "ja_base": null, "ja_kana": "マッチキル", "ocg_name": "Match Kill", "tcg_name": "Match winner"}
 {"series_id": "meiseki", "ja_base": "冥跡", "ja_kana": "めいせき", "ocg_name": "Monumenthes", "tcg_name": null}
 {"series_id": "metarion", "ja_base": null, "ja_kana": "メタリオン", "ocg_name": "Metarion", "tcg_name": null}
 {"series_id": "mirror_trap", "ja_base": null, "ja_kana": null, "ocg_name": "Mirror Trap", "tcg_name": null}
@@ -238,9 +238,9 @@
 {"series_id": "orokana", "ja_base": null, "ja_kana": "おろかな", "ocg_name": "Foolish", "tcg_name": null}
 {"series_id": "oukenoshinden", "ja_base": "王家の神殿", "ja_kana": "おうけのしんでん", "ocg_name": "Temple of the Royal Family", "tcg_name": "Temple of the Kings"}
 {"series_id": "oukyuu", "ja_base": "王宮", "ja_kana": "おうきゅう", "ocg_name": "Royal Palace", "tcg_name": "Royal"}
-{"series_id": "pii", "ja_base": "：Ｐ", "ja_kana": "：ピー", "ocg_name": "P", "tcg_name": null}
+{"series_id": "pii", "ja_base": "：Ｐ", "ja_kana": "：ピー", "ocg_name": ":P", "tcg_name": "P"}
 {"series_id": "piisu_gooremu", "ja_base": null, "ja_kana": "ピース・ゴーレム", "ocg_name": "Piece Golem", "tcg_name": null}
-{"series_id": "player_killer_of_darkness_s_monsters", "ja_base": null, "ja_kana": null, "ocg_name": "Player Killer of Darkness's monsters", "tcg_name": "PaniK's monsters"}
+{"series_id": "player_killer_of_darkness_s_monsters", "ja_base": null, "ja_kana": null, "ocg_name": "Player Killer of Darkness's Monsters", "tcg_name": "PaniK's monsters"}
 {"series_id": "poddo", "ja_base": null, "ja_kana": "ポッド", "ocg_name": "Pod", "tcg_name": "Jar"}
 {"series_id": "psychic_musician", "ja_base": null, "ja_kana": null, "ocg_name": "Psychic Musician", "tcg_name": null}
 {"series_id": "puraimu", "ja_base": null, "ja_kana": "プライム", "ocg_name": "Praime", "tcg_name": null}
@@ -261,7 +261,7 @@
 {"series_id": "ravu", "ja_base": null, "ja_kana": "ラヴ", "ocg_name": "Love", "tcg_name": "Lovely"}
 {"series_id": "rawanboukentai", "ja_base": "ラワン冒険隊", "ja_kana": "ラワンぼうけんたい", "ocg_name": "Lauan Adventurers", "tcg_name": null}
 {"series_id": "reametaru", "ja_base": null, "ja_kana": "レアメタル", "ocg_name": "Raremetal", "tcg_name": "Robo"}
-{"series_id": "recolored_counterpart", "ja_base": null, "ja_kana": null, "ocg_name": "Recolored counterpart", "tcg_name": null}
+{"series_id": "recolored_counterpart", "ja_base": null, "ja_kana": null, "ocg_name": "Recolored Counterpart", "tcg_name": "Recolored counterpart"}
 {"series_id": "reidaazu", "ja_base": null, "ja_kana": "レイダーズ", "ocg_name": "Raider's", "tcg_name": null}
 {"series_id": "reijutsu", "ja_base": "霊術", "ja_kana": "れいじゅつ", "ocg_name": "Spirit Art", "tcg_name": "Spiritual Art"}
 {"series_id": "rejendo", "ja_base": null, "ja_kana": "レジェンド", "ocg_name": "Legend", "tcg_name": null}
@@ -275,7 +275,7 @@
 {"series_id": "rosutoriimu", "ja_base": "雲海竜", "ja_kana": "ロストリーム", "ocg_name": "Lostream", "tcg_name": null}
 {"series_id": "ryuukishigaia", "ja_base": "竜騎士ガイア", "ja_kana": "りゅうきしガイア", "ocg_name": "Dragon Knight Gaia", "tcg_name": "Gaia the Dragon Champion"}
 {"series_id": "ryuunoninja", "ja_base": "竜の忍者", "ja_kana": "りゅうのにんじゃ", "ocg_name": "Dragon Ninja", "tcg_name": null}
-{"series_id": "ryuutoatorantisu", "ja_base": "竜都アトランティス", "ja_kana": "りゅうとアトランティス", "ocg_name": "Dragon City Atlantis", "tcg_name": "Atlantis, City of the Sea Dragon"}
+{"series_id": "ryuutoatorantisu", "ja_base": "竜都アトランティス", "ja_kana": "りゅうとアトランティス", "ocg_name": "Atlantis, the Dragon City", "tcg_name": "Atlantis, City of the Sea Dragon"}
 {"series_id": "saibaa_doragon_rush", "ja_base": null, "ja_kana": "サイバー・ドラゴン", "ocg_name": "Cyber Dragon (Rush Duel series)", "tcg_name": null}
 {"series_id": "saibaa_gaaru", "ja_base": null, "ja_kana": "サイバー・ガール", "ocg_name": "Cyber Girl", "tcg_name": null}
 {"series_id": "saibaasupaisu", "ja_base": null, "ja_kana": "サイバースパイス", "ocg_name": "Cybersepice", "tcg_name": null}
@@ -284,7 +284,7 @@
 {"series_id": "sandaa", "ja_base": null, "ja_kana": "サンダー", "ocg_name": "Thunder", "tcg_name": "Hunder"}
 {"series_id": "sandaa_boruto", "ja_base": null, "ja_kana": "サンダー・ボルト", "ocg_name": "Thunder Bolt", "tcg_name": "Raigeki"}
 {"series_id": "sandaabiito", "ja_base": null, "ja_kana": "サンダービート", "ocg_name": "Thunderbeat", "tcg_name": "Thunderbeetle"}
-{"series_id": "sangenshin", "ja_base": "三幻神", "ja_kana": "さんげんしん", "ocg_name": "Three Illusory Gods", "tcg_name": "Egyptian God"}
+{"series_id": "sangenshin", "ja_base": "三幻神", "ja_kana": "さんげんしん", "ocg_name": "Three Mythic Gods", "tcg_name": "Egyptian God"}
 {"series_id": "sauzando_niidoru", "ja_base": "針千本", "ja_kana": "サウザンド・ニードル", "ocg_name": "Thousand Needles", "tcg_name": null}
 {"series_id": "sebunsuroodo", "ja_base": null, "ja_kana": "セブンスロード", "ocg_name": "Sevens Road", "tcg_name": null}
 {"series_id": "sei", "ja_base": "星", "ja_kana": "せい", "ocg_name": "Star", "tcg_name": null}
@@ -301,9 +301,9 @@
 {"series_id": "shimeisha", "ja_base": "指名者", "ja_kana": "しめいしゃ", "ocg_name": "Designator", "tcg_name": null}
 {"series_id": "shin", "ja_base": "神", "ja_kana": "シン", "ocg_name": "God", "tcg_name": "Entity"}
 {"series_id": "shinka", "ja_base": "進化", "ja_kana": "しんか", "ocg_name": "Evolution", "tcg_name": "Evo-"}
-{"series_id": "shinkai", "ja_base": "深海", "ja_kana": "しんかい", "ocg_name": "Deep-Sea", "tcg_name": "Deep Sea"}
+{"series_id": "shinkai", "ja_base": "深海", "ja_kana": "しんかい", "ocg_name": "Deep Sea", "tcg_name": null}
 {"series_id": "shinkasurunanbaazu", "ja_base": "進化するＮｏ．", "ja_kana": "しんかするナンバーズ", "ocg_name": "Evolving Numbers", "tcg_name": null}
-{"series_id": "shinrokubushuu", "ja_base": "真六武衆", "ja_kana": "しんろくぶしゅう", "ocg_name": "True Rokubushu", "tcg_name": "Legendary Six Samurai"}
+{"series_id": "shinrokubushuu", "ja_base": "真六武衆", "ja_kana": "しんろくぶしゅう", "ocg_name": "True Six Warmen", "tcg_name": "Legendary Six Samurai"}
 {"series_id": "shinryuu", "ja_base": "神竜", "ja_kana": "しんりゅう", "ocg_name": "Divine Dragon", "tcg_name": null}
 {"series_id": "shokubutsuhime", "ja_base": "植物姫", "ja_kana": "しょくぶつひめ", "ocg_name": "Plant Princess", "tcg_name": null}
 {"series_id": "shoukanseigen", "ja_base": "召喚制限", "ja_kana": "しょうかんせいげん", "ocg_name": "Summon Restriction", "tcg_name": null}
@@ -329,12 +329,12 @@
 {"series_id": "tei_rush", "ja_base": "帝", "ja_kana": "てい", "ocg_name": "Emperor (Rush Duel series)", "tcg_name": "Monarch (Rush Duel series)"}
 {"series_id": "tenka", "ja_base": "天禍", "ja_kana": "てんか", "ocg_name": "Cataclysm", "tcg_name": "Cataclysmic"}
 {"series_id": "tenkuunoseiiki", "ja_base": "天空の聖域", "ja_kana": "てんくうのせいいき", "ocg_name": "Sanctuary in the Sky", "tcg_name": "The Sanctuary in the Sky"}
-{"series_id": "tenmashin", "ja_base": "天魔神", "ja_kana": "てんましん", "ocg_name": "Sky Devil", "tcg_name": "Sky Scourge"}
+{"series_id": "tenmashin", "ja_base": "天魔神", "ja_kana": "てんましん", "ocg_name": "Sky Demon God", "tcg_name": "Sky Scourge"}
 {"series_id": "tenno", "ja_base": "天の", "ja_kana": "てんの", "ocg_name": "Heavenly", "tcg_name": null}
 {"series_id": "tenryuu", "ja_base": "纏竜", "ja_kana": "てんりゅう", "ocg_name": "Clad Dragon", "tcg_name": null}
 {"series_id": "timaiosu", "ja_base": null, "ja_kana": "ティマイオス", "ocg_name": "Timaeus", "tcg_name": null}
 {"series_id": "token_celebration", "ja_base": null, "ja_kana": null, "ocg_name": "Token Celebration", "tcg_name": null}
-{"series_id": "tokinokuromajutsushi", "ja_base": "時の黒魔術師", "ja_kana": "ときのくろまじゅつし", "ocg_name": "Black Time Arcanist", "tcg_name": "Dark Time Wizard"}
+{"series_id": "tokinokuromajutsushi", "ja_base": "時の黒魔術師", "ja_kana": "ときのくろまじゅつし", "ocg_name": "Black Time Spellcaster", "tcg_name": "Dark Time Wizard"}
 {"series_id": "tomato", "ja_base": null, "ja_kana": "トマト", "ocg_name": "Tomato", "tcg_name": null}
 {"series_id": "toranzamu", "ja_base": null, "ja_kana": "トランザム", "ocg_name": "Transamu", "tcg_name": "Transam"}
 {"series_id": "torappumonsutaa", "ja_base": "罠モンスター", "ja_kana": "トラップモンスター", "ocg_name": "Trap Monster", "tcg_name": null}
@@ -356,7 +356,7 @@
 {"series_id": "youheibutai", "ja_base": "傭兵部隊", "ja_kana": "ようへいぶたい", "ocg_name": "Mercenary Force", "tcg_name": "Force"}
 {"series_id": "youkai_wooly", "ja_base": "羊界", "ja_kana": "ようかい", "ocg_name": "Sheep World", "tcg_name": "Wooly Wonderland"}
 {"series_id": "youkai_yokai", "ja_base": "妖怪", "ja_kana": "ようかい", "ocg_name": "Yokai", "tcg_name": null}
-{"series_id": "youkaishoujo", "ja_base": "妖怪少女", "ja_kana": "ようかいしょうじょ", "ocg_name": "Yo-kai Girl", "tcg_name": null}
+{"series_id": "youkaishoujo", "ja_base": "妖怪少女", "ja_kana": "ようかいしょうじょ", "ocg_name": "Yokai Girl", "tcg_name": "Yo-kai Girl"}
 {"series_id": "yuugoujuinseibutsu", "ja_base": "融合呪印生物", "ja_kana": "ゆうごうじゅいんせいぶつ", "ocg_name": "Fusion Seal Organism", "tcg_name": "Hex-Sealed Fusion"}
 {"series_id": "yuugunki", "ja_base": "湧軍機", "ja_kana": "ゆうぐんき", "ocg_name": "Molten Martial Machine", "tcg_name": null}
 {"series_id": "yuusha", "ja_base": "勇者", "ja_kana": "ゆうしゃ", "ocg_name": "Hero", "tcg_name": "Adventurer"}
@@ -364,6 +364,6 @@
 {"series_id": "zamurai", "ja_base": "侍", "ja_kana": "ざむらい", "ocg_name": "Samurai", "tcg_name": "Sasuke Samurai"}
 {"series_id": "zera_rush", "ja_base": null, "ja_kana": "ゼラ", "ocg_name": "Zera", "tcg_name": null}
 {"series_id": "zetsuboukyouma", "ja_base": "絶望狂魔", "ja_kana": "ぜつぼうきょうま", "ocg_name": "Mad Demon of Despair", "tcg_name": "Mad Fiend of Despair"}
-{"series_id": "zexal_shout", "ja_base": null, "ja_kana": null, "ocg_name": "ZEXAL shout", "tcg_name": null}
+{"series_id": "zexal_shout", "ja_base": null, "ja_kana": null, "ocg_name": "ZEXAL Shout", "tcg_name": "ZEXAL shout"}
 {"series_id": "zokuseinokishi", "ja_base": "属性の騎士", "ja_kana": "ぞくせいのきし", "ocg_name": "Attribute Knight", "tcg_name": null}
 {"series_id": "zokuseinoseirei", "ja_base": "属性の精霊", "ja_kana": "ぞくせいのせいれい", "ocg_name": "Attribute Spirit", "tcg_name": null}

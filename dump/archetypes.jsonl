@@ -81,7 +81,7 @@
 {"archetype_id": "denchimen", "ja_base": "電池メン", "ja_kana": "でんちメン", "ocg_name": "Batteryman", "tcg_name": null}
 {"archetype_id": "dennoukai", "ja_base": "電脳堺", "ja_kana": "でんのうかい", "ocg_name": "Virtual World", "tcg_name": null}
 {"archetype_id": "dennoukaimon", "ja_base": "電脳堺門", "ja_kana": "でんのうかいもん", "ocg_name": "Virtual World Gate", "tcg_name": null}
-{"archetype_id": "densetsunokishi", "ja_base": "伝説の騎士", "ja_kana": "でんせつのきし", "ocg_name": "Legendary Knight", "tcg_name": null}
+{"archetype_id": "densetsunokishi", "ja_base": "伝説の騎士", "ja_kana": "でんせつのきし", "ocg_name": "Knight of Legend", "tcg_name": "Legendary Knight"}
 {"archetype_id": "densetsunoryuu", "ja_base": "伝説の竜", "ja_kana": "でんせつのりゅう", "ocg_name": "Dragon of Legend", "tcg_name": "Legendary Dragon"}
 {"archetype_id": "desupia", "ja_base": null, "ja_kana": "デスピア", "ocg_name": "Despia", "tcg_name": null}
 {"archetype_id": "desuteniihiiroo", "ja_base": "Ｄ－ＨＥＲＯ", "ja_kana": "デステニーヒーロー", "ocg_name": "Destiny HERO", "tcg_name": null}
@@ -125,7 +125,7 @@
 {"archetype_id": "enseikishi", "ja_base": "焔聖騎士", "ja_kana": "えんせいきし", "ocg_name": "Flame Holy Champion", "tcg_name": "Infernoble Knight"}
 {"archetype_id": "entameiji", "ja_base": "Ｅｍ", "ja_kana": "エンタメイジ", "ocg_name": "Entermage", "tcg_name": "Performage"}
 {"archetype_id": "entameito", "ja_base": "ＥＭ", "ja_kana": "エンタメイト", "ocg_name": "Entermate", "tcg_name": "Performapal"}
-{"archetype_id": "ereki", "ja_base": null, "ja_kana": "エレキ", "ocg_name": "Eleck", "tcg_name": "Watt"}
+{"archetype_id": "ereki", "ja_base": null, "ja_kana": "エレキ", "ocg_name": "Elek", "tcg_name": "Watt"}
 {"archetype_id": "erementaruhiiroo", "ja_base": "Ｅ・ＨＥＲＯ", "ja_kana": "エレメンタルヒーロー", "ocg_name": "Elemental HERO", "tcg_name": null}
 {"archetype_id": "erementoseibaa", "ja_base": null, "ja_kana": "エレメントセイバー", "ocg_name": "Elementsaber", "tcg_name": null}
 {"archetype_id": "erudorikushiru", "ja_base": null, "ja_kana": "エルドリクシル", "ocg_name": "Eldlixir", "tcg_name": null}
@@ -163,11 +163,11 @@
 {"archetype_id": "genchounoshikyaku", "ja_base": "幻蝶の刺客", "ja_kana": "げんちょうのしきゃく", "ocg_name": "Mirage Butterfly Assassin", "tcg_name": "Butterspy"}
 {"archetype_id": "genjuu", "ja_base": "幻獣", "ja_kana": "げんじゅう", "ocg_name": "Mythical Beast", "tcg_name": "Phantom Beast"}
 {"archetype_id": "genjuuki", "ja_base": "幻獣機", "ja_kana": "げんじゅうき", "ocg_name": "Mythical Beast Machine", "tcg_name": "Mecha Phantom Beast"}
-{"archetype_id": "genma", "ja_base": "幻魔", "ja_kana": "げんま", "ocg_name": "Phantasmal Demon", "tcg_name": "Phantasm"}
-{"archetype_id": "genouryuu", "ja_base": "幻煌龍", "ja_kana": "げんおうりゅう", "ocg_name": "Phantasm Dragon", "tcg_name": "Phantasm Spiral"}
-{"archetype_id": "genseki", "ja_base": "原石", "ja_kana": "げんせき", "ocg_name": "Primal Ore", "tcg_name": "Primite"}
-{"archetype_id": "gensou", "ja_base": "幻奏", "ja_kana": "げんそう", "ocg_name": "Melodious", "tcg_name": null}
-{"archetype_id": "gensounootohime", "ja_base": "幻奏の音姫", "ja_kana": "げんそうのおとひめ", "ocg_name": "Melodious Princess", "tcg_name": "Melodious Maestra"}
+{"archetype_id": "genma", "ja_base": "幻魔", "ja_kana": "げんま", "ocg_name": "Mythic Demon", "tcg_name": "Phantasm"}
+{"archetype_id": "genouryuu", "ja_base": "幻煌龍", "ja_kana": "げんおうりゅう", "ocg_name": "Phantasmagoric Dragon", "tcg_name": "Phantasm Spiral"}
+{"archetype_id": "genseki", "ja_base": "原石", "ja_kana": "げんせき", "ocg_name": "Primoredial", "tcg_name": "Primite"}
+{"archetype_id": "gensou", "ja_base": "幻奏", "ja_kana": "げんそう", "ocg_name": "Fantasia", "tcg_name": "Melodious"}
+{"archetype_id": "gensounootohime", "ja_base": "幻奏の音姫", "ja_kana": "げんそうのおとひめ", "ocg_name": "Fantasia Princess", "tcg_name": "Melodious Maestra"}
 {"archetype_id": "giagia", "ja_base": null, "ja_kana": "ギアギア", "ocg_name": "Geargia", "tcg_name": null}
 {"archetype_id": "giagiaano", "ja_base": null, "ja_kana": "ギアギアーノ", "ocg_name": "Geargiano", "tcg_name": null}
 {"archetype_id": "gimikku_papetto", "ja_base": null, "ja_kana": "ギミック・パペット", "ocg_name": "Gimmick Puppet", "tcg_name": null}
@@ -179,8 +179,8 @@
 {"archetype_id": "goorudo_puraido", "ja_base": "ＧＰ", "ja_kana": "ゴールド・プライド", "ocg_name": "Gold Pride", "tcg_name": null}
 {"archetype_id": "goosutorikku", "ja_base": null, "ja_kana": "ゴーストリック", "ocg_name": "Ghostrick", "tcg_name": null}
 {"archetype_id": "gootisu", "ja_base": null, "ja_kana": "ゴーティス", "ocg_name": "Ghotis", "tcg_name": "Ghoti"}
-{"archetype_id": "gouki", "ja_base": "剛鬼", "ja_kana": "ごうき", "ocg_name": "Goki", "tcg_name": "Gouki"}
-{"archetype_id": "gunkan", "ja_base": "軍貫", "ja_kana": "ぐんかん", "ocg_name": "Gunkan", "tcg_name": null}
+{"archetype_id": "gouki", "ja_base": "剛鬼", "ja_kana": "ごうき", "ocg_name": "Gouki", "tcg_name": null}
+{"archetype_id": "gunkan", "ja_base": "軍貫", "ja_kana": "ぐんかん", "ocg_name": "Suship", "tcg_name": "Gunkan"}
 {"archetype_id": "guradiaru", "ja_base": null, "ja_kana": "グラディアル", "ocg_name": "Gladial", "tcg_name": "Gladiator"}
 {"archetype_id": "guradiarubiisuto", "ja_base": "剣闘獣", "ja_kana": "グラディアルビースト", "ocg_name": "Gladial Beast", "tcg_name": "Gladiator Beast"}
 {"archetype_id": "gurandoremikoodo", "ja_base": null, "ja_kana": "グランドレミコード", "ocg_name": "GranDoremichord", "tcg_name": "GranSolfachord"}
@@ -191,15 +191,15 @@
 {"archetype_id": "haapii", "ja_base": null, "ja_kana": "ハーピィ", "ocg_name": "Harpy", "tcg_name": "Harpie"}
 {"archetype_id": "haapii_redi", "ja_base": null, "ja_kana": "ハーピィ・レディ", "ocg_name": "Harpy Lady", "tcg_name": "Harpie Lady"}
 {"archetype_id": "haato", "ja_base": null, "ja_kana": "ハート", "ocg_name": "heart", "tcg_name": "Heart"}
-{"archetype_id": "hakai", "ja_base": "破械", "ja_kana": "はかい", "ocg_name": "Unchained", "tcg_name": null}
+{"archetype_id": "hakai", "ja_base": "破械", "ja_kana": "はかい", "ocg_name": "Hakai", "tcg_name": "Unchained"}
 {"archetype_id": "hakaiken", "ja_base": "破壊剣", "ja_kana": "はかいけん", "ocg_name": "Destruction Sword", "tcg_name": null}
-{"archetype_id": "hakaishin", "ja_base": "破械神", "ja_kana": "はかいしん", "ocg_name": "Unchained God", "tcg_name": "Unchained Soul"}
+{"archetype_id": "hakaishin", "ja_base": "破械神", "ja_kana": "はかいしん", "ocg_name": "Hakaishin", "tcg_name": "Unchained Soul"}
 {"archetype_id": "hakamori", "ja_base": "墓守", "ja_kana": "はかもり", "ocg_name": "Gravekeeper", "tcg_name": "Gravekeeper's"}
 {"archetype_id": "hakua", "ja_base": "白鴉", "ja_kana": "はくあ", "ocg_name": "White Crow", "tcg_name": "Winter Raven"}
 {"archetype_id": "hanekuriboo", "ja_base": null, "ja_kana": "ハネクリボー", "ocg_name": "Winged Kuriboh", "tcg_name": null}
 {"archetype_id": "haoukenryuu", "ja_base": "覇王眷竜", "ja_kana": "はおうけんりゅう", "ocg_name": "Supreme King Servant Dragon", "tcg_name": "Supreme King Dragon"}
 {"archetype_id": "haoumon", "ja_base": "覇王門", "ja_kana": "はおうもん", "ocg_name": "Supreme King Gate", "tcg_name": null}
-{"archetype_id": "harukeshou", "ja_base": "春化精", "ja_kana": "はるけしょう", "ocg_name": "Harukesho", "tcg_name": "Vernusylph"}
+{"archetype_id": "harukeshou", "ja_base": "春化精", "ja_kana": "はるけしょう", "ocg_name": "Vernalizer Fairy", "tcg_name": "Vernusylph"}
 {"archetype_id": "hebii_metaru", "ja_base": null, "ja_kana": "ヘビー・メタル", "ocg_name": "Heavy Metal", "tcg_name": null}
 {"archetype_id": "heizu", "ja_base": null, "ja_kana": "ヘイズ", "ocg_name": "Haze", "tcg_name": "Hazy"}
 {"archetype_id": "heizubiisuto", "ja_base": "陽炎獣", "ja_kana": "ヘイズビースト", "ocg_name": "Haze Beast", "tcg_name": "Hazy Flame"}
@@ -218,7 +218,7 @@
 {"archetype_id": "horusunokokuenryuu", "ja_base": "ホルスの黒炎竜", "ja_kana": "ホルスのこくえんりゅう", "ocg_name": "Horus the Black Flame Dragon", "tcg_name": null}
 {"archetype_id": "hougyoku", "ja_base": "宝玉", "ja_kana": "ほうぎょく", "ocg_name": "Jewel", "tcg_name": "Crystal"}
 {"archetype_id": "hougyokujuu", "ja_base": "宝玉獣", "ja_kana": "ほうぎょくじゅう", "ocg_name": "Jewel Beast", "tcg_name": "Crystal Beast"}
-{"archetype_id": "houkai", "ja_base": "方界", "ja_kana": "ほうかい", "ocg_name": "Direction World", "tcg_name": "Cubic"}
+{"archetype_id": "houkai", "ja_base": "方界", "ja_kana": "ほうかい", "ocg_name": "Houkai", "tcg_name": "Cubic"}
 {"archetype_id": "howaito_oora", "ja_base": null, "ja_kana": "ホワイト・オーラ", "ocg_name": "White Aura", "tcg_name": null}
 {"archetype_id": "howaitonaitsu_knight", "ja_base": null, "ja_kana": "ホワイトナイツ", "ocg_name": "White Knights", "tcg_name": "White Knight"}
 {"archetype_id": "howaitonaitsu_night", "ja_base": null, "ja_kana": "ホワイトナイツ", "ocg_name": "White Nights", "tcg_name": "White Night"}
@@ -230,7 +230,7 @@
 {"archetype_id": "igunaito", "ja_base": null, "ja_kana": "イグナイト", "ocg_name": "Igknight", "tcg_name": null}
 {"archetype_id": "iibiruhiiroo", "ja_base": "Ｅ－ＨＥＲＯ", "ja_kana": "イービルヒーロー", "ocg_name": "Evil HERO", "tcg_name": null}
 {"archetype_id": "iisaruwepon", "ja_base": null, "ja_kana": "イーサルウェポン", "ocg_name": "Etherweapon", "tcg_name": "Aether"}
-{"archetype_id": "ikai", "ja_base": "異解△", "ja_kana": "イカイ", "ocg_name": "Ikai", "tcg_name": "Trirealm Rift"}
+{"archetype_id": "ikai", "ja_base": "異解△", "ja_kana": "イカイ", "ocg_name": "Ikai△", "tcg_name": "Trirealm Rift"}
 {"archetype_id": "inferuniti", "ja_base": null, "ja_kana": "インフェルニティ", "ocg_name": "Infernity", "tcg_name": null}
 {"archetype_id": "inferunoido", "ja_base": null, "ja_kana": "インフェルノイド", "ocg_name": "Infernoid", "tcg_name": null}
 {"archetype_id": "infiniti", "ja_base": "∞", "ja_kana": "インフィニティ", "ocg_name": "∞", "tcg_name": null}
@@ -248,13 +248,13 @@
 {"archetype_id": "jiigooremu", "ja_base": "Ｇゴーレム", "ja_kana": "ジーゴーレム", "ocg_name": "G Golem", "tcg_name": null}
 {"archetype_id": "jikaishin", "ja_base": "時械神", "ja_kana": "じかいしん", "ocg_name": "Time Machine God", "tcg_name": "Timelord"}
 {"archetype_id": "jinzouningen", "ja_base": "人造人間", "ja_kana": "じんぞうにんげん", "ocg_name": "Artificial Human", "tcg_name": "Jinzo"}
-{"archetype_id": "jishakunosenshi", "ja_base": "磁石の戦士", "ja_kana": "じしゃくのせんし", "ocg_name": "Lodestone Soldier", "tcg_name": "Magna Warrior"}
+{"archetype_id": "jishakunosenshi", "ja_base": "磁石の戦士", "ja_kana": "じしゃくのせんし", "ocg_name": "Lodestone Combatant", "tcg_name": "Magna Warrior"}
 {"archetype_id": "jugan", "ja_base": "呪眼", "ja_kana": "じゅがん", "ocg_name": "Cursed Eye", "tcg_name": "Evil Eye"}
 {"archetype_id": "jurakku", "ja_base": null, "ja_kana": "ジュラック", "ocg_name": "Jurrac", "tcg_name": null}
-{"archetype_id": "juunishishi", "ja_base": "十二獣", "ja_kana": "じゅうにしし", "ocg_name": "Junishishi", "tcg_name": "Zoodiac"}
+{"archetype_id": "juunishishi", "ja_base": "十二獣", "ja_kana": "じゅうにしし", "ocg_name": "Juunishishi", "tcg_name": "Zoodiac"}
 {"archetype_id": "juushi", "ja_base": "銃士", "ja_kana": "じゅうし", "ocg_name": "Musketeer", "tcg_name": "Skyblaster"}
 {"archetype_id": "kaadian", "ja_base": "花札衛", "ja_kana": "カーディアン", "ocg_name": "Cardian", "tcg_name": "Flower Cardian"}
-{"archetype_id": "kagerokubushuu", "ja_base": "影六武衆", "ja_kana": "かげろくぶしゅう", "ocg_name": "Shadow Rokubushu", "tcg_name": "Secret Six Samurai"}
+{"archetype_id": "kagerokubushuu", "ja_base": "影六武衆", "ja_kana": "かげろくぶしゅう", "ocg_name": "Shadow Six Warmen", "tcg_name": "Secret Six Samurai"}
 {"archetype_id": "kagoujuu", "ja_base": "化合獣", "ja_kana": "かごうじゅう", "ocg_name": "Chemical Beast", "tcg_name": "Chemicritter"}
 {"archetype_id": "kaijuu", "ja_base": "壊獣", "ja_kana": "かいじゅう", "ocg_name": "Kaiju", "tcg_name": null}
 {"archetype_id": "kaimetsu", "ja_base": "灰滅", "ja_kana": "かいめつ", "ocg_name": "Ashened", "tcg_name": null}
@@ -271,8 +271,8 @@
 {"archetype_id": "kaseki", "ja_base": "化石", "ja_kana": "かせき", "ocg_name": "Petrifaction", "tcg_name": "Fossil"}
 {"archetype_id": "kauntaa", "ja_base": null, "ja_kana": "カウンター", "ocg_name": "counter", "tcg_name": "Counter"}
 {"archetype_id": "keenain", "ja_base": "Ｋ９", "ja_kana": "ケーナイン", "ocg_name": "K9", "tcg_name": null}
-{"archetype_id": "keiyakusho", "ja_base": "契約書", "ja_kana": "けいやくしょ", "ocg_name": "Contract Document", "tcg_name": "Dark Contract"}
-{"archetype_id": "kenran", "ja_base": "絢嵐", "ja_kana": "けんらん", "ocg_name": "Radiant Typhoon", "tcg_name": null}
+{"archetype_id": "keiyakusho", "ja_base": "契約書", "ja_kana": "けいやくしょ", "ocg_name": "Covenant", "tcg_name": "Dark Contract"}
+{"archetype_id": "kenran", "ja_base": "絢嵐", "ja_kana": "けんらん", "ocg_name": "Magnifistorm", "tcg_name": "Radiant Typhoon"}
 {"archetype_id": "kibououhoopu", "ja_base": "希望皇ホープ", "ja_kana": "きぼうおうホープ", "ocg_name": "King of Wishes, Hope", "tcg_name": "Utopia"}
 {"archetype_id": "kikai", "ja_base": "機塊", "ja_kana": "きかい", "ocg_name": "Appliancer", "tcg_name": null}
 {"archetype_id": "kikaitenshi", "ja_base": "機械天使", "ja_kana": "きかいてんし", "ocg_name": "Machine Angel", "tcg_name": null}
@@ -289,7 +289,7 @@
 {"archetype_id": "koodo_tookaa", "ja_base": null, "ja_kana": "コード・トーカー", "ocg_name": "code Talker", "tcg_name": "Code Talker"}
 {"archetype_id": "koodobureikaa", "ja_base": null, "ja_kana": "コードブレイカー", "ocg_name": "Codebreaker", "tcg_name": null}
 {"archetype_id": "koshin", "ja_base": "古神", "ja_kana": "コシン", "ocg_name": "Old God", "tcg_name": "Old Entity"}
-{"archetype_id": "kowakuma", "ja_base": "蟲惑魔", "ja_kana": "こわくま", "ocg_name": "Kowakuma", "tcg_name": "Traptrix"}
+{"archetype_id": "kowakuma", "ja_base": "蟲惑魔", "ja_kana": "こわくま", "ocg_name": "Mesmerizing Maneater", "tcg_name": "Traptrix"}
 {"archetype_id": "kozumo", "ja_base": "Ｋｏｚｍｏ", "ja_kana": "コズモ", "ocg_name": "Kozmo", "tcg_name": null}
 {"archetype_id": "kuraudian", "ja_base": "雲魔物", "ja_kana": "クラウディアン", "ocg_name": "Cloudian", "tcg_name": null}
 {"archetype_id": "kuraun_kuran", "ja_base": "道化の一座", "ja_kana": "クラウン・クラン", "ocg_name": "Clown Clan", "tcg_name": "Clown Crew"}
@@ -326,7 +326,7 @@
 {"archetype_id": "majikkubiisuto", "ja_base": "魔導獣", "ja_kana": "マジックビースト", "ocg_name": "Magic Beast", "tcg_name": "Mythical Beast"}
 {"archetype_id": "majin", "ja_base": "魔人", "ja_kana": "まじん", "ocg_name": "Majin", "tcg_name": "Djinn"}
 {"archetype_id": "majishan_gaaru", "ja_base": null, "ja_kana": "マジシャン・ガール", "ocg_name": "Magician Girl", "tcg_name": null}
-{"archetype_id": "majutsushi", "ja_base": "魔術師", "ja_kana": "まじゅつし", "ocg_name": "Arcanist", "tcg_name": "Magician"}
+{"archetype_id": "majutsushi", "ja_base": "魔術師", "ja_kana": "まじゅつし", "ocg_name": "Spellcaster", "tcg_name": "Magician"}
 {"archetype_id": "makaidaihon", "ja_base": "魔界台本", "ja_kana": "まかいだいほん", "ocg_name": "Demon World Script", "tcg_name": "Abyss Script"}
 {"archetype_id": "makaigekidan", "ja_base": "魔界劇団", "ja_kana": "まかいげきだん", "ocg_name": "Demon World Actor", "tcg_name": "Abyss Actor"}
 {"archetype_id": "maken", "ja_base": "魔鍵", "ja_kana": "まけん", "ocg_name": "Magikey", "tcg_name": null}
@@ -371,14 +371,14 @@
 {"archetype_id": "nanbaazu99", "ja_base": "Ｎｏ．９９", "ja_kana": "ナンバーズ９９", "ocg_name": "Numbers 99", "tcg_name": "Number 99"}
 {"archetype_id": "nefutisu", "ja_base": null, "ja_kana": "ネフティス", "ocg_name": "Nephthys", "tcg_name": null}
 {"archetype_id": "nekurobaree", "ja_base": null, "ja_kana": "ネクロバレー", "ocg_name": "Necrovalley", "tcg_name": null}
-{"archetype_id": "nekurosu", "ja_base": "影霊衣", "ja_kana": "ネクロス", "ocg_name": "Necroth", "tcg_name": "Nekroz"}
+{"archetype_id": "nekurosu", "ja_base": "影霊衣", "ja_kana": "ネクロス", "ocg_name": "Necloth", "tcg_name": "Nekroz"}
 {"archetype_id": "nemeshisu", "ja_base": null, "ja_kana": "ネメシス", "ocg_name": "nemeses", "tcg_name": "Nemeses"}
 {"archetype_id": "nemureria", "ja_base": null, "ja_kana": "ネムレリア", "ocg_name": "Nemleria", "tcg_name": null}
 {"archetype_id": "neosu", "ja_base": null, "ja_kana": "ネオス", "ocg_name": "Neos", "tcg_name": null}
 {"archetype_id": "neosupeeshian", "ja_base": "Ｎ", "ja_kana": "ネオスペーシアン", "ocg_name": "Neo-Spacian", "tcg_name": null}
 {"archetype_id": "neosupeesu", "ja_base": null, "ja_kana": "ネオスペース", "ocg_name": "Neospace", "tcg_name": "Neo Space"}
 {"archetype_id": "ninja", "ja_base": "忍者", "ja_kana": "にんじゃ", "ocg_name": "Ninja", "tcg_name": null}
-{"archetype_id": "ninpou", "ja_base": "忍法", "ja_kana": "にんぽう", "ocg_name": "Ninpo", "tcg_name": "Ninjitsu Art"}
+{"archetype_id": "ninpou", "ja_base": "忍法", "ja_kana": "にんぽう", "ocg_name": "Ninpou", "tcg_name": "Ninjitsu Art"}
 {"archetype_id": "nitoro", "ja_base": null, "ja_kana": "ニトロ", "ocg_name": "Nitro", "tcg_name": null}
 {"archetype_id": "numeron", "ja_base": null, "ja_kana": "ヌメロン", "ocg_name": "Numeron", "tcg_name": null}
 {"archetype_id": "numeroniasu", "ja_base": null, "ja_kana": "ヌメロニアス", "ocg_name": "Numerounius", "tcg_name": null}
@@ -417,8 +417,8 @@
 {"archetype_id": "rakugakichou", "ja_base": null, "ja_kana": "らくがきちょう", "ocg_name": "Doodlebook", "tcg_name": null}
 {"archetype_id": "rakugakijuu", "ja_base": null, "ja_kana": "らくがきじゅう", "ocg_name": "Doodle Beast", "tcg_name": null}
 {"archetype_id": "rakuin", "ja_base": "烙印", "ja_kana": "らくいん", "ocg_name": "Branded", "tcg_name": null}
-{"archetype_id": "rankuappumajikku", "ja_base": "ＲＵＭ", "ja_kana": "ランクアップマジック", "ocg_name": "Rank Up Magic", "tcg_name": "Rank-Up-Magic"}
-{"archetype_id": "rankudaunmajikku", "ja_base": "ＲＤＭ", "ja_kana": "ランクダウンマジック", "ocg_name": "Rank Down Magic", "tcg_name": "Rank-Down-Magic"}
+{"archetype_id": "rankuappumajikku", "ja_base": "ＲＵＭ", "ja_kana": "ランクアップマジック", "ocg_name": "Rank-Up-Magic", "tcg_name": null}
+{"archetype_id": "rankudaunmajikku", "ja_base": "ＲＤＭ", "ja_kana": "ランクダウンマジック", "ocg_name": "Rank-Down-Magic", "tcg_name": null}
 {"archetype_id": "ransurotto", "ja_base": null, "ja_kana": "ランスロット", "ocg_name": "Lancelot", "tcg_name": "Laundsallyn"}
 {"archetype_id": "ravaru", "ja_base": null, "ja_kana": "ラヴァル", "ocg_name": "Laval", "tcg_name": null}
 {"archetype_id": "rearu_jenekusu", "ja_base": null, "ja_kana": "レアル・ジェネクス", "ocg_name": "Real Genex", "tcg_name": "R-Genex"}
@@ -435,7 +435,7 @@
 {"archetype_id": "reputiresu", "ja_base": null, "ja_kana": "レプティレス", "ocg_name": "Reptiless", "tcg_name": "Reptilianne"}
 {"archetype_id": "reshipi", "ja_base": null, "ja_kana": "レシピ", "ocg_name": "Recipe", "tcg_name": null}
 {"archetype_id": "resukyuu_eesu", "ja_base": "Ｒ－ＡＣＥ", "ja_kana": "レスキュー・エース", "ocg_name": "Rescue-ACE", "tcg_name": null}
-{"archetype_id": "retsuou", "ja_base": "列王", "ja_kana": "れつおう", "ocg_name": "Successive Kings", "tcg_name": "Dominators"}
+{"archetype_id": "retsuou", "ja_base": "列王", "ja_kana": "れつおう", "ocg_name": "of Kings", "tcg_name": "Dominators"}
 {"archetype_id": "riakutaa", "ja_base": null, "ja_kana": "リアクター", "ocg_name": "Reactor", "tcg_name": null}
 {"archetype_id": "ribaiasan", "ja_base": null, "ja_kana": "リバイアサン", "ocg_name": "Leviathan", "tcg_name": "Kairyu-Shin"}
 {"archetype_id": "riberion", "ja_base": null, "ja_kana": "リベリオン", "ocg_name": "Rebellion", "tcg_name": null}
@@ -449,14 +449,14 @@
 {"archetype_id": "ririkaru_rusukinia", "ja_base": "ＬＬ", "ja_kana": "リリカル・ルスキニア", "ocg_name": "Lyrical Luscinia", "tcg_name": "Lyrilusc"}
 {"archetype_id": "rizoneetaa", "ja_base": null, "ja_kana": "リゾネーター", "ocg_name": "Resonator", "tcg_name": null}
 {"archetype_id": "roido", "ja_base": null, "ja_kana": "ロイド", "ocg_name": "roid", "tcg_name": "Roid"}
-{"archetype_id": "rokubushiki", "ja_base": "六武式", "ja_kana": "ろくぶしき", "ocg_name": "Rokubushiki", "tcg_name": "Six Strike"}
-{"archetype_id": "rokubushuu", "ja_base": "六武衆", "ja_kana": "ろくぶしゅう", "ocg_name": "Rokubushu", "tcg_name": "Six Samurai"}
+{"archetype_id": "rokubushiki", "ja_base": "六武式", "ja_kana": "ろくぶしき", "ocg_name": "Six Warstyle", "tcg_name": "Six Strike"}
+{"archetype_id": "rokubushuu", "ja_base": "六武衆", "ja_kana": "ろくぶしゅう", "ocg_name": "Six Warmen", "tcg_name": "Six Samurai"}
 {"archetype_id": "roogaadian", "ja_base": null, "ja_kana": "ローガーディアン", "ocg_name": "Law Guardian", "tcg_name": "Skull Guardian"}
 {"archetype_id": "rooran", "ja_base": null, "ja_kana": "ローラン", "ocg_name": "Roland", "tcg_name": null}
 {"archetype_id": "roozu", "ja_base": null, "ja_kana": "ローズ", "ocg_name": "Rose", "tcg_name": null}
 {"archetype_id": "roozu_doragon", "ja_base": null, "ja_kana": "ローズ・ドラゴン", "ocg_name": "Rose Dragon", "tcg_name": null}
 {"archetype_id": "ruun", "ja_base": "神碑", "ja_kana": "ルーン", "ocg_name": "Rún", "tcg_name": "Runick"}
-{"archetype_id": "ryuuge", "ja_base": "竜華", "ja_kana": "りゅうげ", "ocg_name": "Ryuge", "tcg_name": "Ryu-Ge"}
+{"archetype_id": "ryuuge", "ja_base": "竜華", "ja_kana": "りゅうげ", "ocg_name": "Ryu-Ge", "tcg_name": null}
 {"archetype_id": "ryuukenshi", "ja_base": "竜剣士", "ja_kana": "りゅうけんし", "ocg_name": "Dragon Swordsman", "tcg_name": "Dracoslayer"}
 {"archetype_id": "ryuumaou", "ja_base": "竜魔王", "ja_kana": "りゅうまおう", "ocg_name": "Dragon Demon King", "tcg_name": "Dracoverlord"}
 {"archetype_id": "ryuusei", "ja_base": "竜星", "ja_kana": "りゅうせい", "ocg_name": "Long Xing", "tcg_name": "Yang Zing"}
@@ -479,7 +479,7 @@
 {"archetype_id": "sanabaron", "ja_base": null, "ja_kana": "サンアバロン", "ocg_name": "San Avalon", "tcg_name": "Sunavalon"}
 {"archetype_id": "sandaa_doragon", "ja_base": null, "ja_kana": "サンダー・ドラゴン", "ocg_name": "Thunder Dragon", "tcg_name": null}
 {"archetype_id": "sangen", "ja_base": "燦幻", "ja_kana": "さんげん", "ocg_name": "Sangen", "tcg_name": null}
-{"archetype_id": "sangenma", "ja_base": "三幻魔", "ja_kana": "さんげんま", "ocg_name": "Three Phantasmal Demons", "tcg_name": "Sacred Beast"}
+{"archetype_id": "sangenma", "ja_base": "三幻魔", "ja_kana": "さんげんま", "ocg_name": "Three Mythic Demons", "tcg_name": "Sacred Beast"}
 {"archetype_id": "sanshiido", "ja_base": null, "ja_kana": "サンシード", "ocg_name": "San Seed", "tcg_name": "Sunseed"}
 {"archetype_id": "sanvain", "ja_base": null, "ja_kana": "サンヴァイン", "ocg_name": "San Vine", "tcg_name": "Sunvine"}
 {"archetype_id": "saramandora", "ja_base": null, "ja_kana": "サラマンドラ", "ocg_name": "Salamandra", "tcg_name": null}
@@ -494,7 +494,7 @@
 {"archetype_id": "seikishi", "ja_base": "聖騎士", "ja_kana": "せいきし", "ocg_name": "Holy Champion", "tcg_name": "Noble Knight"}
 {"archetype_id": "seikoku", "ja_base": "聖刻", "ja_kana": "せいこく", "ocg_name": "Hieroglyphic", "tcg_name": "Hieratic"}
 {"archetype_id": "seikuriddo", "ja_base": null, "ja_kana": "セイクリッド", "ocg_name": "Sacred", "tcg_name": "Constellar"}
-{"archetype_id": "seireijuu", "ja_base": "精霊獣", "ja_kana": "せいれいじゅう", "ocg_name": "Elemental Spirit Beast", "tcg_name": "Spiritual Beast"}
+{"archetype_id": "seireijuu", "ja_base": "精霊獣", "ja_kana": "せいれいじゅう", "ocg_name": "Noble Spirit Beast", "tcg_name": "Spiritual Beast"}
 {"archetype_id": "seireijuuki", "ja_base": "聖霊獣騎", "ja_kana": "せいれいじゅうき", "ocg_name": "Holy Spirit Beast Steed", "tcg_name": "Ritual Beast Ulti"}
 {"archetype_id": "seiryuu", "ja_base": "征竜", "ja_kana": "せいりゅう", "ocg_name": "Dragon Ruler", "tcg_name": null}
 {"archetype_id": "seivaa", "ja_base": null, "ja_kana": "セイヴァー", "ocg_name": "Savior", "tcg_name": "Majestic"}
@@ -531,7 +531,7 @@
 {"archetype_id": "shukudai", "ja_base": "祝台", "ja_kana": "しゅくだい", "ocg_name": "Schoolwork Celebration", "tcg_name": "Schoolwork"}
 {"archetype_id": "shukusei", "ja_base": "粛声", "ja_kana": "しゅくせい", "ocg_name": "Voiceless Voice", "tcg_name": null}
 {"archetype_id": "souken", "ja_base": "相剣", "ja_kana": "そうけん", "ocg_name": "Xiangjian", "tcg_name": "Swordsoul"}
-{"archetype_id": "souten", "ja_base": "双天", "ja_kana": "そうてん", "ocg_name": "Dual Sky", "tcg_name": "Dual Avatar"}
+{"archetype_id": "souten", "ja_base": "双天", "ja_kana": "そうてん", "ocg_name": "Souten", "tcg_name": "Dual Avatar"}
 {"archetype_id": "subayai", "ja_base": "素早い", "ja_kana": "すばやい", "ocg_name": "Nimble", "tcg_name": null}
 {"archetype_id": "sufinkusu", "ja_base": null, "ja_kana": "スフィンクス", "ocg_name": "sphinx", "tcg_name": "Sphinx"}
 {"archetype_id": "suireijutsu", "ja_base": "水霊術", "ja_kana": "すいれいじゅつ", "ocg_name": "Spirit Water Art", "tcg_name": "Spiritual Water Art"}
@@ -546,19 +546,19 @@
 {"archetype_id": "supuraito", "ja_base": null, "ja_kana": "スプライト", "ocg_name": "Spright", "tcg_name": null}
 {"archetype_id": "supurauto", "ja_base": null, "ja_kana": "スプラウト", "ocg_name": "Sprout", "tcg_name": null}
 {"archetype_id": "supuriganzu", "ja_base": null, "ja_kana": "スプリガンズ", "ocg_name": "Sprigguns", "tcg_name": "Springans"}
-{"archetype_id": "surasshubasutaa", "ja_base": "／バスター", "ja_kana": "スラッシュバスター", "ocg_name": "Slash Buster", "tcg_name": "/Assault Mode"}
+{"archetype_id": "surasshubasutaa", "ja_base": "／バスター", "ja_kana": "スラッシュバスター", "ocg_name": "/Buster", "tcg_name": "/Assault Mode"}
 {"archetype_id": "sutaadasuto", "ja_base": null, "ja_kana": "スターダスト", "ocg_name": "Stardust", "tcg_name": null}
 {"archetype_id": "sutaavu_venomu", "ja_base": null, "ja_kana": "スターヴ・ヴェノム", "ocg_name": "Starve Venom", "tcg_name": "Starving Venom"}
 {"archetype_id": "suteranaito", "ja_base": null, "ja_kana": "ステラナイト", "ocg_name": "Stellarknight", "tcg_name": null}
 {"archetype_id": "suterusu_kuraagen", "ja_base": null, "ja_kana": "ステルス・クラーゲン", "ocg_name": "Stealth Kragen", "tcg_name": null}
 {"archetype_id": "suupaadifensurobo", "ja_base": "ＳＤロボ", "ja_kana": "スーパーディフェンスロボ", "ocg_name": "Super Defense Robo", "tcg_name": "Super Defense Robot"}
 {"archetype_id": "taiyoushin", "ja_base": "太陽神", "ja_kana": "たいようしん", "ocg_name": "Sun God", "tcg_name": null}
-{"archetype_id": "takemitsu", "ja_base": "竹光", "ja_kana": "たけみつ", "ocg_name": "Takemitsu", "tcg_name": "Bamboo Sword"}
+{"archetype_id": "takemitsu", "ja_base": "竹光", "ja_kana": "たけみつ", "ocg_name": "Bamboo Sword", "tcg_name": null}
 {"archetype_id": "takion", "ja_base": null, "ja_kana": "タキオン", "ocg_name": "Tachyon", "tcg_name": null}
 {"archetype_id": "teiou", "ja_base": "帝王", "ja_kana": "ていおう", "ocg_name": "High Emperor", "tcg_name": "Monarch"}
 {"archetype_id": "tekkujiinasu", "ja_base": "ＴＧ", "ja_kana": "テックジーナス", "ocg_name": "Tech Genus", "tcg_name": "T.G."}
 {"archetype_id": "teni", "ja_base": "天威", "ja_kana": "てんい", "ocg_name": "Tenyi", "tcg_name": null}
-{"archetype_id": "tenki", "ja_base": "天気", "ja_kana": "てんき", "ocg_name": "Clime", "tcg_name": "The Weather"}
+{"archetype_id": "tenki", "ja_base": "天気", "ja_kana": "てんき", "ocg_name": "Weathery", "tcg_name": "The Weather"}
 {"archetype_id": "tenpairyuu", "ja_base": "天盃龍", "ja_kana": "てんぱいりゅう", "ocg_name": "Tenpai Dragon", "tcg_name": null}
 {"archetype_id": "teoriaraizu", "ja_base": null, "ja_kana": "テオリアライズ", "ocg_name": "Theorealize", "tcg_name": null}
 {"archetype_id": "teranaito", "ja_base": null, "ja_kana": "テラナイト", "ocg_name": "tellarknight", "tcg_name": "Tellarknight"}
@@ -573,7 +573,7 @@
 {"archetype_id": "toramiddo", "ja_base": null, "ja_kana": "トラミッド", "ocg_name": "Tramid", "tcg_name": "Triamid"}
 {"archetype_id": "torikkusutaa", "ja_base": null, "ja_kana": "トリックスター", "ocg_name": "Trickstar", "tcg_name": null}
 {"archetype_id": "toroimea", "ja_base": null, "ja_kana": "トロイメア", "ocg_name": "troymare", "tcg_name": "Knightmare"}
-{"archetype_id": "touki", "ja_base": "闘器", "ja_kana": "とうき", "ocg_name": "Dueling Equipment", "tcg_name": null}
+{"archetype_id": "touki", "ja_base": "闘器", "ja_kana": "とうき", "ocg_name": "Battle Tool", "tcg_name": null}
 {"archetype_id": "tuun", "ja_base": null, "ja_kana": "トゥーン", "ocg_name": "toon", "tcg_name": "Toon"}
 {"archetype_id": "uranaimajo", "ja_base": "占い魔女", "ja_kana": "うらないまじょ", "ocg_name": "Fortune-Telling Witch", "tcg_name": "Fortune Fairy"}
 {"archetype_id": "urutoraasuriito", "ja_base": "Ｕ．Ａ．", "ja_kana": "ウルトラアスリート", "ocg_name": "Ultra Athlete", "tcg_name": "U.A."}
