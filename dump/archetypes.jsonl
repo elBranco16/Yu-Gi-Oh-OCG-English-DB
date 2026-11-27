@@ -161,8 +161,8 @@
 {"archetype_id": "geeto_gaadian", "ja_base": null, "ja_kana": "ゲート・ガーディアン", "ocg_name": "Gate Guardian", "tcg_name": null}
 {"archetype_id": "geeto_obu_numeron", "ja_base": null, "ja_kana": "ゲート・オブ・ヌメロン", "ocg_name": "Gate of Numeron", "tcg_name": "Numeron Gate"}
 {"archetype_id": "genchounoshikyaku", "ja_base": "幻蝶の刺客", "ja_kana": "げんちょうのしきゃく", "ocg_name": "Mirage Butterfly Assassin", "tcg_name": "Butterspy"}
-{"archetype_id": "genjuu", "ja_base": "幻獣", "ja_kana": "げんじゅう", "ocg_name": "Mythical Beast", "tcg_name": "Phantom Beast"}
-{"archetype_id": "genjuuki", "ja_base": "幻獣機", "ja_kana": "げんじゅうき", "ocg_name": "Mythical Beast Machine", "tcg_name": "Mecha Phantom Beast"}
+{"archetype_id": "genjuu", "ja_base": "幻獣", "ja_kana": "げんじゅう", "ocg_name": "Mythic Beast", "tcg_name": "Phantom Beast"}
+{"archetype_id": "genjuuki", "ja_base": "幻獣機", "ja_kana": "げんじゅうき", "ocg_name": "Mythic Beast Machine", "tcg_name": "Mecha Phantom Beast"}
 {"archetype_id": "genma", "ja_base": "幻魔", "ja_kana": "げんま", "ocg_name": "Mythic Demon", "tcg_name": "Phantasm"}
 {"archetype_id": "genouryuu", "ja_base": "幻煌龍", "ja_kana": "げんおうりゅう", "ocg_name": "Phantasmagoric Dragon", "tcg_name": "Phantasm Spiral"}
 {"archetype_id": "genseki", "ja_base": "原石", "ja_kana": "げんせき", "ocg_name": "Primoredial", "tcg_name": "Primite"}
