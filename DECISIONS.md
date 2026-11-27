@@ -17,7 +17,7 @@ Authoritative log of baseline policy rulings and resolved batch precedents for `
 - **Scope:** `cards.jsonl`, `rush_cards.jsonl`, `gba_cards.jsonl` (`ocg_name`)
 - **Ruling:** Never combine kanji and ruby meanings into one bloated hybrid `ocg_name`:
   - **Tier 3a — Coined katakana / portmanteau ruby:** Always use the coined ruby alone (`天霆號アーゼウス` [`ネガロギアアーゼウス`] → `Negalogia AA-ZEUS`, never `Divine Arsenal AA-ZEUS - Sky Thunder`).
-  - **Tier 3b — Pure-Japanese kanji/ruby puns:** If the official Step 1 TCG name cleanly translates **either** the printed kanji layer (`好敵手の記憶` [`とものきおく`] → `Memory of an Adversary`) **or** the spoken ruby layer (`Memory of a Friend`) without merging both, keep the TCG name. When Step 1 is discarded or absent, follow Step 2 (Yugipedia / YGOrganization), defaulting to the spoken ruby in Step 3.
+  - **Tier 3b — Pure-Japanese kanji/ruby puns:** Prefer a valid Step 1 Yugipedia/redirect translation; if Step 1 has no separate translation and Step 2 Official TCG cleanly translates **either** the printed kanji layer (`好敵手の記憶` [`とものきおく`] → `Memory of an Adversary`) **or** the spoken ruby layer (`Memory of a Friend`) without merging both, keep it. Default to the spoken ruby in Step 3.
 
 ### DEC-002 — Unified `融合` / `フュージョン` Archetype Mapping
 - **Date:** 2026-11-25
@@ -37,21 +37,23 @@ Authoritative log of baseline policy rulings and resolved batch precedents for `
 - **Scope:** `dump/archetypes.jsonl`, `dump/cards.jsonl`
 - **Ruling:** Never leave colliding single-letter archetypes as bare letters; expand them per `dump/archetypes.jsonl` (`Ｃ` [`コクーン`] → `COCOON`, `Ｃ` [`チェーン`] → `CHAIN`, `Ｄ` [`ディフォーマー`] → `Deformer`). When abbreviated codes containing internal `－` expand into full English words, use natural spaces (`Ｄ－ＨＥＲＯ` → `Destiny HERO`, `Ｅ－ＨＥＲＯ` → `Evil HERO`, `Ｈ－Ｃ` → `Heroic Champion`, `Ｓ－Ｆｏｒｃｅ` → `Security Force`), keeping `-` only on unexpanded code prefixes or fixed compounds (`Ｘ－セイバー` → `X-Saber`, `Ｒ－ＡＣＥ` → `Rescue-ACE`).
 
-### DEC-005 — v2 3-Step Candidate Waterfall & Post-`2013-07-31` YGOrganization Co-Authority
+### DEC-005 — v2 Yugipedia-First 3-Step Waterfall, Yugipedia Redirects & Collision Immunity
 - **Date:** 2026-11-26 (v2)
 - **Status:** Active
 - **Scope:** All `ocg_name` reviews (`archetypes.jsonl`, `series.jsonl`, `cards.jsonl`, `rush_cards.jsonl`, `gba_cards.jsonl`)
-- **Ruling:** Inspect every entry with AI verification (never assuming empty Yugipedia `translated_names` guarantees TCG fidelity) in strict 3-step order:
-  1. **Step 1 — Official TCG name:** Keep (with locked Priority 1 archetype/series/term swaps) across both Stage 0 and card tables whenever faithful to the OCG original (`Bamboo Sword` for `竹光`, `Wind-Up` for `ゼンマイ`, `Samurai` for `武士`/`もののふ`). Discard for censorship, arbitrary renames, dropped/added meaning, rule band-aids, or kanji+ruby hybrids.
-  2. **Step 2 — Yugipedia + YGOrganization (`> 2013-07-31`):** When Step 1 is discarded or absent, evaluate Yugipedia—and for entries whose OCG debut is **after `2013-07-31`** (`ocg_date > "2013-07-31"`, Master OCG `cid >= 10730`, all Rush Duel cards, or earliest member debut for Stage 0), also check YGOrganization (`ygorganization.com`). If both exist, pass hard rules, and substantively differ after mechanical normalization, defer to **Bucket B (`REVIEW_QUEUE.md`)** with both candidates.
-  3. **Step 3 — Custom translation:** Used only when neither Step 1 nor Step 2 yields a valid candidate.
+- **Ruling:** Inspect every entry with AI verification (never assuming empty Yugipedia `translated_names` guarantees TCG fidelity, never mislabeling custom `9663984` names as `(Yugipedia)`, and queuing **all** Stage 0 archetype/series renames in `REVIEW_QUEUE.md` rather than auto-applying silent Stage 0 Bucket A renames):
+  1. **Step 1 (Primary) — Yugipedia + Yugipedia Alternate-Name Redirects (all eras):** Prefer Yugipedia's Japanese translation (`yugipedia_translations_cache.json`) and its alternate-name redirects (`yugipedia_redirects_cache.json`, MediaWiki `prop=redirects`, covering YGOrganization and community OCG translations across all eras) over the TCG name whenever accurate, grammatical, and collision-free (`Zenmai`, `Harpy`, `Vernalizer Fairy`). If Yugipedia's primary translation and a redirect both pass hard rules and substantively differ, defer to **Bucket B (`REVIEW_QUEUE.md`)**.
+  2. **Step 2 (Fallback) — Official TCG name:** Used only when Step 1 provides no separate translation or is genuinely poor/broken, *and* the TCG name faithfully reflects the Japanese without censorship, dropped/added syllables (`Cynet`, `vendread`, `Mimighoul`), arbitrary renames, or collisions (`Bamboo Sword`, `Samurai`).
+  3. **Step 3 — Custom translation (protecting owner `9663984` creations):** Used when Steps 1–2 fail or collide (`Ore` → `Primal Ore`, `Deviritual` colliding with `ritua` → `Devilitual`, `Ai` → `Ai-`, `Weather` → `Clime`). Every Bucket A edit **and** every Bucket B option must have `0` collisions in `audit_archetypes.py --strict`.
   - **Bounded polish & anti-doubling:** Apply only the four bounded refinements in `translate-card-name` §2 (broken literalisms via Bucket B; real-word katakana etymology typos when OCG katakana itself is unclipped; intra-family compound spacing; and **generalized kanji + katakana same-word anti-doubling**, rendering the kanji half with an accurate synonym whenever paired with its exact katakana English equivalent, e.g. `竜`+`ドラゴン` → `Wyrm`+`Dragon`, `4077` `海月－ジェリーフィッシュ－` → `Sea Moon —Jellyfish—`). Respect the §5 **DO NOT TOUCH** guardrails.
 
-### DEC-006 — Display-Name Romanization (`characters.jsonl` & Step 3 Romaji vs. Established Spellings)
+### DEC-006 — Display-Name Romanization (`ou`/`uu`/`oo` Hepburn on Cards/Archetypes/Series; Macronless on `characters.jsonl`)
 - **Date:** 2026-11-26 (v2)
 - **Status:** Active
-- **Scope:** `dump/characters.jsonl` and untranslated Japanese words in `ocg_name`
-- **Ruling:** Use Modified Hepburn without macrons (`ou`/`oo` → `o`, `uu` → `u`, `aa` → `a`, `ii` → `i`, `ee` → `e`, keep `ei`; `n` before `b`/`m`/`p`, `n'` before vowels/`y`; `cch` before `ch`; `ぢ`/`づ` → `ji`/`zu`) for `characters.jsonl` (Given-Family order: `Yugi Muto`, `Jun'ya Kakizoe`) and **new Step 3 custom romanizations** (`Hokai`). **Do not rewrite** established TCG/Yugipedia/YGOrganization romanizations on archetypes, series, or cards (`Gouki`, `Ryu-Ge`, `Zektrike - Kou-ou`, `Yosenju` stay untouched).
+- **Scope:** `archetypes.jsonl`, `series.jsonl`, `cards.jsonl`, `rush_cards.jsonl`, `gba_cards.jsonl`, and `characters.jsonl`
+- **Ruling:**
+  - **Archetypes, Series, and Cards:** Render romanized Japanese words in Modified Hepburn **with explicit typed long vowels (no macrons)**, overriding Yugipedia and TCG whenever they dropped `u`/`o` or added unprompted hyphens: `おう` → `ou` (`Gouki`, `Houkai`, `Harukeshou`, `Ninpou`, `yousenjuu`), `おお` → `oo` (`Oookami`, `Koori`), `うう` → `uu` (`Ryuuge` overriding `Ryuge`/`Ryu-Ge`, `Juunishishi`, `Rokubushuu`), `えい` → `ei`, `いい` → `ii`, `ああ` → `aa`, `ええ` → `ee`; `n` before `b`/`m`/`p`, `n'` before vowels/`y`; `cch` before `ch`; `ぢ`/`づ` → `ji`/`zu`.
+  - **`characters.jsonl` Only:** Keep macronless Modified Hepburn (`ou`/`oo` → `o`, `uu` → `u`, Given-Family order: `Yugi Muto`, `Chikuzen Oka`, `Asuka Tenjoin`, `Jun'ya Kakizoe`).
 
 ### DEC-007 — Normal Monster Prose Flavor Text Review Boundary
 - **Date:** 2026-11-25
