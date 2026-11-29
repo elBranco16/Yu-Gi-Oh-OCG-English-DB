@@ -16,7 +16,7 @@
 {"archetype_id": "amorufaaji", "ja_base": null, "ja_kana": "アモルファージ", "ocg_name": "Amorphage", "tcg_name": null}
 {"archetype_id": "anburaru", "ja_base": null, "ja_kana": "アンブラル", "ocg_name": "Umbral", "tcg_name": "Umbral Horror"}
 {"archetype_id": "ankokukai", "ja_base": "暗黒界", "ja_kana": "あんこくかい", "ocg_name": "Dark World", "tcg_name": null}
-{"archetype_id": "ankokukishigaia", "ja_base": "暗黒騎士ガイア", "ja_kana": "あんこくきしガイア", "ocg_name": "Dark Knight Gaia", "tcg_name": "Gaia The Fierce Knight"}
+{"archetype_id": "ankokukishigaia", "ja_base": "暗黒騎士ガイア", "ja_kana": "あんこくきしガイア", "ocg_name": "Gaia the Dark Knight", "tcg_name": "Gaia The Fierce Knight"}
 {"archetype_id": "antiiku_gia", "ja_base": null, "ja_kana": "アンティーク・ギア", "ocg_name": "Antique Gear", "tcg_name": "Ancient Gear"}
 {"archetype_id": "aoinamida", "ja_base": "青い涙", "ja_kana": "あおいなみだ", "ocg_name": "Blue Tears", "tcg_name": null}
 {"archetype_id": "apokurifooto", "ja_base": null, "ja_kana": "アポクリフォート", "ocg_name": "Apoqliphort", "tcg_name": null}
@@ -592,7 +592,7 @@
 {"archetype_id": "visasu", "ja_base": null, "ja_kana": "ヴィサス", "ocg_name": "Visas", "tcg_name": null}
 {"archetype_id": "vorukanikku", "ja_base": null, "ja_kana": "ヴォルカニック", "ocg_name": "Volcanic", "tcg_name": null}
 {"archetype_id": "waamu", "ja_base": null, "ja_kana": "ワーム", "ocg_name": "Worm", "tcg_name": null}
-{"archetype_id": "warukyuure", "ja_base": null, "ja_kana": "ワルキューレ", "ocg_name": "Walkure", "tcg_name": "Valkyrie"}
+{"archetype_id": "warukyuure", "ja_base": null, "ja_kana": "ワルキューレ", "ocg_name": "Walküre", "tcg_name": "Valkyrie"}
 {"archetype_id": "weju", "ja_base": null, "ja_kana": "ウェジュ", "ocg_name": "Wedj", "tcg_name": "Wedju"}
 {"archetype_id": "werukamu_rabyurinsu", "ja_base": null, "ja_kana": "ウェルカム・ラビュリンス", "ocg_name": "Welcome Labrynth", "tcg_name": null}
 {"archetype_id": "windo_witchi", "ja_base": "ＷＷ", "ja_kana": "ウィンド・ウィッチ", "ocg_name": "Wind Witch", "tcg_name": "Windwitch"}

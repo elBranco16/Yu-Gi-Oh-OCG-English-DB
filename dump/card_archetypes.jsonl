@@ -3513,7 +3513,7 @@
 {"card_id": 11123, "archetype_id": "roozu", "is_rule_override": 0}
 {"card_id": 11125, "archetype_id": "madou", "is_rule_override": 0}
 {"card_id": 11132, "archetype_id": "hoopu", "is_rule_override": 0}
-{"card_id": 11132, "archetype_id": "kibououhoopu", "is_rule_override": 0}
+{"card_id": 11132, "archetype_id": "kibououhoopu", "is_rule_override": 1}
 {"card_id": 11132, "archetype_id": "nanbaazu", "is_rule_override": 0}
 {"card_id": 11133, "archetype_id": "ekushiizu", "is_rule_override": 0}
 {"card_id": 11133, "archetype_id": "kaosu", "is_rule_override": 0}
@@ -7219,7 +7219,7 @@
 {"card_id": 16000, "archetype_id": "kaosu", "is_rule_override": 1}
 {"card_id": 16000, "archetype_id": "kaosunanbaazu", "is_rule_override": 1}
 {"card_id": 16000, "archetype_id": "kaosunanbaazu39", "is_rule_override": 1}
-{"card_id": 16000, "archetype_id": "kibououhoopu", "is_rule_override": 0}
+{"card_id": 16000, "archetype_id": "kibououhoopu", "is_rule_override": 1}
 {"card_id": 16000, "archetype_id": "nanbaazu", "is_rule_override": 1}
 {"card_id": 16001, "archetype_id": "zearu", "is_rule_override": 0}
 {"card_id": 16001, "archetype_id": "zearu_wepon", "is_rule_override": 0}
@@ -7425,7 +7425,7 @@
 {"card_id": 16421, "archetype_id": "kaosu", "is_rule_override": 1}
 {"card_id": 16421, "archetype_id": "kaosunanbaazu", "is_rule_override": 1}
 {"card_id": 16421, "archetype_id": "kaosunanbaazu39", "is_rule_override": 1}
-{"card_id": 16421, "archetype_id": "kibououhoopu", "is_rule_override": 0}
+{"card_id": 16421, "archetype_id": "kibououhoopu", "is_rule_override": 1}
 {"card_id": 16421, "archetype_id": "nanbaazu", "is_rule_override": 1}
 {"card_id": 16422, "archetype_id": "zearu", "is_rule_override": 0}
 {"card_id": 16424, "archetype_id": "nanbaazu", "is_rule_override": 0}
