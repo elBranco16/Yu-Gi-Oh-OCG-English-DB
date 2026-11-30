@@ -151,7 +151,7 @@
 {"archetype_id": "fuwandariizu", "ja_base": null, "ja_kana": "ふわんだりぃず", "ocg_name": "Floowandereeze", "tcg_name": null}
 {"archetype_id": "fyuujon_doragon", "ja_base": null, "ja_kana": "フュージョン・ドラゴン", "ocg_name": "Fusion Dragon", "tcg_name": null}
 {"archetype_id": "gaadian", "ja_base": null, "ja_kana": "ガーディアン", "ocg_name": "Guardian", "tcg_name": null}
-{"archetype_id": "gaeru", "ja_base": null, "ja_kana": "ガエル", "ocg_name": "Gaeru", "tcg_name": "Frog"}
+{"archetype_id": "gaeru", "ja_base": null, "ja_kana": "ガエル", "ocg_name": "gaeru", "tcg_name": "Frog"}
 {"archetype_id": "gagaga", "ja_base": null, "ja_kana": "ガガガ", "ocg_name": "Gagaga", "tcg_name": null}
 {"archetype_id": "gaishin", "ja_base": "外神", "ja_kana": "ガイシン", "ocg_name": "Outer God", "tcg_name": "Outer Entity"}
 {"archetype_id": "gajetto", "ja_base": null, "ja_kana": "ガジェット", "ocg_name": "Gadget", "tcg_name": null}

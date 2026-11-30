@@ -159,7 +159,7 @@
 {"series_id": "jukurenno", "ja_base": "熟練の", "ja_kana": "じゅくれんの", "ocg_name": "Skilled", "tcg_name": "Skilled Magician"}
 {"series_id": "juukikai", "ja_base": "獣機界", "ja_kana": "じゅうきかい", "ocg_name": "Beast Machine World", "tcg_name": "Beast Gear"}
 {"series_id": "kaasu_obu_doragon", "ja_base": null, "ja_kana": "カース・オブ・ドラゴン", "ocg_name": "Curse of Dragon", "tcg_name": null}
-{"series_id": "kaeru", "ja_base": null, "ja_kana": "カエル", "ocg_name": "Toad", "tcg_name": null}
+{"series_id": "kaeru", "ja_base": null, "ja_kana": "カエル", "ocg_name": "kaeru", "tcg_name": "Toad"}
 {"series_id": "kage", "ja_base": "花牙", "ja_kana": "かげ", "ocg_name": "Shadow Flowerfang", "tcg_name": "Shadow Flower"}
 {"series_id": "kaidan", "ja_base": "怪談", "ja_kana": "かいだん", "ocg_name": "Ghost Story", "tcg_name": null}
 {"series_id": "kamen", "ja_base": "仮面", "ja_kana": "かめん", "ocg_name": "Mask", "tcg_name": null}

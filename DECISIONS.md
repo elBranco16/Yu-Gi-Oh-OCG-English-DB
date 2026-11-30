@@ -226,7 +226,7 @@ Authoritative log of baseline policy rulings and resolved batch precedents for `
   - **Step 1 Yugipedia redirects & `DEC-021` TCG fidelity (`16545`, `16560`, `16845`, `10426`):** `Floowandereeze and the Unknown Wind`, `Floowandereeze and the City of Dreams`, `Performing Goblin` (capturing `見世物` sideshow/stage act), and `Guardian Chimera` (standard English `Chimera` when unlinked to series `kimaira`).
   - **Novel `1C.4` `守護`+`ガーディアン` anti-doubling (`19468`):** **`Protector God of Darkness - Dark Guardian`**.
   - **Non-`kaosu` `混沌` (`7342`, `15514`):** Use adjectival **`Chaotic`** in `[Name] the [Title]` order with `DEC-006` `ou` Hepburn (`Armityle the Chaotic Mythic Demon`; `Armityle the Chaotic Mythic Demon - Hollow Mirage Rashoumon`).
-  - **`genouryuu` (`Phantasmagoric Dragon`) & `gaeru` family locks (`12942`, `12971`–`12973`, `13741`):** Monster uses redirect **`Spiral, the Phantasmagoric Dragon`** (`§4.1`), while Spells/Traps keep uniform **`Phantasmagoric Dragon Spiral Crash/Hold/Wave`**; `13741` keeps literal-kanji **`Sleep Gaeru`**.
+  - **`genouryuu` (`Phantasmagoric Dragon`) & `gaeru` family locks (`12942`, `12971`–`12973`, `13741`):** Monster uses redirect **`Spiral, the Phantasmagoric Dragon`** (`§4.1`), while Spells/Traps keep uniform **`Phantasmagoric Dragon Spiral Crash/Hold/Wave`**; `13741` keeps literal-kanji **`Sleep Gaeru`**. *(Superseded by `DEC-052`: `13741` → `Negaeru`.)*
 
 ### DEC-029 — Stage 1 Round 8 Bucket B Settlement Sweep (`#1`–`#17`)
 - **Date:** 2026-11-27
@@ -450,3 +450,222 @@ Authoritative log of baseline policy rulings and resolved batch precedents for `
 - **Ruling:** Resolved the single Bucket B item from Stage 1 Round 25 (Batches 140–142, the final Stage 1 round). The owner approved the recommended option. Totals: `1` card rename, `0` keeps, `0` `ocg_text` cascade rows, `0` collisions. Stage 1 (`8,225` archetype-linked Master cards) is complete. Reusable precedents:
   - **Locked archetype substituted into a Yugipedia primary over a romanized portmanteau (extends `DEC-038` #6 / `DEC-045` #1, `DEC-021`, `#1`):** `9634` `ゼンマイマイ` → **`Zenmai Snail`** (Yugipedia `Wind-Up Snail` with locked `Zenmai`), matching `Zenmai Kitten` / `Zenmai Rat`.
   - **Round 25 Bucket C conventions (now settled):** the `X融合－Yフュージョン` family keeps its `1C.4` `Synthesis` / `Coalescence` anti-doubling over Yugipedia's doubled `Fusion` (`Dueling Synthesis - Battle Fusion`, `Tomorrow's Synthesis - Future Fusion`, `Spectral Coalescence - Ghost Fusion`).
+
+### DEC-048 — Stage 2 Round 1 Bucket B Settlement Sweep (`#1`–`#17`)
+- **Date:** 2026-11-29
+- **Status:** Active
+- **Scope:** `dump/cards.jsonl` (`ocg_name`, `tcg_name`), `dump/gba_cards.jsonl` (`ocg_text`)
+- **Ruling:** Resolved all `17` Bucket B items from Stage 2 Round 1 (Batches 1–8, unlinked ids `3400`–`4239`). The owner approved the recommended option for every item except `#3` and `#7`–`#9` (option B, keep). Totals: `9` card renames, `8` keeps, `1` external `ocg_text` cascade row (`gba_cards` `666`), `0` collisions. Reusable precedents:
+  - **Romanized Japanese treasure names stay romanized (owner ruling, `#3`, extends `DEC-028`/`DEC-029` folklore names):** keep `3578` **`Speed Spell - Uchide-no-Kozuchi`** (`打ち出の小槌`) over Yugipedia's `Strike Mallet`; base `6541` keeps `Uchide-no-Kozuchi`.
+  - **`ザ・Xロード` keeps the `Road` reading (owner ruling, `#7`–`#9`):** keep `3730` **`The Heavens Road`**, `3731` **`The Material Road`**, `3732` **`The Spiritial Road`** over Yugipedia/TCG `Lord` (`Spiritial` stays as the `ritua` collision-avoider).
+  - **Leading article dropped inside a Speed Spell subtitle, with the natural interior article (`§4.5`, `#1`):** `3407` **`Speed Spell - Wingbeat of a Giant Dragon`**; base `5343` follows as `Wingbeat of a Giant Dragon`.
+  - **`ウォーリアー` collision-avoider uses the archaic spelling `Warriour` (`DEC-035` katakana-faithful avoider, `#12`/`#13`):** `4035` **`Mountain Warriour`**, `4036` **`Undead Warriour`** (Yugipedia `Warrior` hits `woriaa`).
+  - **`1C.2` real-word spelling (`#5`, `#14`):** `3697` **`Labyrinth of Klein`** (verified redirect), `4049` **`Carbonara Combatant`**.
+  - **`月影` avoiding `Moonlight` (`muunraito`) (`#4`):** `3649` **`Moonlit Dragon Quilla (Tag Force Special)`** (seed-only ` - ` stripped); base `8654` follows.
+  - **French accents restored (`DEC-036`/`DEC-045`, `#6`):** `3712` **`École de Zone (Tag Force Special)`**; base `16415` follows.
+  - **Tier 3b `好敵手` names (`#10`):** `3753` **`Rival's Name`** (Yugipedia primary with the leading `The` stripped).
+  - **Yugipedia primary over a redirect when stripping a seed-only ` - ` (`#16`):** `4239` **`Nightmare the Dark Devil`**.
+  - **Keeps:** `3442` `Speed Spell - Countdown to the End` (base `5788` stays), `3783` `Kindred Gravitation - Attribute Gravity` (`1C.4`), `4105` `Ghost Monarch —Pumpking—` (`王`+`キング` → `Monarch`+`King`; `22344` should follow), `4203` `Zombie Lump`.
+  - **Round 1 Bucket A conventions (now settled):** Tag Force / Speed Spell variants align with their base card's settled name plus the suffix; Tokens follow their creator's name (`Doubleguy Token`, `Demon Balsam Token`); seed-only ` - ` stripped on `[Epithet] [Name]` cards using Yugipedia `Name the Epithet` / `Name, Epithet` order (`Djinn the Watcher of the Wind`, `Doma, Angel of the Silence of Death`).
+
+### DEC-049 — Stage 2 Round 2 Bucket B Settlement Sweep (`#1`–`#13`)
+- **Date:** 2026-11-29
+- **Status:** Active
+- **Scope:** `dump/cards.jsonl` (`ocg_name`, `tcg_name`, `ocg_text`)
+- **Ruling:** Resolved all `13` Bucket B items from Stage 2 Round 2 (Batches 9–16, unlinked ids `4240`–`4901`). The owner approved the recommended option for every item. Totals: `12` card renames, `1` keep, `1` external `ocg_text` cascade row (`5238`), `0` collisions. Reusable precedents:
+  - **`鮫`/`サメ` collision-avoider → `Selachian` (extends `DEC-042` #2, `#5`/`#7`):** `4443` **`Deep-Sea Selachian`**, `4571` **`Man-Eating Black Selachian`** (`Shark` hits `shaaku`).
+  - **Yugipedia structure kept, only the colliding word swapped (`DEC-042` #4, `#6`/`#8`/`#9`/`#12`):** `4552` **`Fish Wow Combatant`** (`woriaa`), `4585` **`Flower Blooming in the Chasm`** (`abisu`), `4600` **`Evil Spirit That Lives in the Briar`** (`roozu`), `4637` **`Moonlit Maiden`** (`muunraito`, matching `DEC-048` #4 `Moonlit`).
+  - **`闇の` → `of Darkness` when Yugipedia's `Dark X` is taken (`#1`):** `4247` **`Assassin of Darkness`** (`Dark Assassin` is `7727`).
+  - **`電脳` → `Electronic Mind` when `Cyber` hits `cyber` (`#13`):** `4819` **`Electronic Mind Amplifier`** (matching `13166`).
+  - **TCG romanization over Yugipedia short vowels when the TCG is already Japanese (`DEC-017`, `#3`):** `4344` **`Mooyan Curry`**.
+  - **Common-word puns/kana translated (`DEC-021`, `#4`/`#11`):** `4360` **`Stuffed Animal`**, `4668` **`Insecticide of the Spiked God`**; but romanized proper-name TCG names stay (`#10` keep `4655` **`Hibikime`**, extends `DEC-046`/`DEC-048` #3).
+  - **Yugipedia primary over redirect (`#2`):** `4385` **`La Jinn the Magical Genie of the Lamp`** (`4155` `Majin of the Lamp` to be aligned in its batch).
+  - **Round 2 Bucket A conventions (now settled):** Yugipedia literal translations replace TCG romanizations of ordinary Japanese words (`Crab Helmet`, `Crab Spider`, `Dung Beetle`, `Cluck`); `[Epithet] [Name]` seed dashes become Yugipedia `Name the Epithet` order; linked-series wording is incorporated (`Invader from a Different Dimension`).
+
+### DEC-050 — Stage 2 Round 3 Bucket B Settlement Sweep (`#1`–`#21`)
+- **Date:** 2026-11-29
+- **Status:** Active
+- **Scope:** `dump/cards.jsonl` (`ocg_name`, `tcg_name`, `ocg_text`, `overriden_check`)
+- **Ruling:** Resolved all `21` Bucket B items from Stage 2 Round 3 (Batches 17–24, unlinked ids `4902`–`5665`). The owner approved the recommended option for every item except `#15` (option C). Totals: `17` card renames, `4` keeps, `3` external `ocg_text` cascade rows (`3912`, `5103`, `5588`), `0` collisions. Reusable precedents:
+  - **`死霊` → `Ghost` (Yugipedia, family ruling, `#1`/`#6`/`#7`/`#17`/`#18`):** `4961` **`Ghost's Invitation`**, `5229` **`Ghost Earl`**, `5264` **`Ghost's Nest`**, `5526` **`Soul-Shaving Ghost`**, `5528` **`Nightmare-Riding Ghost`** (matching `5482` `Ghost-Controlling Puppet Master`). Later unlinked `死霊` cards (`5935`, `6001`, `14056`, `18661`, `20389`–`20391`) follow Yugipedia `Ghost` where their own Yugipedia says so; `19920` `Zoma the Earthbound Dead Spirit` (Stage 1, Yugipedia `Dead Spirit`) stays.
+  - **`1C.4` anti-doubling with a new pair (`地獄` + `ヘル`, owner ruling, `#15` C):** `5489` **`Underworld Poet Hellpoemer`** (seed-only ` - ` stripped; `地獄` → `Underworld` avoids `Hell … Hell`). `#4`: `5094` **`Masked Hellraiser the Visored Demon Beast`** keeps the established `Visored` avoider for `仮面` + `マスクド` in Yugipedia's `Name the Epithet` order.
+  - **TCG spelling of romanized proper names in `Name the Epithet` order (`DEC-017`, `#9`/`#10`):** `5247` **`Jowgen the Spirit Purifier`**, `5248` **`Kycoo the Spirit Eradicator`** (over Yugipedia `Jōgen`/`Kaikū` macrons).
+  - **Common-word kanji compounds translated (`DEC-021`/`DEC-049` #4, `#8`/`#13`):** `5237` **`Magical Drizzle`**, `5382` **`Immortal Bird`** (`7363` `Kyubi-no-Kitsune` should follow with Yugipedia `Nine-Tailed Fox`); but folklore proper names stay romanized (`#12` keep `5374` **`Inaba-no-Shirousagi`**).
+  - **Printed capitals kept (`#3`):** `5035` **`XENO`** (verified redirect; `Ｘ・Ｅ・Ｎ・Ｏ`, like `XYZ`).
+  - **Colliding word swapped, structure kept (`DEC-049` #6, `#5`):** `5106` **`Mask of Sacrificial Sealing`** (`Sacrifice` hits `sakurifaisu`). `#19` keep `5540` **`Royal Offering`** (`Tribute` is the TCG game term; `Sacrifice` collides).
+  - **Broken literalism / article fixes (`1C.1`, `§4.5`, `#11`/`#14`):** `5332` **`Feint Plan`**, `5441` **`Curse of the Royal Family`** (matching `5231` `Temple of the Royal Family`).
+  - **Series wording incorporated with Yugipedia literal (`DEC-015`, `#16`):** `5508` **`Large Wooden Man Inpachi`**; Inpachi siblings `5876`/`6172`/`6093` should follow (`Wooden Man` for `木人`).
+  - **Katakana-faithful redirect (`§5.8`, `#21`):** `5589` **`Death Dendle`** (`デンドル`, matching TCG `Dendle`).
+  - **Keeps:** `#2` `4952` `Law of the Tribe` (one rendering of `一族`, matching `8344`/`13703`), `#20` `5550` `Dragon's Blood Relative` (Yugipedia primary over redirect).
+  - **Round 3 Bucket A conventions (now settled):** Egyptian Gods use Yugipedia literals with `The` (`4998` `The Giant Divine Soldier of Obelisk`, `4999` `The Sky Dragon of Osiris`, matching `5000`); Yugipedia's non-`of` comma is dropped when stripping a seed dash (`Masked Witch Doctor Cursed Gyura`, `Vise Devil Viser Death`, `§4.4`); `属性` Spirit cards use `Name the X Spirit` order (`Ifrit the Spirit of Flames`, `Aquaria the Water Spirit`).
+
+### DEC-051 — Stage 2 Round 4 Bucket B Settlement Sweep (`#1`–`#6`)
+- **Date:** 2026-11-29
+- **Status:** Active
+- **Scope:** `dump/cards.jsonl` (`ocg_name`, `tcg_name`)
+- **Ruling:** Resolved all `6` Bucket B items from Stage 2 Round 4 (Batches 25–32, unlinked ids `5667`–`6544`). The owner approved the recommended option for every item except `#3` (option C). Totals: `4` card renames, `2` keeps, `0` external `ocg_text` cascade rows, `0` collisions. Reusable precedents:
+  - **`1C.4` anti-doubling with the TCG romanization as collision-avoider (`#1`):** `5704` **`Nin-Ken Wonder Dog`** (`忍犬` + `ドッグ`; Yugipedia `Ninja Dog` hits `ninja`; seed-only ` - ` stripped).
+  - **`Xに潜む者` → `One Lurking in the X` (family lock with `5219`, `#2`):** `5878` **`One Lurking in the Crater`**.
+  - **Proper names that are game/historical references stay romanized (`#3` C, `#4`, `#5`):** keep `5902` **`Ryukotsuki`** (`龍骨鬼` is the name of the final boss of the Famicom game *Getsu Fūma Den*, so it is a proper name, not a common compound; TCG `Ryu Kokki` misread `つ` as the sokuon `っ`; compare `5901` `Getsu Fuhma`); keep `6092` **`Watapon`** (coined creature name, TCG romanized, like `DEC-049` #10 `Hibikime`); `6222` **`Fuh-Rin-Ka-Zan`** (Takeda Shingen's motto; TCG romanization wins per `DEC-017`).
+  - **Colliding archetype phrase swapped, Yugipedia order kept (`DEC-049` #6, `#6`):** `6298` **`Kaibaman the Champion of Justice`** (Yugipedia `Ally of Justice` hits `aarii_obu_jasutisu`); `21432` `Legend of Justice - Kaibaman` should follow in its batch.
+
+### DEC-052 — Stage 2 Round 5 Bucket B Settlement Sweep (`#1`–`#15`) & `gaeru` / `kaeru` Romanization
+- **Date:** 2026-11-29
+- **Status:** Active (supersedes the `DEC-028` `13741` `Sleep Gaeru` keep)
+- **Scope:** `dump/archetypes.jsonl`, `dump/series.jsonl`, `dump/cards.jsonl` (`ocg_name`, `tcg_name`, `ocg_text`, `overriden_check`)
+- **Ruling:** Resolved all `15` Bucket B items from Stage 2 Round 5 (Batches 33–40, unlinked ids `6545`–`7642`). The owner approved the recommended option for every item except `#5` and `#9` (option B, keep) and replaced `#15` with a family-wide frog ruling. Totals: `21` card renames, `1` archetype rename, `1` series rename, `5` external `ocg_text` cascade rows (`3786`, `6435`, `7601`, `7646`, `9504`), `0` collisions. Reusable precedents:
+  - **Frog pun families are romanized from the kana, with lowercase locked strings (owner ruling, `#15`):** archetype `gaeru` (`ガエル`) → **`gaeru`** (`tcg_name` stays `Frog`) and series `kaeru` (`カエル`) → **`kaeru`** (`tcg_name` backfilled to `Toad`), so the lowercase-initial auditor rule matches both `Gaeru …` and `…gaeru`. Member names are the romanized Japanese reading (`DEC-006` Hepburn), not translations of the kanji puns: `6424` **`Desugaeru`**, `6426` **`Hikigaeru`**, `6603` **`Yomigaeru`**, `6604` **`Amagaeru`** (`悪魔ガエル` read `あまガエル`), `6614` **`Gaeru Sandesu`** (`・` → space), `7602` **`Kangaeru`**, `7788` **`Machigaeru`**, `7943` **`Uragaeru`**, `8145` **`Michigaeru`**, `8469` **`Kigaeru`**, `13741` **`Negaeru`**; `8809` **`Ikikaeru`**, `12642` **`Mochikaeru`**; keep `7601` **`Irekaeru`**, `9504` **`Sashikaeru`**. `3786` **`Amphibian Angel - Migaeru`** keeps its translated kanji prefix and closes `ミ・ガエル` into one word so the *Michael* pun reads clearly (owner follow-up). Owner follow-up: `11219` `ＥＭヒックリカエル` is linked to series `kaeru` and renamed **`Entermate Hikkurikaeru`** (`tcg_name` stays `Performapal Turn Toad`). Quoted `"Gaeru"` archetype references now read `"gaeru"`.
+  - **A Yugipedia-documented intended reading beats a katakana-literal redirect (`#9` B):** keep `7187` **`Hero Arrive`** (Yugipedia trivia: `ヒーローアライブ` was presumably meant as *arrive*; the TCG `A Hero Lives` is the mistranslation).
+  - **Custom seed wording kept when the Yugipedia literal would echo the English subtitle (`#5` B):** keep `6746` **`Trespassing Prohibited! No Entry!!`**.
+  - **`守護神` on the Exodia/Exxod pair → `the Defender God` (`#2`):** `6640` **`Exxod, the Defender God`** (matching `14367`); other `守護神` cards keep `Tutelary Deity` (`#11` keep `7222` `Tutelary Deity Pike`).
+  - **Other renames:** `6594` **`Disciple of Magic-Sealing`** (`封魔` family; `Sealed`/`Forbidden` collide), `6694` **`Layard the Liberator`** (TCG, Step 2), `6759` **`Mausoleum of the Dead Emperor`** (restores `死`), `7199` **`Valuable Armor`** (`1C.2`, redirect), `7357` **`Haunted Shrine of Mononoke`** (common noun `祠` translated, folklore `Mononoke` kept), `7374` **`Chimera, the King of Beasts`** (`DEC-043`, unlinked to series `kimaira`), `7477` **`Opening Shot of the Decisive Battle`** (`1C.1`, idiom `火蓋を切る`).
+  - **Keeps:** `6705` `Transformation into a Light God`, `6916` `Accumulated Blessings`, `6937` `Abaki` (Yugipedia/TCG primaries or coined names).
+
+### DEC-053 — Stage 2 Round 6 Bucket B Settlement Sweep (`#1`–`#12`)
+- **Date:** 2026-11-29
+- **Status:** Active
+- **Scope:** `dump/cards.jsonl` (`ocg_name`, `tcg_name`, `ocg_text`, `overriden_check`)
+- **Ruling:** Resolved all `12` Bucket B items from Stage 2 Round 6 (Batches 41–48, unlinked ids `7643`–`8851`). The owner approved the recommended option for every item except `#2` and `#4` (option B). Totals: `7` card renames, `5` keeps, `2` external `ocg_text` cascade rows (`3947`, `8491`), `0` collisions. Reusable precedents:
+  - **Katakana-faithful coined name beats a Yugipedia respelling (`#1`, `#6`):** `7659` `光帝クライス` → **`Kreis the Light Emperor`** (`クライス` = German *Kreis*, as the verified redirects spell it; Yugipedia primary `Chris` would be `クリス`; series `tei` keeps `Emperor` in `Name the X Emperor` order); `8157` `ダーク・ヴァージャー` → **`Dark Verger`** (TCG; `Verdure` would be `ヴァーデュア`).
+  - **TCG romanization of a kanji compound kept over a translation (`#4` B, `DEC-017`):** `7855` `邪神機－獄炎` → **`Darkness Gear - Goku En`** (TCG `Malevolent Mech - Goku En`; redirect `Imprisoning Flames` not adopted; real `－` kept).
+  - **TCG-romanized creature names of ordinary words kept (`#2` B, extends `DEC-051` #4 `Watapon`):** keep `7661` **`Hanewata`** over Yugipedia `Winged Cotton`.
+  - **Creator aligns with its settled Token (`#3`):** `7669` `ツクシー` → **`Horsetail`** (matching `3947` `Horsetail Token`; Yugipedia `Horse Tail` split not kept).
+  - **`1C.1` idiomatic plural over a katakana-literal singular (`#9`):** `8377` `キング・オブ・ビースト` → **`King of the Beasts`** (TCG).
+  - **`[Epithet][Name]` with no `－` → `Name, Epithet` (`#11`, `DEC-042` #1):** `8474` → **`Northwemko, Beautiful Goddess of Salvation`** (TCG/current spelling over redirect `Norsewemko`).
+  - **Step 3 custom over an arbitrary TCG idiom when Yugipedia has nothing (`#12`, `DEC-021`):** `8504` `無抵抗の真相` → **`Truth Behind Non-Resistance`** (`tcg_name` backfilled to `Wolf in Sheep's Clothing`).
+  - **Keeps:** `7930` `Bamboo Head Wood Chips` (Yugipedia literal over idiomatic redirect), `8231` `Tsubame Gaeshi` (historical technique name, `DEC-051` #3), `8363` `Core Reinforcement` (TCG; redirects `Re-Training`/`Refining of the Core` not adopted), `8433` `Featherizer` (redirect `Phoedelyzer` unverified etymology).
+
+### DEC-054 — Stage 2 Round 7 Bucket B Settlement Sweep (`#1`–`#15`)
+- **Date:** 2026-11-29
+- **Status:** Active
+- **Scope:** `dump/cards.jsonl` (`ocg_name`, `tcg_name`, `ocg_text`, `overriden_check`)
+- **Ruling:** Resolved all `15` Bucket B items from Stage 2 Round 7 (Batches 49–56, unlinked ids `8853`–`10341`). The owner approved the recommended option for every item except `#9`, `#10` and `#13` (option B, keep). Totals: `12` card renames, `3` keeps, `1` external `ocg_text` cascade row (`9977`), `0` collisions. Reusable precedents:
+  - **Katakana-faithful Yugipedia spelling over a TCG pun respelling (extends `DEC-053` #1, `#1`):** `8904` `灼熱工の巨匠カエン` → **`Kaen, the Scorching Engineering Master`** (not TCG `Kayenn`; the `DEC-050` `Jowgen`/`Kycoo` TCG-spelling rule applies only where Yugipedia's form needs macrons).
+  - **`[Title of Noun][Name]` with no `－` → `§4.4` of-comma, keeping Yugipedia wording (`#2`):** `9012` **`King of Ashes, Ash Gash`**.
+  - **One spelling per character name across a family (`DEC-046` #6, `#3`):** `9130` **`Roardrake's Mane`**, matching `8119` `Naturu Roardrake`.
+  - **TCG-romanized coined creature names kept (`DEC-051` #4 / `DEC-053` #2, `#4`):** `9327` `マジオシャレオン` → **`Majioshaleon`** (TCG) over Yugipedia `Reallytrendyleon`.
+  - **Colliding word swapped, existing anti-doubling kept (`DEC-049` #6, `1C.4`, `#5`):** `9567` `鍵戦士キーマン` → **`Key Man the Clavis Combatant`** (Yugipedia `Warrior` hits `woriaa`; `Clavis` avoids `Key … Key`).
+  - **`鬼神` read `きしん` → `Fierce God` (extends `DEC-035`, `#6`):** `9677` **`Fierce God Barrage`**, matching `11635`/`14493`/`14662`; `Oni` stays reserved for the `おに` reading.
+  - **Novel `1C.4` pair `ウニ` + `アーチン` → `Echinoid` + `Urchin` (`#7`):** `9682` **`Explosive Echinoid —Bomb Urchin—`**.
+  - **Yugipedia/TCG pun translation over a custom romanized interjection (`DEC-021`, `#8`):** `9686` `ギョッ！` → **`Oh F!sh!`**.
+  - **Verified redirects where the Yugipedia/TCG word collides (`DEC-025`/`DEC-033`, `#11`, `#12`):** `9781` **`Regretful Complaint`** (`Heartfelt` hits `haato`), `9938` **`Resilience`** (`Counterforce` hits `kauntaa`).
+  - **Novel `1C.4` pair `鉄` + `アイアン` → `Steel` + `Iron` (`#14`):** `9976` **`Ironhammer the Steel Giant`** (`9977` text cascaded).
+  - **German loanword umlaut restored without a verified redirect (`DEC-045`, `#15`):** `10275` **`Tannhäuser Gate`** (`tcg_name` backfilled to `Tannhauser Gate`).
+  - **Keeps (owner chose option B):** `9724` **`Korobokkuri`** and `9725` **`Matsubokkuru`** (`#9`/`#10`; romanized coined names that pun on the Ainu folklore *Korobokkuru*, consistent with the `DEC-028`/`DEC-029` folklore-name keeps; Yugipedia `Acorn Fairy`/`Pinecone Fairy` not adopted); `9945` **`Variable Form`** (`#13`; kept over the katakana-literal `Valuable Form`).
+
+### DEC-055 — Stage 2 Round 8 Bucket B Settlement Sweep (`#1`–`#16`)
+- **Date:** 2026-11-29
+- **Status:** Active
+- **Scope:** `dump/cards.jsonl` (`ocg_name`, `tcg_name`, `ocg_text`, `overriden_check`)
+- **Ruling:** Resolved all `16` Bucket B items from Stage 2 Round 8 (Batches 57–64, unlinked ids `10342`–`12091`). The owner approved the recommended option for every item except `#7` and `#14` (option B). Totals: `10` card renames, `6` keeps (`9` cards), `1` external `ocg_text` cascade row (`10710`), `0` collisions. Reusable precedents:
+  - **`Xに潜む者` template extended (`DEC-051` #2, `#1`):** `10354` **`One Lurking in the Depths`** (`Abyss` hits `abyss`; `Depths` stays for `深淵`). `20061` `Jungle Dweller` should follow in its batch.
+  - **Seed-only dash stripped even when Yugipedia itself carries it, if the JA has only a space (`§4.2`, `#2`):** `10410` **`Terror Fang Wolf Diawolf`**.
+  - **`鳥獣` inside a card name takes the locked race term `Bird-Beast` (`DEC-011`, `#4`):** `10530` **`Zero Bird-Beast Sylphine`**.
+  - **Japanese misspellings of real English words restored (`1C.2`, `#5`):** `10584` `ビビット騎士` → **`Vivid Knight`** (TCG).
+  - **Katakana-faithful coined name over a Yugipedia respelling (`DEC-053` #1, `#6`, `#16`):** `10709` **`Mechquipped Angel Enginel`** (`エンジネル`; `10710` text cascaded); `12090` `天帝アイテール` → **`Aither the Heavenly Emperor`** (Greek *Aither*; series `tei` `Name the X Emperor` order).
+  - **New `1C.4` pair `姫` + `プリンセス` inside a portmanteau → `Damsel` (owner ruling, `#7` B):** `10763` **`Ghost Damsel —Pumprincess—`** (parallels `4105` `Ghost Monarch —Pumpking—`).
+  - **Locked term inside a kanji pun (`DEC-011`/`DEC-049` #4, `#8`):** `11024` `墓地墓地の恨み` → **`Grudge from the Cemetery`** (Yugipedia `Grave` → locked `Cemetery`).
+  - **Ordinary katakana words translated (`DEC-021`, `#9`):** `11180` `ギャクタン` → **`Wiretap`** (TCG). Variant `3643` aligned as **`Wiretap (Tag Force 6)`** (owner-approved follow-up).
+  - **Tier 3b ruby-only pun romanized with `DEC-006` Hepburn (owner ruling, `#14` B):** `11556` `大狼雷鳴` [`オオカミナリ`] → **`Ookaminari`** (Yugipedia `Great Wolf Thunderclap` not adopted; compare `DEC-054` `Korobokkuri`).
+  - **Keeps:** `10464` **`Kamaitachi`** (folklore pun, romanized), `11166` **`Doble Passe`**, `11211` **`Foucault's Magical Stone`** (Yugipedia primary over redirect), `11372` **`Sentry Canine - Watch Dog`** (`1C.4` anti-doubling; `Guard Dog` is `6697`), `11373` **`Lightning —Sekka—`**, and the `超戦士` family **`Super Combatant …`** (`11965`, `12000`, `12014`, `12015`; one rendering per prefix, matching `11986`/`12797`).
+
+### DEC-056 — Stage 2 Round 9 Bucket B Settlement Sweep (`#1`–`#19`)
+- **Date:** 2026-11-29
+- **Status:** Active
+- **Scope:** `dump/cards.jsonl` (`ocg_name`, `tcg_name`, `ocg_text`, `overriden_check`)
+- **Ruling:** Resolved all `19` Bucket B items from Stage 2 Round 9 (Batches 65–72, unlinked ids `12092`–`13803`). The owner approved the recommended option for every item except `#11` and `#17` (option B). Totals: `13` card renames, `6` keeps, `2` external `ocg_text` cascade rows (`3995`, `12396`), `0` collisions. Reusable precedents:
+  - **`帝` Monarch family renders `Emperor` even when unlinked to `tei` (`#1`, `#6`):** Squires take `Name the X Emperor's Squire` (`12093` **`Idea the Heavenly Emperor's Squire`**, katakana-faithful Greek *idea* over Yugipedia/TCG `Edea`, pairing `12092` `Eidos`); `12310` **`Great Tenma Emperor`** (`Monarch` stays reserved for `王`).
+  - **Verified redirect over an inaccurate Yugipedia primary (`#3`):** `12149` `刻印の調停者` → **`Arbiter of the Seal`**.
+  - **Kana pun romanizations (`#4`, `#5`):** keep `12150` **`Yokoshimauma`**; `12309` `龍大神` (`りゅうおおかみ`, wolf pun) → TCG **`Ryu Okami`** (`DEC-017` short-vowel TCG romanization).
+  - **Deliberately altered katakana followed over the real-world name (`§5.8`, `#7`):** `12395` `ヴェーヌ` → **`Vennu, Bright Bird of Divinity`** (`12396` text cascaded).
+  - **One rendering per shared Japanese prefix (`DEC-041` #7, `#8`, `#9`):** `機動要塞` → `Mobile Fortress` (`12513` **`Metalhold the Mobile Fortress`**, matching `9520`); `巨神竜` → `Giant Divine Dragon(s)` (`12363` **`Ruins of the Giant Divine Dragons`**, matching `12360`; `3995` token text cascaded).
+  - **Esprit family translated (`#10`):** `12759` **`Esprit Bird - Messenger Pigeon`** (`伝鳩` = message-carrying pigeon; Yugipedia `Legendary` rejected as `1C.1`), alongside Bucket A `Shinobi Crow` / `Diviner Crane` / `Princess Peahen` / `Prince Peacock`. Esprit Shade `19170`/`19171` should follow.
+  - **Deity names romanized unhyphenated when the ruby is the name (owner ruling, `#11` B):** `12765` `河伯` [`カワノカミ`] → **`Kawanokami`** (verified redirect).
+  - **Tier 3b kanji-layer Yugipedia primary over a custom ruby romanization (`#12`):** `12767` **`Glutton the Eater of Millions`**.
+  - **Latin-capital words inside quoted names title-cased to match the family (`#13`):** `12824` **`"Resort" Staff - Charming`** (matching `12827` `SPYRAL Resort`).
+  - **Ordinary-word creature puns translated (`DEC-049`, `#15`):** `13456` **`Disdainful Bird-of-Paradise`** (Yugipedia).
+  - **Swap only the colliding word (`DEC-049` #6, `#16`):** `13632` **`Ruthless Drop Off`** (Yugipedia/TCG `Heartless` hits `haato`).
+  - **Keeps:** `12145` **`Illumi'raj`**, `13252` **`Ama-no-Iwato`** (folklore proper noun, `-no-` hyphenation), `13633` **`Mamemaki`** (owner ruling `#17` B: TCG-romanized cultural custom kept, like `Tsubame Gaeshi`), `13665` **`Flying Dragon Boat - Fandora`**, `13783` **`Foreseeing Ledger`** (Yugipedia primary over redirects).
+
+### DEC-057 — Stage 2 Round 10 Bucket B Settlement Sweep (`#1`–`#16`)
+- **Date:** 2026-11-30
+- **Status:** Active
+- **Scope:** `dump/cards.jsonl` (`ocg_name`, `tcg_name`, `ocg_text`, `overriden_check`)
+- **Ruling:** Resolved all `16` Bucket B items from Stage 2 Round 10 (Batches 73–80, unlinked ids `13804`–`15984`). The owner approved the recommended option for every item except `#1` B, `#4` B, `#15` B and `#12` (owner custom string). Totals: `12` card renames, `4` keeps, `1` external `ocg_text` cascade row (`13999`), `0` collisions. Reusable precedents:
+  - **Romanized Japanese kept for `雷`/kaminari puns and katakana Japanese words (owner rulings `#1`, `#15`, extends `DEC-055` #14 `Ookaminari`):** keep `13936` **`Kaminari-sama of the Everlasting Summer`** (folk thunder-god name inside the summer pun) and `15723` **`Daikaminari Giclops`** (katakana `ダイカミナリ`), over Yugipedia's `Thunder God` / `Gigathunder`.
+  - **Tier 3b ruby-reading pun on an ordinary Japanese word keeps the ruby romanization (owner ruling `#4`, settles `DEC-055` #14 vs `DEC-056` #12):** keep `14106` `隅烏賊` [`スミイカ`] **`Sumiika`** over Yugipedia's kanji-layer `Corner Squid`. `DEC-056` #12 (kanji-layer Yugipedia primary) still applies where the ruby is not itself the spoken everyday word.
+  - **Ateji for an everyday Japanese object → word-spaced Hepburn (owner custom, `#12`):** `15508` `禰須三破鳴比` [`ネズミハナビ`] → **`Nezumi Hanabi`** (not Yugipedia `Mouse Firework`, not the unspaced redirect `Nezumihanabi`).
+  - **Katakana-faithful mythological names (`DEC-053` #1, `#2`, `#6`):** `14000` **`Goddess Verdandi's Guidance`** (`13999` text cascaded), `14362` **`Freia's Apple`** (Wagner's `フライア`, verified redirect).
+  - **Coined romanizations translated when Yugipedia translates both parts (`DEC-021`, `#3`):** `14048` **`Norito Master in Black Raiment`**.
+  - **Verified redirect over a broken-literal primary (`1C.1`, `#5`) or a custom avoider (`#11`):** `14155` **`Dark Factory of Increased Production`**; `15058` **`Smiling Prosperity`** (Yugipedia `Smile` hits `sumairu`).
+  - **Family `the` added to a Yugipedia `Name, Epithet` string (`DEC-041` #2, `#8`):** `14484` **`A-vida, the Twin Star God`** (matching `9997`/`12762`).
+  - **Onomatopoeia puns translated by a verified redirect without added TCG punctuation (`DEC-054` #8, `#9`):** `14707` **`Bangpoline`**.
+  - **Step 3 katakana-English over an arbitrary TCG pun rename (`DEC-053` #12, `#10`):** `14840` **`Tune Knight`** (TCG `Squeaknight` backfilled to `tcg_name`).
+  - **Swap only the colliding word (`DEC-056` #16, `#13`):** `15529` **`Coordineral the Crystal Transferer`** (`Gem` hits `jemu`).
+  - **Seed dash → of-comma on `[Title of Noun][Name]` (`DEC-054` #2, `#14`):** `15720` **`Heavenly Wings of Wind, Miradora`**.
+  - **Closed standard spelling as a collision-avoider (`#16`):** `15769` `Ｅ．Ｍ．Ｒ．` → **`Electromagnetic Railgun`** (`Electro-Magnetic` hits case-sensitive `Magnet`).
+  - **Keep:** `14606` **`Kakuriyo-no-Chizakura`** (`#7`; Yugipedia `Afterlife` hits `higan`). `19534` `カクリヨ` rendering is left to its own batch.
+
+### DEC-058 — Stage 2 Round 11 Bucket B Settlement Sweep (`#1`–`#26`)
+- **Date:** 2026-11-30
+- **Status:** Active
+- **Scope:** `dump/cards.jsonl` (`ocg_name`, `tcg_name`, `ocg_text`, `overriden_check`)
+- **Ruling:** Resolved all `26` Bucket B items from Stage 2 Round 11 (Batches 81–88, unlinked ids `15986`–`19744`). The owner approved the recommended option for every item except `#8` B, `#18` B and `#21` B. Totals: `19` card renames, `7` keeps, `0` external `ocg_text` cascade rows, `0` collisions. Reusable precedents:
+  - **Verified redirect over an empty Yugipedia translation (baseline = TCG page title) when it is katakana-faithful (`DEC-053` #1, `#1`, `#2`):** `16009` **`Benghalances of the Samsaric Cycle`**, `16231` **`Exoskeletal Dragon Gaiarm`**.
+  - **Deity names spelled out in the ruby → unhyphenated romanization (`DEC-056` #11, `#7`, `#10`):** `16936` **`Yatonokami`**, `17267` **`Yakusaikazuchinokami`** (supersedes the older `-no-` hyphenation for deity names; place/ritual names such as `Ama-no-Iwato` are unaffected).
+  - **Romanized pun names with a real `－` keep the dash and take `DEC-006` long vowels (owner `#8` B):** `17158` `席取－六双丸` → **`Sekitori - Musoumaru`** over the descriptive Yugipedia = TCG `Musical Sumo Dice Games` (TCG backfilled to `tcg_name`).
+  - **TCG romanization adopted for a Shinto-treasure name (owner `#18` B, `DEC-017`):** `18851` **`Tokusano Shinkyojin`** (TCG; `tcg_name` now null). Compare the `13252` `Ama-no-Iwato` keep.
+  - **Ruby romanization of a kanji/ruby `かみがみ` pun (owner `#21` B):** `19169` `折々の紙神` → **`Oriori no Kamigami`** (verified redirect, word-spaced) over the kanji-layer Yugipedia primary; narrows `DEC-056` #12 when the ruby is a spoken Japanese phrase.
+  - **`[Epithet] [Name]` with no `－` → `Name, Epithet` even when Yugipedia carries a dash (`DEC-053` #11 / `DEC-055` #2, `#12`, `#13`):** `17737` **`Johan and Ruby, Unleasher of the Legend`**, `17806` **`Death Caster, Correspondent from the Demon World`**.
+  - **Tier 3b spoken-ruby default (`DEC-001`, `#14`):** `17799` **`Samsara Calico Cat`**.
+  - **Ordinary-word puns translated by Yugipedia (`DEC-021`, `#15`, `#24`):** `18491` **`Yurara, the Giddy and Curious Fox-o'-Wisps`**, `19527` **`White-Eye Pressure`**; `#17` `18815` **`Magic Star Ulka`**.
+  - **`王` + `キング` anti-doubling (`1C.4`, `#16`):** `18795` **`Dragon Monarch King Rex`** (matching `18794` `Double-Headed Dragon King Rex`).
+  - **`炎` + `フレイム` anti-doubling via verified redirect (`#19`):** `19076` **`Flametongue the Blazing Magical Blade`**; sibling `21819` `炎魔刃レーヴァテイン` follows `Blazing` in its batch.
+  - **TCG-romanized coined creature names (`DEC-054` #4, `#20`):** `19079` **`Zuttomozaurus`**.
+  - **Altered katakana followed with `DEC-006` long vowels (`DEC-056` §5.8, `#22`):** `19164` **`Snack-Nibbling Ooyatsuhime & Tsumamuhime`**.
+  - **Series lock beats an anti-doubling custom (`DEC-015` Priority 1, `#26`):** `19726` **`Illusory Flame Swordsman —Mirage Swordsman—`** (`Phantom` hits `fantomu`; `DEC-026` `Illusory`); `21430` follows in its batch.
+  - **Keep:** `16184` `Ms. Amabie` (`#3`), `16383` `Seer of the Time Flower - Fleur de Sage` (`#4`, `1C.4`), `16834` `Kareiha Leaplaice` (`#5`), `16847` `Irohamomiji` (`#6`), `17259` `Kahyoreigetsu` (`#9`), `19488` `Mokomokko` (`#23`, katakana-faithful over TCG `Mokomoko`), `19534` `Detachment from the Netherworld` (`#25`, parallel with `16275`/`17480`).
+
+### DEC-059 — Stage 2 Round 12 Bucket B Settlement Sweep (`#1`–`#17`) & Romanized-Katakana Support Rule
+- **Date:** 2026-11-30
+- **Status:** Active
+- **Scope:** `dump/cards.jsonl` (`ocg_name`, `tcg_name`, `ocg_text`, `overriden_check`)
+- **Ruling:** Resolved `16` of the `17` Bucket B items from Stage 2 Round 12 (Batches 89–96, unlinked ids `19746`–`900036`). The owner approved the recommended option for every item except `#7` B, `#9` (owner custom) and `#11` B. `#2` (`20210` `Gogatsubyo`) is held and re-queued under the new rule below. Totals: `16` card renames, `3` external `ocg_text` cascade rows, `0` collisions. Reusable precedents:
+  - **Romanized katakana needs source support (owner rule, `#3`):** a name that keeps an ordinary katakana word as romanized Japanese is kept only when the TCG name, the Yugipedia primary or a Yugipedia redirect also keeps it romanized; otherwise it is translated. Earlier keeps that fail this test are re-queued for owner choice (`Korobokkuri`, `Ookaminari`, `Yokoshimauma`, `Sumiika`, `Kaminari-sama`, `Kakuriyo-no-Chizakura`, `Kareiha`, `Tsubame Gaeshi`, the Three Sacred Treasures). Narrows `DEC-054` #9/#10, `DEC-055` #14, `DEC-056`, `DEC-057` #1/#4/#7 and `DEC-058` #5. Series locks (`kaeru`) still win (Priority 1).
+  - **Ordinary katakana words translated (`#3`):** `20426` **`Electromagnetic Shrimp`** (Yugipedia).
+  - **TCG romanization of a festival game adopted (owner `#7` B, compare `DEC-056` #17 `Mamemaki`):** `21241` **`Shateki`**.
+  - **Verified redirect romanizing a homophone pun (owner `#11` B):** `22182` **`Shichigosan Shugo`**.
+  - **`超電導` prefix → `Superconductive`, with `Name the X` family order (owner `#9`, `#10`; matching `12581` `Imperion Magnum the Superconductive Battle Machine`):** `21751` **`Linear Magnum ± the Superconductive Combatant`**, `22137` **`Plasma Magnum the Superconductive Battle Knight`**.
+  - **Series string inserted into the family template (`DEC-015`, `#4`):** `20604` **`Prayers with Eyes of Blue`**.
+  - **New `1C.4` pairs:** `女王` + `クイーン` → `Regina` (`#1`, `20203` **`Cosmo Queen the Regina of Prayers`**); `胞` + `スポーア` → TCG `Seed` (`#6`, `21144` **`Spore the Fairy Seed`**).
+  - **Faithful TCG over an empty Yugipedia translation (`DEC-021`, `#5`):** `20700` **`Dragon of Illumination, Sanctuary's Shield`**.
+  - **Swap only the colliding word (`#8`):** `21746` **`Monarch of the Heat Shimmer Palace`** (`Haze` hits `heizu`).
+  - **Tier 3b spoken-ruby default (`DEC-001`, `#12`):** `22332` **`Suspicious Rain`**.
+  - **Verified redirect over a custom avoider or broken-literal primary (`#13`, `#14`):** `22532` **`Transient Masquerader of Illusion`**, `22534` **`Diabrocken of the Ghost Light`**.
+  - **Norse diacritic restored (`#15`):** `22710` **`Rainbow Bridge Bifröst`**.
+  - **Non-`of` comma dropped (`§4.4`, `#16`):** `22999` **`Citadel in the Sky Coulomb`**.
+  - **Ordinary-word pun translated (`#17`):** `23834` **`Secret Crane Princess Who Returns a Favor`**.
+
+### DEC-060 — Romanized-Name Audit Rulings (`DEC-059` rule; queue `#6`, `#15`, `#17`, `#20`–`#27`)
+- **Date:** 2026-11-30
+- **Status:** Active
+- **Scope:** `dump/cards.jsonl` (`ocg_name`, `tcg_name`, `ocg_text`, `overriden_check`)
+- **Ruling:** Owner rulings on the first audit items under the `DEC-059` romanized-name rule (TCG / Yugipedia primary / Yugipedia redirect support). Totals: `13` card renames, `1` external `ocg_text` cascade row (`11155`), `0` collisions. The other audit items (`#1`–`#5`, `#7`–`#14`, `#16`, `#18`, `#19`) stay queued.
+  - **Renames:** `7681` **`Magatama of Yasaka`** (`#6` B; the Three Sacred Treasures template, keeping both romanized words). The `死神` family takes each card's own Yugipedia primary (`#17` C): `4090` **`Card-Hunting Grim Reaper`**, `4159` **`Dokuroizo the Grim Reaper`**, `7641` **`Tour of the Grim Reaper`**, `17252` **`Return of the Reaper`**, `5150` **`Death God Boomerang`**, `8681` **`Call of the Death God`**, `11157` **`Great Scythe of the Death God - Deathscythe`** (supersedes the `Shinigami` keep in `DEC-018`/Round 6). The `六武` family (owner custom, `#21`): `Rokubu` → **`Six War`**, matching the `六武式` → `Six Warstyle` siblings (`Warrior` hits `woriaa`): `8054` **`Documents of the Six War`**, `8602` **`Gate of the Six War`**, `9342` **`Temple of the Six War`**, `9544` **`Six War School Dual Wield`**, `13314` **`Stealthy Six War`**.
+  - **Further grounds for keeping a romanization (exceptions to the `DEC-059` support test):**
+    - **The official Korean name keeps it:** `16834` `Kareiha Leaplaice` (`#15`), `10464` `Kamaitachi` (`#22`), `16936` `Yatonokami` (`#24`).
+    - **Series-wide romanized family:** the Yokai Girls stay romanized (`12312` `Fuyu Sakura`, `#23`; with `Haru Urara` and `Yashiki Warashi`).
+    - **Reference to a real game character:** `5902` `Ryukotsuki` is kept, and the TCG's `Ryu Kokki` is treated as a romanization error rather than a DEC-017 spelling to follow (`#20`).
+    - **Consistency with established cards:** `7804` `Red Oni` (with the other `Oni` cards, `#25`) and `22708` `Yomi Heavenly Circle` (with `5521` `Ship to Yomi`, `#26`).
+  - **A null `tcg_name` counts as TCG support:** `17259` `Kahyoreigetsu` is the official TCG name itself (`tcg_name` null under `DEC-016`), so it already passes (`#27`, queued in error).
+
+### DEC-061 — Romanized-Name Audit Completion (`DEC-059` rule; queue `#1`–`#5`, `#7`–`#14`, `#16`, `#18`, `#19`)
+- **Date:** 2026-11-30
+- **Status:** Active
+- **Scope:** `dump/cards.jsonl` (`ocg_name`, `tcg_name`, `ocg_text`, `overriden_check`)
+- **Ruling:** The owner approved the recommended option on all remaining audit items. Totals: `17` card renames, `0` external `ocg_text` cascade rows, `0` collisions. These supersede the earlier romanization keeps in `DEC-048`, `DEC-052`, `DEC-053`, `DEC-054` #9/#10, `DEC-055` #14, `DEC-056`, and `DEC-057` #1/#4/#7.
+  - **Translated (Yugipedia unless noted):** `20210` **`Depresspard`** (TCG; the Round 12 `#2` hold), `4583` **`Crow Tengu`**, `5374` **`Inaba White Rabbit`**, `7680` **`Sword of Kusanagi`**, `7682` **`Mirror of Yata`** (with `7681` `Magatama of Yasaka`, `DEC-060`), `8231` **`Swallow Flip`**, `9724` **`Acorn Fairy`**, `9725` **`Pinecone Fairy`**, `11556` **`Great Wolf Thunderclap`**, `12150` **`Evil Horizontally-Striped Zebra`**, `13936` **`Thunder God of Everlasting Summer`**, `14106` **`Corner Squid`**.
+  - **Swap only the colliding word (`Afterlife` hits `higan`):** `14606` **`Blood Blossoms from the Netherworld`** (custom), matching `19534` `Detachment from the Netherworld`.
+  - **`物の怪`/`もののけ` → `Wretched Ghost` on both cards:** `4569` **`Wretched Ghost of the Attic`** (TCG; `tcg_name` now null), `7357` **`Haunted Shrine of Wretched Ghosts`**.
+  - **`打ち出の小槌` → verified redirect `Mallet of Luck`:** `6541` **`Mallet of Luck`**, `3578` **`Speed Spell - Mallet of Luck`**.
+  - **Keep (`#16`):** `17267` `Yakusaikazuchinokami`; the TCG's partly romanized `Yakusa` counts as support for a deity name.
