@@ -44,6 +44,7 @@ Authoritative log of baseline policy rulings and resolved batch precedents for `
 * **Normal Monster Flavor Text (`DEC-007`):** Hold for human review if prose contains any word overlapping a locked game term (legacy TCG *or* migrated OCG) or Rush Duel series flavor references. Unambiguous Monster Race `-Type` → `-Race` fixes may be auto-applied.
 * **Final-Item `-Race` (`DEC-009`):** Append `-Race` **only to the final race** in multi-race lists (`Beast-Warrior, Plant, Beast, and Insect-Race`).
 * **Quoted Names in Text (`DEC-071`):** Speed Spell cards quote their full name (`"Speed Spell - X"`); ` (Tag Force Special)` variants quote the base name. Printed-quote names stay doubled (`""Case of K9""`). Family and Token quotes use OCG names, never TCG (`"Drunken"`, `"Tingling Token"`).
+* **Rush race `魔導騎士族` = `Magical Knight` (`DEC-071`):** owner keep; Master `魔導騎士` names stay `Spellcraft Knight`.
 * **Hands-Off UCTM Prose (`DEC-010`):** Never rewrite/paraphrase existing Ultimate Card Text Mod text (keep `Select`/`Choose`, `(s)`). Standardize plural-hedge `Cemetery` as **`Cemetery(ies)`**. Use **`choose`** for non-targeting selection in brand-new drafts.
 
 ---
@@ -983,4 +984,5 @@ Whenever JA pairs a kanji/native term with its exact katakana English equivalent
   - **Speed Spell vs. Tag Force self-references:** `Speed Spell - ` is part of the printed name, so Speed Spell cards quote their full name (`3417` → **`"Speed Spell - Instant Fusion"`**, matching `3455`). ` (Tag Force Special)` is a DB disambiguator, so those variants keep quoting the base name (`3479`, `3600`, `3721`, `3739`, `3774`).
   - **Printed-quote names keep doubled quotes:** all `67` `""…""` rows are correct: `61` wrap names with embedded quotes (skill §2), and the `6` fully-quoted names (`15287`–`15289`, `18843`, `19196`, `21385`) follow the official TCG printing (`""Infernoble Arms - Durendal""`). No change.
   - **Family / token quotes follow OCG names:** `5174` `"Dizzy"` (TCG) → **`"Drunken"`** (`酔いどれ`, `5171`/`5172`); `20204` `"Paralyzing Token"` (TCG) → **`"Tingling Token"`** (official OCG text 「シビレルトークン」, matching `Tingling Mushroom`).
+  - **Rush race `魔導騎士族` (owner choice):** keeps **`Magical Knight`** (TCG race name; `8` Rush texts incl. `20342`), distinct from Master `魔導騎士` card names (`Spellcraft Knight`, `4395`).
   - **Already correct:** `19521` quotes the current names `Saffira, Princess Deity of Dragons` (`11259`) and `Sauravis, the Ancient Holy Crowned One` (`12627`).
