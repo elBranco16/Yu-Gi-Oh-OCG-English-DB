@@ -560,9 +560,29 @@ def load_jsonl(path: Path) -> list[dict[str, Any]]:
 
 
 def write_jsonl(path: Path, rows: list[dict[str, Any]]) -> None:
+    """Write one dump table deterministically (fixed column order, rows sorted by primary key).
+
+    Card tables (`cards`, `rush_cards`, `gba_cards`) always use `CARD_COLUMNS`. Every other table keeps
+    the column order of its rows (as `load_jsonl` read them) and every row must have exactly the same
+    columns, so a non-card table is never rewritten with card columns.
+    """
+    table = path.stem
+    if table in DEFAULT_CARD_TABLES:
+        columns: list[str] = list(CARD_COLUMNS)
+    else:
+        columns = list(rows[0]) if rows else []
+        for row in rows:
+            if set(row) != set(columns):
+                raise ValueError(f"{path.name}: row columns {sorted(row)} differ from {sorted(columns)}; refusing to write")
+    pks = TABLE_PKS.get(table)
+    if pks and rows:
+        missing = [pk for pk in pks if pk not in columns]
+        if missing:
+            raise ValueError(f"{path.name}: rows lack primary-key column(s) {missing}; refusing to write")
+        rows = sorted(rows, key=lambda r: tuple(r[pk] for pk in pks))
     with path.open("w", encoding="utf-8", newline="\n") as f:
         for row in rows:
-            ordered = {col: row.get(col) for col in CARD_COLUMNS}
+            ordered = {col: row.get(col) for col in columns}
             f.write(json.dumps(ordered, ensure_ascii=False) + "\n")
 
 
