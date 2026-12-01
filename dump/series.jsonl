@@ -265,7 +265,7 @@
 {"series_id": "reidaazu", "ja_base": null, "ja_kana": "レイダーズ", "ocg_name": "Raider's", "tcg_name": null}
 {"series_id": "reijutsu", "ja_base": "霊術", "ja_kana": "れいじゅつ", "ocg_name": "Spirit Art", "tcg_name": "Spiritual Art"}
 {"series_id": "rejendo", "ja_base": null, "ja_kana": "レジェンド", "ocg_name": "Legend", "tcg_name": null}
-{"series_id": "reon", "ja_base": null, "ja_kana": "レオン", "ocg_name": "Chameleon", "tcg_name": null}
+{"series_id": "reon", "ja_base": null, "ja_kana": "レオン", "ocg_name": "-leon", "tcg_name": "Chameleon"}
 {"series_id": "ressha", "ja_base": "列車", "ja_kana": "れっしゃ", "ocg_name": "Train", "tcg_name": null}
 {"series_id": "resukyuu", "ja_base": null, "ja_kana": "レスキュー", "ocg_name": "Rescue", "tcg_name": "Rescue Squad"}
 {"series_id": "ribingudeddonoyobigoe", "ja_base": "リビングデッドの呼び声", "ja_kana": "リビングデッドのよびごえ", "ocg_name": "Call of the Living Dead", "tcg_name": "Call of the Haunted"}

@@ -669,3 +669,91 @@ Authoritative log of baseline policy rulings and resolved batch precedents for `
   - **`物の怪`/`もののけ` → `Wretched Ghost` on both cards:** `4569` **`Wretched Ghost of the Attic`** (TCG; `tcg_name` now null), `7357` **`Haunted Shrine of Wretched Ghosts`**.
   - **`打ち出の小槌` → verified redirect `Mallet of Luck`:** `6541` **`Mallet of Luck`**, `3578` **`Speed Spell - Mallet of Luck`**.
   - **Keep (`#16`):** `17267` `Yakusaikazuchinokami`; the TCG's partly romanized `Yakusa` counts as support for a deity name.
+
+### DEC-062 — Stage 3b Round 1 Bucket B Settlement Sweep (`#1`–`#10`) & Coined-Compound Series Case
+- **Date:** 2026-11-30
+- **Status:** Active
+- **Scope:** `dump/rush_cards.jsonl` (`ocg_name`, `tcg_name`, `ocg_text`, `overriden_check`), `DEC-015`
+- **Ruling:** Resolved all ten Bucket B items from Stage 3b Round 1 (Rush Batches 1–8). The owner approved the recommended option for every item except `#1` (owner custom), `#4` (owner custom) and `#5` C. Totals: `7` Rush card renames, `6` Rush `ocg_text` cascade rows, `0` collisions. Reusable precedents:
+  - **Coined-compound series match is case-insensitive (`DEC-015` amendment, `#5` C):** when a series name is fused into a coined lowercase portmanteau, the series counts as incorporated regardless of case. `Dwellchair X` and `Darkness Ri-chair-al` satisfy series `chea` `Chair`; `Multistrike`/`Nullstrike`/`Hyperstrike Dragon` satisfy `Strike Dragon`; `Infimythic Sword` satisfies `Mythic Sword`. All `7` `chea` cards keep their Yugipedia names.
+  - **Printed-glyph series kept inside a ruby expansion (owner custom, `#1`):** `24126` `Ｅαバーン・ドレイク` (`アーリーアクセス…`) → **`Early αccess Burn Drake`**, keeping the printed `α` of series `α Burn` inside the ruby reading `Early Access`.
+  - **Romanized pun pair kept together (owner, `#4`):** `23094` keeps **`Akutsuki Brassdes`** (verified redirect `Brassdes the Akutsuki` supports it, `DEC-059`), and its sibling `23230` returns to **`Akunori Brassdes`** (reverting the Round 1 Bucket A `Evil-Riding Brassdes`) so the `アクX` pun pair stays romanized.
+  - **Series string inserted into Rush puns (`DEC-015`, `#2`, `#3`):** `15455` **`Revival of the Bubble Era —Mirror Ball—`**, `16360` **`All for Naught —Collapse of the Bubble Era—`** (series `baburu` `Bubble Era`; `for` lowercase per §4.6).
+  - **Yugipedia translation over TCG romanization (`#6`, `#7`):** `23914` **`Japanese-Style Crimson Lady Riletta`**, `23915` **`Japanese-Style Blue Lady Linker`** (not `Wako Gozen` / `Waso Gozen`).
+  - **Family lock beats a lone Yugipedia order (`#8`, `#9`, `#10`):** keep `19767` `Skull Daemon of the Final Battle` (with `21274`); keep the `手Xドラコ` `X Draco` order on `19560`, `22409`–`22411`, `22415` (their Yugipedia baseline is only the TCG page title); `16186` → **`Mythic Sword Fairy Pickelon`** (custom, matching the `幻刃` family order).
+
+### DEC-063 — Stage 3b Round 2 Bucket B Settlement Sweep (`#1`–`#12`) & Rush Master-Archetype Flexibility
+- **Date:** 2026-11-30
+- **Status:** Active
+- **Scope:** `dump/rush_cards.jsonl` (`ocg_name`, `tcg_name`, `ocg_text`, `overriden_check`)
+- **Ruling:** Resolved all twelve Bucket B items from Stage 3b Round 2 (Rush Batches 9–16). The owner approved the recommended option for every item except `#2`/`#3` (B, with owner spelling), `#4` (owner custom) and `#8` (owner custom). Totals: `17` Rush card renames, `11` Rush `ocg_text` cascade rows, `0` collisions. Reusable precedents:
+  - **Rush cards need not carry a Master archetype string when a series pun fuses it (owner, `#2`, `#3`):** `カオス・ソルジャージ` (archetype `カオス・ソルジャー` + series `ジャージ`) → **`Chaos Soljersey`** (`18238`) and **`Chaos Soljersey —Envoy of the Drying—`** (`18249`), following Yugipedia and the `Soljersey` family, although the name drops the contiguous Master `Chaos Soldier`. The Rush checker's archetype-drop rule is advisory for Rush puns like this one; `audit_archetypes.py` covers Master only.
+  - **Ritual-pun blend (owner custom, `#4`):** `18278` `カオスのジャージ式` → **`Chaos Rijersey`** (`儀式` + `ジャージ`; avoids `ritua`, keeps the series as a case-insensitive coined compound per `DEC-062`).
+  - **Korean romanization supports a romanized Japanese name (owner, `#8`, `DEC-059` amendment):** `17910` `へのかっぱ` → **`Heno Kappa`**, since the official Korean card name keeps the romanized Japanese.
+  - **Series string inserted into a romanized pun (`DEC-015`, `#1`):** `16989` **`Kataomoi Dolphin`** (series `iruka` `Dolphin`).
+  - **Seed dash stripped when the Japanese has only a space (`DEC-055` #2, `#5`):** `16183` **`Beast Machine World Secret Art Fist of the Beast`**.
+  - **Loanword spelled as its real word, matching Master (`1C.2`, `#6`):** `エトランゼ` → **`Étranger`** / closed blend **`Étrangeyes`** on `16335`, `17313`, `17525`, `19779`, `21656`, `21684` (matching `12746` `Cipher Étranger`), in the family's `Name the Shadow Flowerfang X` order; `19790` → **`Clematis the Shadow Flowerfang Armor`** (family lock, `#7`).
+  - **Kanji fidelity over Yugipedia (`#9`):** `21304` **`Evasive Chaos Ninpou - Indigo Hidden Insect`** (`隠` = hidden).
+  - **One rendering per shared prefix (`DEC-041` #7, `#10`, `#11`):** `超魔` → `Super Magical`: `17008` **`Super Magical Base Magnum Overbase`**, `20142` **`Super Magical Machine Man Burning Overlord`**.
+  - **Real-word title over an altered TCG spelling (`1C.2`, `#12`):** `20044` **`Jundi of the Monumenthes`** (Arabic *jundi*, like sibling `Qadi`); old `Gunde of the Monumenthes` kept in `tcg_name`.
+
+### DEC-064 — Stage 3b Round 3 Bucket B Settlement Sweep (`#1`–`#18`) & Unsupported Master Strings in Rush Names
+- **Date:** 2026-11-30
+- **Status:** Active
+- **Scope:** `dump/rush_cards.jsonl` (`ocg_name`, `tcg_name`, `ocg_text`, `overriden_check`)
+- **Ruling:** Resolved all eighteen Bucket B items from Stage 3b Round 3 (Rush Batches 17–24). The owner approved the recommended option for every item except `#9` (B, keep current). Totals: `24` Rush card renames, `21` external Rush `ocg_text` cascade rows, `0` collisions. Reusable precedents:
+  - **A Master archetype string the Japanese does not contain is replaced, even when the current name or Yugipedia uses it (`#1`–`#4`, `#10`, `#14`, `#15`, `#17`):** `陰陽士` → **`Yin-Yang Combatant`** (`16159` `Sakakaze`, `17222` `Karatake`, `17515` `Shitotsu`, `17885` `Miginagi`, in Yugipedia's `Name the Yin-Yang X` order; `Warrior` needs `ウォリアー`); `聖` without `セイクリッド` → **`Holy`** (`21114` **`Pliage the Holy Shooting Star`**, `21301` **`Pliage the Stylish Holy Shooting Star`**, `18285` **`Holy Arms - Strabishop`**); `交換` → **`Swap`** (`16702` **`Deadly Business Card Swap`**, matching Master `11661` `Present Swap`; `Exchange` contains `change`); `幻影` (げんえい) → **`Illusion`** (`18623` **`Dulkmua, the Illusion of Skysavior`**). Apply the same swaps to remaining Rush cards with the pattern (`Sacred`: `17551`, `19669`, `21287`, `22040`, `23267`, `23743`–`23745`, `23770`, `23778`; `Warrior`: `16982`, `19780`) in their batches.
+  - **Coined katakana containing a Master archetype's sound keeps its Yugipedia/TCG spelling (owner, `#9`):** `19950` `プライム・ファントマイト` keeps **`Praime Phantomite`** although `ファントマイト` is not `ファントム`; the Rush checker's unsupported-string rule is advisory for such coinages.
+  - **Master archetype string restored inside a Rush pun (`#6`, extends `15684` `Elekic Ampoule`):** `15412` `エレキッス` → **`Elekiss`** (`エレキ` → locked `Elek`).
+  - **Series string inserted (`DEC-015`, `#5`):** `20363` `夢中の誘い` → **`Delirium Invitation`** (`Delirium X` family).
+  - **Family order over a lone Yugipedia order (`DEC-062`, `#7`, `#10`, `#16`):** `15676` **`Folder Blitz of the Infinite Dream Strings`**; `23445` **`Pliage the Star Sanctuary`**; Skysavior base monsters in redirect order `Name the Skysavior Angel/Knight` (`18602` **`Soleil`**, `18603` **`Lua`**, `18604` **`Langa`**, `18605` **`Sael`**, `18606` **`Ciela`**, `18607` **`Dankus`**; TCG spellings where the redirects respell), matching `23071`/`23072`/`23073`.
+  - **Unsupported romanization translated (`DEC-059`, `#8`):** `19694` `オトモダチ！` → **`Friends!`** (Yugipedia).
+  - **Katakana-faithful redirect over a mis-heard Yugipedia primary (`#11`):** `16695` **`Road Magic - Raisealter`** (`レイズオルター`).
+  - **Article-less Yugipedia clause (`#12`):** `24134` **`Millennium Primitive Man Pushing Through`**.
+  - **Clipped katakana kept (`§5`, `#13`):** `15924` **`Thunderbeat Bassdru`**.
+  - **Unneeded disambiguator dropped (`#18`):** `23086` **`Speed Turn`** (no collision; `tcg_name` stays null since the official name is `Speed Turn`).
+
+### DEC-065 — Series `reon` Locked as Suffix `-leon` (Round 3 Stop-and-Ask)
+- **Date:** 2026-11-30
+- **Status:** Active
+- **Scope:** `dump/series.jsonl` (`reon`)
+- **Ruling:** Owner renamed series `reon` (`レオン`) from `Chameleon` to the suffix-style lock **`-leon`** (old `Chameleon` kept in `tcg_name` per `DEC-016`), following the `-cler` (`kuraa`) / `-Eyes Dragon` (`aizu_doragon`) precedent. Its members keep Yugipedia's `-leon` coinages (`17293` `Sickleon`, `17294` `Clawmeleon`, `17295` `Hot Infernleon`, `17296` `Metal Megaleon`, `17297` `Predator Gunleon`, `17298` `Ecdysis Caliguleon`, `17346` `Unknown Flyleon`, `18650` `Princessleon`), which now satisfy `DEC-015`. A suffix-style series lock is matched without its leading dash and case-insensitively (`DEC-062`). No card renames or `ocg_text` cascades were needed.
+
+### DEC-066 — Stage 3b Round 4 Bucket B Settlement Sweep (`#1`–`#30`) & Name-Initial `The` Comma
+- **Date:** 2026-11-30
+- **Status:** Active
+- **Scope:** `dump/rush_cards.jsonl` (`ocg_name`, `tcg_name`, `ocg_text`, `overriden_check`)
+- **Ruling:** Resolved all thirty Bucket B items from Stage 3b Round 4 (Rush Batches 25–32). The owner approved every recommended option; `#10` received an owner comma. Totals: `27` Rush card renames, `9` Rush `ocg_text` cascade rows, `0` collisions. Reusable precedents:
+  - **Comma after a name that begins with `The` (owner, `#10`):** when a `Name the Epithet` name itself starts with `The` (from `ザ`/`ジ`), separate it with a comma so the name stays legible: `23055` `絶望狂魔神ジ・エンド` → **`The End, the Divine Mad Demon of Despair`** (`神` → `Divine` keeps the series `Mad Demon of Despair` contiguous, `DEC-015`).
+  - **Coincidental lowercase Master strings inside English words are replaced (extends `DEC-064` `Swap`, `#11`, `#15`, `#16`):** `23066` **`Meeting with Despair`**, `15176` **`Dragon Encount`** (matching Master `23887` `Reindsurm Encount`), `15177` **`Retaliatory Dragon Strike`** (`counter`).
+  - **Bare `幻` without `ファントム` is not `Phantom` (`DEC-064`, `#17`, `#20`, `#24`, `#25`):** `16166` **`Roar of the First Fantasy`**, `16340` **`Night Vision the Illusory Pigeon Knight`**, `15460` **`Ghost's Binding`** (`死霊` → `Ghost`, `DEC-050`); `サメ` is not `Shark` → `15198` **`Battle Fish Samegalon`** (TCG romanization). `幻竜` keeps the locked race term `Phantom Dragon` (`22093`).
+  - **Non-`kaosu` `混沌` in a comma-family title → `Turmoil` (`#29`):** `17000` **`Raidacross Ash, Hero of Turmoil`** (siblings `Raidacross, Hero of the Dawn/Dusk`; Master `15477` `Valkyria of Turmoil`). `DEC-028` `Chaotic` stays for adjectival `Name the Title` cases.
+  - **Heart puns may drop Master `heart` (`DEC-063`, `#22`, `#26`, `#27`):** keep `15823` `Counter Pigeons`, `16339` `Blasting Pigeon`, `16364` `Pigeon Clown Clock`.
+  - **`帝` family (`DEC-056`, `#1`–`#4`):** `18947` **`Wilhel the Genius Wisdom Emperor`**; real-word **`Lindorm`** (`22093` **`Lindorm the Phantom Dragon Emperor`**, `22094` **`Lindorm the Dragon Emperor`**); `22465` **`By Order of the High Emperor`**.
+  - **Real-word / katakana-faithful redirects (`1C.2`):** `17862` **`Alien Count of the White Dwarf, St. Germain`**, `18590` **`Voidvelg Kataphraktos`**, `15162` **`Dark Liberation`**, `15152` **`Answerer the Magical Swordsman`**, `15151` **`Windcaster Torna`**, `21847` **`Tamatamagachance`** (family closed form).
+  - **Anti-doubling / unsupported romanization:** `15202` **`Thunder the Lightning`** (`DEC-059`), `16672` **`Thunderbold the Lightningfire Deity`** (sibling `19544` to follow), `15432` **`Piercing Impact Dragon Bunker Strike`**; family wording over `1C.4` on `15449` **`Post-Apocalyptic Beast Machine World Beast Gear World`**.
+  - **Other:** `16141` **`Tama the Death Reverser`** (`DEC-059`, Yugipedia), `16682` **`Plate Cut Kushiro the Shichirin Samurai`**, `22222` **`Royal Princess of the Baahnderworld, Meeeg-chan`** (`§4.4`), `16721` **`Beast Fooler`** (`DEC-053` #12).
+
+### DEC-067 — Stage 3b Round 5 Bucket B Settlement Sweep (`#1`–`#16`)
+- **Date:** 2026-12-01
+- **Status:** Active
+- **Scope:** `dump/rush_cards.jsonl` (`ocg_name`, `tcg_name`, `ocg_text`, `overriden_check`)
+- **Ruling:** Resolved all sixteen Bucket B items from Stage 3b Round 5 (Rush Batches 33–40, unlinked ids `17006`–`22872`). The owner approved every recommended option. Totals: `17` Rush card renames, `4` Rush `ocg_text` cascade rows, `0` collisions. Reusable precedents:
+  - **Kanji + katakana `Turtle` anti-doubling (`1C.4`, `#1`, `#2`):** `亀` fused with `タートル` → **`Tortoise`** for the kanji: `17281` **`Boosturtle the Accelerated Tortoise`**, `17299` **`Spyturtle the Observational Tortoise`** (Yugipedia `Name the Epithet` order, seed dash dropped).
+  - **Unsupported Master strings replaced (`DEC-064`, `#10`, `#14`, `#15`):** `穴` → **`Pit`** (`18708` **`Goblin Pitdigging Captain`**, avoids `Hole`); bare `融` (no `融合`) → **`Fusing`** (`20662` **`Mythic Destructor Fusing Portal Scrap Gate`**, matching Master `13831` `Kaiki the Sky Fusing Star`; seed dash dropped); `邪心` → `22439` **`Fadronir the Wicked`** (Yugipedia = TCG; drops `heart`).
+  - **One spelling per character (`DEC-054` #3, `#12`, `#15`):** `ファドロニール` → **`Fadronir`** (`20334` **`Fadronir the Pure`**, verified redirect; `22439` above).
+  - **Unsupported romanization translated (`DEC-059`, `#3`–`#5`):** `17283` **`Footballcoilfish`** (Yugipedia), `17301` **`Zap Zap Octospark`** (TCG = Yugipedia page; `tcg_name` null), `17510` **`Nibblesqueak`** (Yugipedia).
+  - **Verified redirect when Yugipedia has no translation of its own (`DEC-058` #1, `#6`–`#9`, `#13`):** `17533` **`Shuhari Sword`** (`守破離`, romanized concept), `17903` **`Mysterious Sea`**, `17953` **`Dragon Surpassing the Heavenly Heights`**, `17970` **`Dimension Others`** (English *others*), `20305` **`Releaslayer`** (locked `Release` + `スレイヤー`).
+  - **Katakana-faithful spelling (`#11`):** `18942` **`Gearpard the Magically Armored Beast`** (`パルド`, verified redirect spelling `Magiarms Beast Gearpard`).
+  - **DB-settled renderings over Yugipedia primaries (`#16`):** `暗黒の邪竜` / `暗黒の邪竜騎士` → **`Wicked Dragon of Darkness`** (`21514`) / **`Wicked Dragon Knight of Darkness`** (`21679`), verified redirects matching `15167` `Dragon Knight of Darkness` and `邪竜` → `Wicked Dragon`.
+
+### DEC-068 — Stage 3b Round 6 Bucket B Settlement Sweep (`#1`–`#5`)
+- **Date:** 2026-12-01
+- **Status:** Active
+- **Scope:** `dump/rush_cards.jsonl` (`ocg_name`, `tcg_name`, `ocg_text`, `overriden_check`)
+- **Ruling:** Resolved all five Bucket B items from Stage 3b Round 6 (Rush Batch 41, unlinked ids `22873`–`24157`, final Stage 3b batch). The owner approved every recommended option. Totals: `11` Rush card renames, `6` Rush `ocg_text` cascade rows, `0` collisions. Reusable precedents:
+  - **Rush `X霊術師` carries the Master `X霊術` locked string (`#1`, `#2`):** `地/水/火/風霊術師` → **`Spirit Earth/Water/Fire/Wind Art Master`** in Yugipedia `Name the Epithet` order (`師` → `Master`, as Master `6343` `Elemental Master`): `23042` **`Aus the Spirit Earth Art Master`**, `23043` **`Eria the Spirit Water Art Master`**, `23044` **`Hiita the Spirit Fire Art Master`**, `23045` **`Wynn the Spirit Wind Art Master`**, familiars `23046`–`23049` **`Familiar of the Spirit X Art Master`**. Yugipedia/TCG `Spiritualist` / `Spiritual` embed `ritua` and stay unusable; bare `霊術` stays `Spirit Art(s)` (`23050`–`23052`).
+  - **Coincidental `ritua` replaced (`DEC-066`, `#3`):** `23053` `霊体化の鍛錬` → **`Spirit Form Training`**.
+  - **Real-word `Chaoskampf` replaced (`DEC-064`, `#4`):** `23530` `創争獣レヴィアトリトン` → **`Creation Strife Beast Leviatriton`** (`創争` literal; `Chaos` needs `カオス`).
+  - **`拳` + `フィスト` anti-doubling (`1C.4`, `#5`):** `23723` `救惺の轟拳 フィスト` → **`Fist the Wise Salvation Roaring Blow`** (family `救惺` → `Wise Salvation`, sibling `23722`).
+  - **DEC-064 `Sacred` leftovers fixed (owner, after the sweep):** series `arutene` cards whose `聖` has no `セイクリッド` → **`Holy`** (`23743` **`Holy Spear of Arthenée`**, `23744` **`Holy Shield of Arthenée`**, `23745` **`Arthenée the Defender of Holy Silence`**, `23770` **`Holy War of Arthenée`**, `23778` **`Disciple of Holy Silence`**). No Rush name now carries `Sacred` without `セイクリッド`.
