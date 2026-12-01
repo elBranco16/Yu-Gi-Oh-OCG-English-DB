@@ -39,6 +39,7 @@ Authoritative log of baseline policy rulings and resolved batch precedents for `
 
 * **`dump/terms.jsonl` Authority (`DEC-003`, `DEC-011`, `DEC-019`, `DEC-055`):** Single source of truth. Apply locked terms **only** when JA uses the OCG term (`魔法`, `天使`, `悪魔`, `アンデット`, `墓地`, `鳥獣`→`Bird-Beast`, `レリース`→`Release`), **never** to katakana English loanwords (`Fairy Dragon`, `Zombie Carrier`).
   * Keep distinct: `デーモン` = `Daemon` (archetype) vs. `悪魔族` = `Demon` (race); `魔術師` = `Spellcaster` (archetype) vs. `魔法使い族` = `Magician` (race).
+  * `幻神獣族` = **`Mythic God Beast`** (`070`, matching the Mythic quartet `幻` → `Mythic`); `幻竜族` stays `Phantom Dragon`.
   * `FLAME Flame-Race` and `WATER Water-Race` are intentional; `Reverse` / `Reverse Summon` strictly for `リバース` / `反転召喚`.
 * **Normal Monster Flavor Text (`DEC-007`):** Hold for human review if prose contains any word overlapping a locked game term (legacy TCG *or* migrated OCG) or Rush Duel series flavor references. Unambiguous Monster Race `-Type` → `-Race` fixes may be auto-applied.
 * **Final-Item `-Race` (`DEC-009`):** Append `-Race` **only to the final race** in multi-race lists (`Beast-Warrior, Plant, Beast, and Insect-Race`).
@@ -77,7 +78,7 @@ Translate ordinary Japanese/katakana words **unless** romanization is supported 
 
 * **Dashes:**
   * Paired JA dashes (`－...－`) → tight paired em dashes (` —Subtitle—`; trailing space only before variant tags, `DEC-008`).
-  * Strip seed-only ` - ` whenever JA has no `－` (even if Yugipedia has it, `DEC-029`, `042`, `055`, `063`). Preserve real `－` (`焔聖剣－X`, `Sekitori - Musoumaru`).
+  * Strip seed-only ` - ` whenever JA has no `－` (even if Yugipedia has it, `DEC-029`, `042`, `055`, `063`, `070`). **Exception:** the Numbers family keeps its Yugipedia-majority ` - ` between title and name (`070`). Preserve real `－` (`焔聖剣－X`, `Sekitori - Musoumaru`).
   * Expanded single-letter/code archetypes use spaces (`Destiny HERO`, `Evil HERO`, `Heroic Champion`, `Security Force`); keep `-` only on unexpanded code prefixes or fixed compounds (`X-Saber`, `Rescue-ACE`, `DEC-004`).
 * **Commas (`§4.4`, `DEC-013/014` retired, `024`, `026`, `050`, `054`, `059`, `066`):**
   * In Japanese-order `[Title][Name]` compounds (spaced or unspaced), use a comma **strictly** after `of [Noun]` phrases (`King of Wishes, Hope`, `Knight of Legend, Timaeus`, `King of Ashes, Ash Gash`). Drop non-`of` commas (`Future King Hope`, `Citadel in the Sky Coulomb`).
@@ -111,7 +112,7 @@ Whenever JA pairs a kanji/native term with its exact katakana English equivalent
 | `零` + `ゼロ` | **Null** + Zero | `035` |
 | `傀儡` + `パペット` | **Marionette** + Puppet | `036` |
 | `儀式` + `リチューアル` | **Rite** + Ritual | `036` |
-| `雷` + `サンダー` | **Lightning** + Thunder | `040`, `066` |
+| `雷` + `サンダー` | **Lightning** + Thunder | `040`, `066`, `070` |
 | `鮫` + `シャーク` | **Selachian** + Shark | `042` |
 | `蛇眼` + `スネークアイ` | **Serpent Gaze** + Snake-Eye | `043` |
 | `戦士` + `ウォリアー` | **Combatant** + Warrior | `046` |
@@ -147,7 +148,7 @@ Whenever JA pairs a kanji/native term with its exact katakana English equivalent
 | `蛮` | `baabarian` | **Savage** | `023` |
 | `心` / `Heartfelt` / `Heartless` | `haato` / `heart` | **Mind** / **Regretful** / **Ruthless** | `024`, `054`, `056` |
 | `変更` / `交換` | `change` | **Modification** / **Swap** | `025`, `064` |
-| `幻` / `幻の` / `幻影` (no `ファントム`) | `fantomu` (`幻竜` stays `Phantom Dragon`) | **Illusory** / **Illusion** / **Fantasy** | `026`, `058`, `064`, `066` |
+| `幻` / `幻の` / `幻影` (no `ファントム`) | `fantomu` (`幻竜` stays `Phantom Dragon`; race `幻神獣` → `Mythic God Beast`, `070`) | **Illusory** / **Illusion** / **Fantasy** | `026`, `058`, `064`, `066` |
 | `霊` / `Spiritual` / `聖` (no `セイクリッド`) | `ritua` / `seikuriddo` | **Spirit** (`Spiritial`) / **Holy** | `042`, `048`, `064`, `068` |
 | `傀儡` / `魔弾の射手` | `papetto` / `juushi` | **Marionette** / **Magibullet Shooter** | `022`, `033`, `036` |
 | `鮫`・`サメ` / `月影` / `電脳` | `shaaku` / `muunraito` / `cyber` | **Selachian** (or `Samegalon`) / **Moonlit** / **Electronic Mind** | `042`, `048`, `049`, `066` |
@@ -188,6 +189,8 @@ Whenever JA pairs a kanji/native term with its exact katakana English equivalent
   * `DEC-013`/`014` → retired (replaced by strict `of`-comma rule in §4.4).
   * `DEC-006` → amended by `DEC-017` (TCG-romanized Japanese wins) and `DEC-059`/`060`/`063` (source-support rule).
   * `DEC-020` Gaia keep → superseded by `DEC-040` (`Gaia the …`).
+  * `DEC-011` race term `Phantom God Beast` → amended by `DEC-070` (`Mythic God Beast`).
+  * `DEC-069` Miracle Stone dash keep → amended by `DEC-070` (stripped on `14557`/`3628`).
   * `DEC-028` `Sleep Gaeru` → superseded by `DEC-052` (`Negaeru`).
   * `DEC-030` `Shinigami` keep → superseded by `DEC-060` (per-card Yugipedia).
   * Unsupported romanization keeps in `DEC-048`, `052`–`058` → superseded by `DEC-060`/`061` (`Mallet of Luck`, `Wretched Ghost`, `Swallow Flip`, `Acorn/Pinecone Fairy`, `Great Wolf Thunderclap`, `Corner Squid`, `Thunder God of Everlasting Summer`, `Inaba White Rabbit`, `Crow Tengu`, `Evil Horizontally-Striped Zebra`, `Blood Blossoms from the Netherworld`).
@@ -959,3 +962,14 @@ Whenever JA pairs a kanji/native term with its exact katakana English equivalent
   - **Variants keep their base card's dash (`DEC-048`):** `3628` stays **`Better Fortune - Miracle Stone (Tag Force Special)`**, matching base `14557` and Yugipedia, although `開運ミラクルストーン` has no `－` (a proposed strip on the variant alone was reverted).
   - **`tcg_name` backfill (`DEC-016`):** `3731` `The Material Road` (verified Yugipedia redirect) gets `tcg_name` **`The Material Lord`** (Yugipedia page / official name).
   - **Variant `ocg_text` term & name alignment (`DEC-011`):** legacy `remove(d)` → **`exclude(d)`** on `3424`, `3574`, `3586`, `3762`; `3705` `Jester's Panic` `of the same Race` → **`of the same type`** (card type, not monster Race); `3747` `Time Stream (Tag Force Special)` quotes the family names **`Cenozoic` / `Mesozoic` / `Paleozoic Petrifaction Cavalier`** (matching `7253`, `15366`, `15367`); `3417` self-reference `Instantaneous Fusion` (a different card, `11161` `瞬間融合`) → **`Instant Fusion`**.
+
+### DEC-070 — Review Queue Sweep: `幻神獣族` → `Mythic God Beast`, Numbers Dash Family Keep, Miracle Stone Strip, DoomZ Link, Thunderbold
+- **Date:** 2026-12-01
+- **Status:** Active (amends `DEC-011` term `divine_beast` and `DEC-069` Miracle Stone keep)
+- **Scope:** `dump/terms.jsonl`, `dump/cards.jsonl`, `dump/rush_cards.jsonl`, `dump/card_archetypes.jsonl`, `apply_text_mod.py`
+- **Ruling:** Owner answers to `REVIEW_QUEUE.md` #1–#5 (`batch/review-queue-sweep-1`). Totals: `5` card renames, `1` term rename, `1` archetype link, `7` `ocg_text` rows, `0` collisions.
+  - **#5 Race term (owner choice, over the queued keep):** `terms.jsonl` `divine_beast` (`幻神獣族`) `Phantom God Beast` → **`Mythic God Beast`**, aligning `幻` with the Mythic quartet (`幻魔` `Mythic Demon`, `幻獣` `Mythic Beast`, `三幻神` `Three Mythic Gods`, `DEC-019`). This also clears the `fantomu` (`Phantom`) collision with no auditor exception. Cascaded `Mythic God Beast-Race` into `6451`, `15330`, `15335`, `15838`, `15839`, `17741`; `apply_text_mod.py` maps `Divine-Beast` → `Mythic God Beast`. `15839` `絶対なる幻神獣` `Absolute Mirage God Beast` → **`Absolute Mythic God Beast`** (`overriden_check = 1`; Yugipedia `Absolute Phantom God Beast`). `幻竜族` stays `Phantom Dragon` (unchanged).
+  - **#1 Numbers family dash (A):** `11072` / `10935` keep ` - ` between title and name; the Numbers family keeps its Yugipedia-majority ` - ` (`28` of `34`) even where JA has no `－` (family lock beats the seed-dash strip).
+  - **#2 Miracle Stone (A, amends `DEC-069`):** `開運ミラクルストーン` has no `－`, so `14557` → **`Better Fortune Miracle Stone`** and variant `3628` → **`Better Fortune Miracle Stone (Tag Force Special)`** (`overriden_check = 1`; self-reference cascaded in `14557`).
+  - **#3 DoomZ (A):** `21777` `獄神機Ｄｏｏｍ－Ｚ` (`ごくしんきドゥームズ`) linked to `duumuzu` (`is_rule_override = 0`) and renamed `Imprisoned God Machine Doom-Z` → **`Imprisoned God Machine DoomZ`** (locked archetype string; self-reference cascaded).
+  - **#4 Thunderbold (A):** Rush `19544` `雷鳴のサンダーボールド` → **`Thunderbold of Resonant Lightning`** (`1C.4` `雷` + `サンダー` → Lightning + Thunder, `DEC-040`/`066`; sibling `16672`).

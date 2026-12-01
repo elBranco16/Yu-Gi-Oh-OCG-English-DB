@@ -5,7 +5,7 @@
 {"term_id": "cemetery", "category": "zone", "ja_base": "墓地", "ja_kana": "ぼち", "ocg_name": "Cemetery", "tcg_en": "GY", "en_legacy_terms": "Graveyard"}
 {"term_id": "daemon_type", "category": "monster_type", "ja_base": "悪魔族", "ja_kana": "あくまぞく", "ocg_name": "Demon", "tcg_en": "Fiend", "en_legacy_terms": null}
 {"term_id": "divine_attr", "category": "attribute", "ja_base": "神", "ja_kana": "かみ", "ocg_name": "GOD", "tcg_en": "DIVINE", "en_legacy_terms": null}
-{"term_id": "divine_beast", "category": "monster_type", "ja_base": "幻神獣族", "ja_kana": "げんしんじゅうぞく", "ocg_name": "Phantom God Beast", "tcg_en": "Divine-Beast", "en_legacy_terms": null}
+{"term_id": "divine_beast", "category": "monster_type", "ja_base": "幻神獣族", "ja_kana": "げんしんじゅうぞく", "ocg_name": "Mythic God Beast", "tcg_en": "Divine-Beast", "en_legacy_terms": null}
 {"term_id": "dual_subtype", "category": "monster_subtype", "ja_base": null, "ja_kana": "デュアル", "ocg_name": "Dual", "tcg_en": "Gemini", "en_legacy_terms": null}
 {"term_id": "exclusion", "category": "zone", "ja_base": "除外", "ja_kana": "じょがい", "ocg_name": "Exclude", "tcg_en": "Banish", "en_legacy_terms": "Remove from play"}
 {"term_id": "fire_attr", "category": "attribute", "ja_base": "炎", "ja_kana": "ほのお", "ocg_name": "FLAME", "tcg_en": "FIRE", "en_legacy_terms": null}
