@@ -155,7 +155,7 @@ Whenever JA pairs a kanji/native term with its exact katakana English equivalent
 | `霊` / `Spiritual` / `聖` (no `セイクリッド`) | `ritua` / `seikuriddo` | **Spirit** (`Spiritial`) / **Holy** | `042`, `048`, `064`, `068` |
 | `傀儡` / `魔弾の射手` | `papetto` / `juushi` | **Marionette** / **Magibullet Shooter** | `022`, `033`, `036` |
 | `鮫`・`サメ` / `月影` / `電脳` | `shaaku` / `muunraito` / `cyber` | **Selachian** (or `Samegalon`) / **Moonlit** / **Electronic Mind** | `042`, `048`, `049`, `066` |
-| `深淵`・`奈落` / `茨` / `翻弄` | `abisu` / `roozu` / `toi` | **Chasm** / **Depths** / **Briar** / **Elusive** | `027`, `049`, `055` |
+| `深淵`・`奈落` / `茨` / `翻弄` | `abisu` / `roozu` / `toi` | **Depths** (both; `深淵` `Chasm` retired, `074`) / **Briar** / **Elusive** | `027`, `049`, `055`, `074` |
 | `珠`・`宝玉` / `宝石` / `生贄` | `hougyoku` / `jemu` / `sakurifaisu` | **Orb** / **Crystal** / **Sacrificial** or **Offering** | `035`, `050`, `057` |
 | `カウンター` / `エンカウンター` / `スマイル` / `陽炎` | `kauntaa` / `sumairu` / `heizu` | **Resilience**, **Retaliatory**, **Encount**, **Meeting** / **Smiling** / **Heat Shimmer** | `054`, `057`, `059`, `066` |
 | `彼岸`・`カクリヨ` / `電磁` / `正義の味方` | `higan` / `Magnet` / `aarii_obu_jasutisu` | **Netherworld** / **Electromagnetic** (closed) / **Champion of Justice** | `051`, `057`, `061` |
@@ -181,7 +181,7 @@ Whenever JA pairs a kanji/native term with its exact katakana English equivalent
 
 ### Key Family Word-Order & Template Locks
 * **Keep Japanese `[Archetype/Prefix] [Name]` order:** `DDD X King <Name>` (`025`), `Jack-Knights Orphegel <Name>` (`030`), `X Palladion` (`036`), `Holy Sword <Name>` (no ` - `, `041`), `Snow/Clear/Moon Weathery <Name>` & `[Adj] Weathery Condition` (`045`), `X Draco` (`手Xドラコ`, `062`), `Mythic Sword X` (`幻刃`, `062`), `X Emblema` (`026`), `Horus the Black Flame X` (`030`), `DDDD` (`025`), `[Era] Petrifaction Cavalier Skull [X]` (`032`), `The Heavens/Material/Spiritial Road` (`048`).
-* **Keep `Name (,) the [Epithet]` / `[Title]` order:** `Bee Force` / `Black Feather` (`023`), `Mayakashi` (`034`), `[X]の忍者－[Name]` → `Name the X Ninja` (except `黄昏`/`機甲`/`ヴァリアンツ`, `036`), `Labrynth` singular `Name the Labrynth Servant/Butler` (`037`), `Rikka` `Name the Rikka X` (`038`), `Dragon Rulers` `Name, Dragon Ruler of X` (`041`), `True Dragon` / `Simorgh` / `Shinra` / `Voiceless Voice` / `White Forest` (`042`), `High Emperor` (`044`), `Emperor's Squire` (`056`), `Superconductive` `Name the Superconductive X` (`059`), `Shadow Flowerfang` (`063`), `Skysavior` `Name the Skysavior Angel/Knight` (`064`), Rush `Spirit X Art Master` (`068`).
+* **Keep `Name (,) the [Epithet]` / `[Title]` order:** `Bee Force` / `Black Feather` (`023`), `Mayakashi` (`034`), `[X]の忍者－[Name]` → `Name the X Ninja` (except `黄昏`/`機甲`/`ヴァリアンツ`, `036`), `Labrynth` singular `Name the Labrynth Servant/Butler` (`037`), `Rikka` `Name the Rikka X` (`038`), `Dragon Rulers` `Name, Dragon Ruler of X` (`041`), `True Dragon` / `Simorgh` / `Shinra` / `Voiceless Voice` / `White Forest` (`042`), `High Emperor` (`044`), `Emperor's Squire` (`056`), `Superconductive` `Name the Superconductive X` (`059`), `Shadow Flowerfang` (`063`), `Skysavior` `Name the Skysavior X` for every `蒼救(の)X Name` (`064`, `074`), Rush `Spirit X Art Master` (`068`).
 * **Specific Templates:** `Spirit [Attr] Art - "<Translated Kanji>"` (`024`); `[Name] of the Four Heavenly Dragons` (`026`); `Branded in <Color>` (`037`); `Meteor/Star Sign/Super-Rebirth of the Sacred` (`041`); `Name of the Souten Fists/Feet` (`042`); `One Lurking in the X` (`051`, `055`); `Sword of Kusanagi` / `Magatama of Yasaka` / `Mirror of Yata` (`060`, `061`); `Early αccess Burn Drake` (`062`); `Spiral, the Phantasmagoric Dragon` vs. `Phantasmagoric Dragon Spiral X` S/Ts (`028`).
 
 ---
@@ -194,6 +194,7 @@ Whenever JA pairs a kanji/native term with its exact katakana English equivalent
   * `DEC-020` Gaia keep → superseded by `DEC-040` (`Gaia the …`).
   * `DEC-011` race term `Phantom God Beast` → amended by `DEC-070` (`Mythic God Beast`).
   * `DEC-069` Miracle Stone dash keep → amended by `DEC-070` (stripped on `14557`/`3628`).
+  * `深淵` → `Chasm` (`027`/`049`) → superseded by `DEC-074` (`Depths`).
   * `DEC-028` `Sleep Gaeru` → superseded by `DEC-052` (`Negaeru`).
   * `DEC-030` `Shinigami` keep → superseded by `DEC-060` (per-card Yugipedia).
   * Unsupported romanization keeps in `DEC-048`, `052`–`058` → superseded by `DEC-060`/`061` (`Mallet of Luck`, `Wretched Ghost`, `Swallow Flip`, `Acorn/Pinecone Fairy`, `Great Wolf Thunderclap`, `Corner Squid`, `Thunder God of Everlasting Summer`, `Inaba White Rabbit`, `Crow Tengu`, `Evil Horizontally-Striped Zebra`, `Blood Blossoms from the Netherworld`).
@@ -1006,3 +1007,22 @@ Whenever JA pairs a kanji/native term with its exact katakana English equivalent
   - **#2/#3 Reading rule:** archetype and series membership follows the card's reading, not just its kanji (precedent `4744` `磁石の戦士α` / `8505` `地縛波`). Kept unlinked: `20753` (`メタルフレイム・ソードマン`), `9581` (`レイジ・オブ・ディープシー`), `14335` (`けっとうりゅう` vs `デュエル・ドラゴン`), `8940` (`一角獣`), `16867` (ruby-only `ニュー・クリア・ワールド`); archetypes `5226` `地縛霊` (`Earth Bound Spirit` stays), `12573`–`12575` `電磁石の戦士` (keep `woriaa`), `12744` (`フュージョナー` ≠ `フュージョン`).
   - **#4 No rename-forcing links:** `7374` stays `Chimera, the King of Beasts` (unlinked `キマイラ`, DEC-043) and `11631` stays `Mischief of the Gnomes` (`kobito` remains Rush-only).
   - **#5 Thematic series links kept:** links whose JA lacks the series string (`~40%` of all series links, e.g. `poddo`, `saikuron`, `9195` `baku`, `17126` `andetto`) are Yugipedia thematic membership; DEC-015 does not apply to them.
+
+### DEC-074 — Optional Consistency Rulings: One Rendering per Word (Owner Choices)
+- **Date:** 2026-12-01
+- **Status:** Active (`19021` and Rush `16350` pending owner answer)
+- **Scope:** `dump/cards.jsonl`, `dump/rush_cards.jsonl` (`ocg_name`, `tcg_name`, `ocg_text`, `overriden_check`)
+- **Ruling:** Owner settled the STATUS "optional consistency rulings" list (`batch/consistency-rulings`). Totals: `24` renames (`16` Master, `8` Rush), `10` quoted `ocg_text` cascade rows, `0` collisions. Owner-supplied names (Step 3 custom; `overriden_check = 1`, old names backfilled per `DEC-016`):
+  - **`スカーレッド` → `Scarred` everywhere:** `12066` **`Scarred Cocoon`**, `15002` **`Scarred Familiar`**, `15060` **`Scarred Reign`**. `19021` `Scar-Red Daemon` held: `Scarred Daemon` would break the `Red Daemon` archetype substring (`スカーレッド・デーモン` contains `レッド・デーモン`).
+  - **`絶海` → `Distant-Seas`:** `17141` **`Distant-Seas Mare`** (matches `10254`).
+  - **`深淵` → `Depths` everywhere (retires `Chasm`):** `4175` **`Depths King of the Underworld`**, `4585` **`Flower Blooming in the Depths`**, `6132` **`Depths Designator`**, `14204` **`DDD Depths King Bilgameš`**, `17146` **`Alba-Renatus the Depths Dragon`**.
+  - **`超電導` → `Superconductive`:** `15836` **`Superconductive Wave Thunder Force`** (`DEC-059` lock).
+  - **`天帝` → `Heavenly Emperor` in Rush too:** `15905` **`Yggdrago the Heavenly Emperor Dragon Tree`** with its `[L]`/`[R]` pieces `15904`/`15906`.
+  - **`守護獣` → `Protector Beast`:** `10944` **`Protector Beast of the Divine Tree - Gaou`** (matches `21036`).
+  - **`魔法陣` → `Magic Circle`:** `12851` **`Runaway Magic Circle`** (matches `6224`).
+  - **`混沌` adjectival → `Chaotic` (`DEC-028`):** `15477` **`Chaotic Valkyria`**.
+  - **Skysavior order `Name the Skysavior X` for all:** `18620` **`Solciere the Skysavior Radiance`**, `18622` **`Degrace the Skysavior Flash`**, `18623` **`Dulkmua the Skysavior Illusion`**, `19684` **`Gulflare the Skysavior Shine`**.
+  - **`大悪魔` hyphenated like `大天使`:** `19961` **`Arch-Demon of Dice`** (matches `19960` `Arch-Angel of Dice`).
+  - **`・` as a space (§4.6):** `4073` **`Ultimate Perfect Form Great Moth`** (matches `23566`).
+  - **Doubled words removed:** `13959` **`Hyakurai Thunder Dragon`** (`百雷` romanized, `DEC-006`); `23498` **`Holy Spirit Barrier —Mind Force—`**.
+  - **Kept:** Rush `Jounin` vs Master `12124` `Chunin` (`DEC-017`).
