@@ -3,11 +3,203 @@
 Authoritative log of baseline policy rulings and resolved batch precedents for `ocg-standard-db` (**v2 Naming Baseline**, reset from pre-Stage 0 commit `9663984`). Agents must read this file alongside `STATUS.md` before running batches.
 
 ## How to Use This File
+- **Two parts:** **Part I — Summary** (sections `1`–`8`) condenses every ruling by topic and is what agents read at session start. **Part II — Full Decision Log** keeps every `DEC-###` entry verbatim (card ids, options considered, owner choices). Summary citations like `` `052` `` mean `DEC-052`.
+- **Reading Part II:** don't read it whole. When a summary rule cites a `DEC-###` and you need its card-level precedent, grep `### DEC-###` and read only that entry.
 - **Before queuing or asking** about a borderline naming or terminology call, check whether a precedent already exists here or in `.agents/skills/translate-card-name/SKILL.md`.
-- **When the user resolves `REVIEW_QUEUE.md` items**, append a compact `DEC-###` entry under `## Batch Precedents` before closing the sweep.
-- **Superseding a ruling:** Mark replaced entries `Status: Superseded by DEC-###` and add the replacement entry cleanly.
+- **When the user resolves `REVIEW_QUEUE.md` items**, append a compact `DEC-###` entry at the end of Part II (`## Batch Precedents (v2)`), then fold any new reusable rule into the matching Part I section, citing the new number.
+- **Superseding a ruling:** Mark replaced entries `Status: Superseded by DEC-###`, add the replacement entry cleanly, and update Part I (including §8 Retired / Superseded).
 
 ---
+
+# Part I — Summary
+
+## 1. Core Naming Waterfall & Database Invariants
+
+* **3-Step Waterfall (`DEC-005`, `DEC-021`):** AI-verify every entry (never assume empty Yugipedia `translated_names` means TCG is faithful; never mislabel custom names as `(Yugipedia)`).
+  1. **Step 1 — Yugipedia Primary & Redirects (`prop=redirects`):** Prefer over TCG when accurate, grammatical, and collision-free. If primary and a redirect both pass hard rules and substantively differ → **Bucket B**. A Yugipedia-documented intended reading beats a literal redirect (`Hero Arrive`, `DEC-052`); a verified katakana-faithful redirect beats an empty Yugipedia translation (where baseline = TCG) (`DEC-058`, `DEC-067`).
+  2. **Step 2 — Official TCG Fallback:** Use only if Step 1 is absent/poor *and* TCG faithfully reflects the Japanese (no censorship, arbitrary idioms, added/dropped syllables, or collisions).
+  3. **Step 3 — Custom Translation (No `current DB` Inertia, `DEC-021`):** Use when Steps 1–2 fail or collide (including arbitrary TCG idioms when Yugipedia is empty, `DEC-053`). Freely discard custom `9663984` names whenever a better valid Step 1, Step 2, or Step 3 option exists.
+* **Bounded Refinements (`DEC-005`):** Only apply four bounded edits: (`1C.1`) broken literalisms (via Bucket B), (`1C.2`) real-word katakana etymology typos when OCG katakana is unclipped, (`1C.3`) intra-family compound spacing, and (`1C.4`) kanji+katakana anti-doubling. Respect §5 **DO NOT TOUCH**.
+* **Zero Collisions & Gating (`DEC-005`):** Every Bucket A edit and every Bucket B option must pass `audit_archetypes.py --strict` with `0` collisions. All Stage 0 archetype/series renames must be queued in `REVIEW_QUEUE.md`.
+* **Tier 3 Furigana (`DEC-001`, `DEC-040`, `DEC-056`, `DEC-058`):** Never merge kanji and ruby into a hybrid.
+  * **Tier 3a (coined katakana/portmanteau ruby):** Ruby alone (`Negalogia AA-ZEUS`).
+  * **Tier 3b (pure-JP pun):** Prefer Step 1 Yugipedia/redirect (including kanji-layer primaries like `Sangen Gate Opening` or `Glutton the Eater of Millions`); else faithful Step 2 translating *either* layer cleanly; Step 3 defaults to spoken ruby (`Samsara Calico Cat`, `Suspicious Rain`).
+* **Archetype vs. Series Priority:**
+  * **Archetypes (Priority 1):** Must match contiguously unless membership is text-granted ("always treated as") or non-contiguous in JA → mark `is_rule_override = 1` and follow waterfall (`DEC-031`). Substituting a locked archetype into a Yugipedia primary beats romanized/seed customs (`DEC-038`, `DEC-045`, `DEC-047`).
+  * **Series (`DEC-015`, `DEC-058`, `DEC-062`, `DEC-065`):** Mandatory whenever JA name literally contains the series JA name (strip suffixes like `(Rush Duel series)`). Beats `1C.4` anti-doubling (`DEC-058`), yields to Priority 1 archetypes (stop & ask). Coined lowercase compounds match case-insensitively (`Dwellchair`, `Multistrike`, `Rijersey`); suffix locks (`-leon`) match without the leading dash, case-insensitively.
+  * **Rush Duel Nuances (`DEC-063`, `DEC-064`, `DEC-066`):** `audit_archetypes.py` covers Master only. Rush cards *must* replace unsupported Master archetype strings (including coincidental lowercase English substrings like `Exchange`→`Swap`, `Encounter`→`Encount`, `Spiritual`→`Spirit`), **except** coined katakana containing a Master archetype sound (`Praime Phantomite`). Conversely, Rush cards *may* drop a Master archetype when fused into a series pun (`Chaos Soljersey`, `Chaos Rijersey`) or `heart` pigeon pun.
+* **Metadata Invariants:**
+  * **`tcg_name` / `tcg_dub_name` Backfill (`DEC-016`):** `null` means identical to `ocg_name`. Renaming any row with `null` *must* copy the old `ocg_name` into `tcg_name` (and clear back to `null` if it later matches again). Enforced by `sync_db.py diff-ids` (`--allow-null-tcg` only for verified OCG-only rows).
+  * **`overriden_check` (`DEC-012`):** `1` = differs from Yugipedia baseline; `0` = matches/default. Auto-maintained by `sync_db.py check` / Studio; set manually during `--skip-yugipedia` runs.
+  * **Variants & Tokens (`DEC-048`, `DEC-053`):** Tag Force / Speed Spell variants align with their base card + tag; Tokens and creators align with each other. Drop unneeded disambiguators (`Speed Turn`, `DEC-064`).
+
+---
+
+## 2. Card Text (`ocg_text`) & Core Terminology
+
+* **`dump/terms.jsonl` Authority (`DEC-003`, `DEC-011`, `DEC-019`, `DEC-055`):** Single source of truth. Apply locked terms **only** when JA uses the OCG term (`魔法`, `天使`, `悪魔`, `アンデット`, `墓地`, `鳥獣`→`Bird-Beast`, `レリース`→`Release`), **never** to katakana English loanwords (`Fairy Dragon`, `Zombie Carrier`).
+  * Keep distinct: `デーモン` = `Daemon` (archetype) vs. `悪魔族` = `Demon` (race); `魔術師` = `Spellcaster` (archetype) vs. `魔法使い族` = `Magician` (race).
+  * `FLAME Flame-Race` and `WATER Water-Race` are intentional; `Reverse` / `Reverse Summon` strictly for `リバース` / `反転召喚`.
+* **Normal Monster Flavor Text (`DEC-007`):** Hold for human review if prose contains any word overlapping a locked game term (legacy TCG *or* migrated OCG) or Rush Duel series flavor references. Unambiguous Monster Race `-Type` → `-Race` fixes may be auto-applied.
+* **Final-Item `-Race` (`DEC-009`):** Append `-Race` **only to the final race** in multi-race lists (`Beast-Warrior, Plant, Beast, and Insect-Race`).
+* **Hands-Off UCTM Prose (`DEC-010`):** Never rewrite/paraphrase existing Ultimate Card Text Mod text (keep `Select`/`Choose`, `(s)`). Standardize plural-hedge `Cemetery` as **`Cemetery(ies)`**. Use **`choose`** for non-targeting selection in brand-new drafts.
+
+---
+
+## 3. Romanization, Katakana, Loanwords & Diacritics
+
+### A. When to Keep Japanese Romanized (`DEC-059`, `DEC-060`, `DEC-061`, `DEC-063`)
+Translate ordinary Japanese/katakana words **unless** romanization is supported by at least one of:
+1. **Official TCG name** (including `tcg_name = null`, or partial romanization on a deity name like `Yakusa` → `Yakusaikazuchinokami`).
+2. **Yugipedia primary** or **verified Yugipedia redirect** (e.g., `Oriori no Kamigami`, `Shichigosan Shugo`, `Akutsuki`).
+3. **Official Korean card name** (`Kareiha`, `Kamaitachi`, `Yatonokami`, `Heno Kappa`).
+4. **Locked/consistent family or folklore set:** `gaeru`/`kaeru`, Yokai Girls (`Haru Urara`, `Fuyu Sakura`, `Yashiki Warashi`), `Oni` (`おに`), `Yomi`, `Ghostrick` yokai, `Yosenju`, Wynn `-ryu` familiars (`Rasenryu`, `Ranryu`), `Deformer` onomatopoeia (`Pacchin`), `Rikka` katakana flowers (`Botan`), paired puns (`Akutsuki`/`Akunori`).
+5. **Reference to a real game character:** `Ryukotsuki` (boss of *Getsu Fūma Den*).
+6. **Explicit owner rulings:** `Daikaminari`, `Nezumi Hanabi` (word-spaced ateji), `Sekitori - Musoumaru`.
+
+### B. How to Spell Romanized Japanese (`DEC-006`, `DEC-017`, `DEC-024`, `DEC-050`, `DEC-054`, `DEC-056`, `DEC-058`)
+1. **If TCG is already romanized Japanese → follow TCG romanization** (`Gouki`, `Ryu-Ge`, `yosenju`, `Mooyan`, `Fuh-Rin-Ka-Zan`, `Jowgen`/`Kycoo` [avoiding Yugipedia macrons], `Tokusano Shinkyojin`, `Ryu Okami`, `Shateki`, `Mamemaki`, `Hanewata`, `Watapon`, `Majioshaleon`, `Zuttomozaurus`, `Samegalon`, `Yuhi`/`Kokoku`, `Fuma`/`Doji`).
+   * *Exceptions:* Ignore TCG romanization errors on real references (`Ryukotsuki`, not `Ryu Kokki`, `DEC-060`) and TCG pun respellings when Yugipedia is katakana-faithful (`Kaen`, not `Kayenn`, `DEC-054`).
+2. **Otherwise → Modified Hepburn with explicit typed long vowels (no macrons):** `ou`, `oo`, `uu`, `ei`, `ii`, `aa`, `ee`; `n` before `b`/`m`/`p`, `n'` before vowels/`y`; `cch` before `ch`; `ぢ`/`づ` → `ji`/`zu`.
+   * *Family exception:* **Superheavy Samurai** keeps Yugipedia/family short vowels (`Chusai`, `Kagebo-C`, `Tetsudo-O`, `DoC-N`, `DEC-024`).
+   * *Deity vs. place hyphenation:* Ruby-spelled deity names are **unhyphenated** (`Kawanokami`, `Yatonokami`, `Yakusaikazuchinokami`); places/rituals and `Mitsurugi` titles keep `-no-` (`Ama-no-Iwato`, `Mitsurugi-no-Mikoto, X`).
+3. **`characters.jsonl` Only:** Macronless Modified Hepburn (`ou`/`oo` → `o`, `uu` → `u`), Given-Family order (`Yugi Muto`, `Jun'ya Kakizoe`).
+
+### C. Katakana Fidelity vs. Real-Word Etymology, Diacritics & Symbols
+* **Keep deliberately clipped/altered OCG katakana (`§5.8`):** `Stlitzia`, `Twoplaton`, `Tigel`, `Nasateiya`, `Baybalon`, `Vennu`, `Bassdru`, `Death Dendle`, `Mokomokko`, `Ooyatsuhime`, `Ldra` (*Galdrabók*). Also keep `Belone`/`Acro` where Yugipedia = TCG clips to a real word (`DEC-043`).
+* **Fix Yugipedia misreadings when OCG katakana matches the real word (`1C.2`):** `Lars`, `Fortuna`, `Diabolo`, `Twinkle`, `Arch`, `Klein`, `Carbonara`, `Valuable`, `Vivid`, `Jundi`, `Lindorm`, `Kataphraktos`, `Azathoth`, `Machine` (not `Mashin`), `Kreis`, `Verger`, `Enginel`, `Aither`, `Idea`, `Verdandi`, `Freia`, `Benghalances`, `Gaiarm`, `Gearpard`, `Raisealter`, plus idiomatic plurals (`No More Bets`, `"Bulls"`, `King of the Beasts`).
+* **Diacritics (`DEC-026`, `032`, `036`, `039`, `040`, `045`, `048`, `054`, `059`):** Restore real French/German/Spanish/Norse diacritics even without a redirect (`Ángel`, `Réveil`, `Nächster`, `Étranger`/`Étrangeyes`, `Fräulein`, `König`, `Walküre`/`Walküren`, `École`, `Tannhäuser`, `Bifröst`). **Strip** Chinese Pinyin tone marks (`Xiang Qing`).
+* **Greek Letters (`DEC-041`):** Keep glyphs for common letters (`α`, `β`, `γ`, `δ`, `μ`, `ν`, `Σ`, `Ω`); spell out archaic letters (`Digamma`). Keep printed Latin letters (`XENO`, `Enneacraft - Asta.PIXIEA`, `DEC-026`, `050`).
+
+---
+
+## 4. Formatting, Punctuation, Word Order & Grammar
+
+* **Dashes:**
+  * Paired JA dashes (`－...－`) → tight paired em dashes (` —Subtitle—`; trailing space only before variant tags, `DEC-008`).
+  * Strip seed-only ` - ` whenever JA has no `－` (even if Yugipedia has it, `DEC-029`, `042`, `055`, `063`). Preserve real `－` (`焔聖剣－X`, `Sekitori - Musoumaru`).
+  * Expanded single-letter/code archetypes use spaces (`Destiny HERO`, `Evil HERO`, `Heroic Champion`, `Security Force`); keep `-` only on unexpanded code prefixes or fixed compounds (`X-Saber`, `Rescue-ACE`, `DEC-004`).
+* **Commas (`§4.4`, `DEC-013/014` retired, `024`, `026`, `050`, `054`, `059`, `066`):**
+  * In Japanese-order `[Title][Name]` compounds (spaced or unspaced), use a comma **strictly** after `of [Noun]` phrases (`King of Wishes, Hope`, `Knight of Legend, Timaeus`, `King of Ashes, Ash Gash`). Drop non-`of` commas (`Future King Hope`, `Citadel in the Sky Coulomb`).
+  * In `Name the Epithet` order, add a comma if the name itself begins with `The` (`The End, the Divine Mad Demon of Despair`, `DEC-066`).
+* **Leading Articles (`§4.5`, `DEC-018`, `034`, `035`, `044`, `045`, `048`):** Strip unprompted leading `The`/`A`/`An` on noun phrases, after ` - `, and inside `~ ... ~` subtitles without `ザ`. **Only exemptions:** (1) finite verb clauses (`A Melffy Has Fallen Over`), (2) katakana `ザ`/`ジ` (`The Beast, the True Dragon King`), and (3) Three Egyptian Gods, Three Sacred Beasts, and support cards naming them (`The True Sun God`, `The Revived Sky God`, `The Awakened Three Mythic Demons`).
+* **Title Case & Quotes (`§4.6`, `DEC-034`, `038`, `041`, `045`, `056`, `062`):**
+  * Always capitalize **`That`** (even over verbatim Yugipedia/TCG `that`), trailing prepositions (`Lead To`), and verbs (`Has`). Keep `for` lowercase.
+  * Preserve printed JA `“”` as ASCII `""` even if Yugipedia/TCG drop them (`Tri-Brigade Arms "Mouser"`). Title-case all-caps Latin words inside quotes to match their family (`"Resort"`).
+* **Ordinals (`DEC-032`):** Keep `#` for `号` / `第X` per Yugipedia (`#55`, `#7`).
+* **Word-Order & Family Consistency (`§4.1`, `DEC-024`, `041`, `053`):**
+  * Single-`－` `[Epithet]－[Name]` and unspaced `[Epithet] [Name]` generally follow Yugipedia `Name, (the) Epithet` when aligned, *unless* overridden by a family lock (see §7).
+  * Keep one rendering per shared JA prefix, one spelling per character in a family (`Neiroi`, `Roardrake`, `Fadronir`), and distinct English for distinct kanji inside one family (`焔` `Infernos` vs. `炎` `Flames`; `豪傑` `Champion` vs. `英雄` `Hero`).
+
+---
+
+## 5. Anti-Doubling (`1C.4`) Reference Table
+
+Whenever JA pairs a kanji/native term with its exact katakana English equivalent, render the kanji half with an established synonym (**except** where Priority 1 series lock [`DEC-058`] or established family wording [`DEC-066`] overrides):
+
+| Japanese Pair | Settled English Pair | Precedent |
+|---|---|---|
+| `竜` + `ドラゴン` | **Wyrm** + Dragon | `005`, `039`, `040` |
+| `海月` + `ジェリーフィッシュ` | **Sea Moon** + Jellyfish | `005` |
+| `騎士` + `ナイト` | **Cavalier** + Knight | `022`, `032` |
+| `呪` + `カースド` | **Accursed** + Cursed | `026` |
+| `影絵` + `シャドー` | **Silhouette** + Shadow | `026` |
+| `守護` + `ガーディアン` | **Protector** + Guardian | `028` |
+| `世界` + `ワールド` | **Realm** + World | `032`, `045` |
+| `混沌` + `カオス` | **Turmoil** + Chaos | `032` |
+| `時の機械` + `タイム・マシン`/`エンジン` | **Chrono Contraption** + Time Machine/Engine | `034` |
+| `零` + `ゼロ` | **Null** + Zero | `035` |
+| `傀儡` + `パペット` | **Marionette** + Puppet | `036` |
+| `儀式` + `リチューアル` | **Rite** + Ritual | `036` |
+| `雷` + `サンダー` | **Lightning** + Thunder | `040`, `066` |
+| `鮫` + `シャーク` | **Selachian** + Shark | `042` |
+| `蛇眼` + `スネークアイ` | **Serpent Gaze** + Snake-Eye | `043` |
+| `戦士` + `ウォリアー` | **Combatant** + Warrior | `046` |
+| `融合` + `フュージョン` | **Synthesis / Coalescence** + Fusion | `047` |
+| `王` + `キング` | **Monarch** + King | `048`, `058` |
+| `地獄` + `ヘル` | **Underworld** + Hell | `050` |
+| `仮面` + `マスクド` | **Visored** + Masked | `050` |
+| `忍犬` + `ドッグ` | **Nin-Ken** + Dog | `051` |
+| `鍵` + `キー` | **Clavis** + Key | `054` |
+| `ウニ` + `アーチン` | **Echinoid** + Urchin | `054` |
+| `鉄` + `アイアン` | **Steel** + Iron | `054` |
+| `姫` + `プリンセス` | **Damsel** + Princess | `055` |
+| `番犬` + `ウォッチ・ドッグ` | **Sentry Canine** + Watch Dog | `055` |
+| `炎` + `フレイム` | **Blazing** + Flame | `058` |
+| `女王` + `クイーン` | **Regina** + Queen | `059` |
+| `胞` + `スポーア` | **Seed** + Spore | `059` |
+| `亀` + `タートル` | **Tortoise** + Turtle | `067` |
+| `拳` + `フィスト` | **Blow** + Fist | `068` |
+| `洗脳` + `ブレインコントロール` | **Mindwash** + Brain Control | `069` |
+
+*(Also kept: `Masterful Spellcrafter` avoiding `Master…Master` [`033`], `Kindred Gravitation - Attribute Gravity` [`048`], `Seer of the Time Flower - Fleur de Sage` [`058`].)*
+
+---
+
+## 6. Collision-Avoidance & Standard Lexical Mappings
+
+* **General Rules:** Keep Yugipedia's sentence structure and swap **only** the colliding word (`DEC-042`, `049`, `056`). Prefer a verbatim Yugipedia redirect over a custom avoider (`DEC-025`, `033`, `054`). **For katakana loanwords**, avoiders must remain katakana-faithful via variant/archaic respelling (`Skraper`, `Warriour`, `Syber`, `Spiritial`), never unrelated synonyms (`DEC-035`, `048`).
+
+| Japanese / Source Word | Avoids / Context | Settled Rendering | Precedent |
+|---|---|---|---|
+| `スクレイパー` / `ウォーリアー` / `サイバー` | `sukurappu` / `woriaa` / `cyber` | **Skraper** / **Warriour** / **Syber** | `029`, `035`, `048` |
+| `戦士` / `武者`・`武士` / `剣士` / `闘士` | `woriaa` & distinctions | **Combatant** / **Samurai** / **Swordsman** / **Fighter** | `019`, `030`, `032`, `042`, `046` |
+| `蛮` | `baabarian` | **Savage** | `023` |
+| `心` / `Heartfelt` / `Heartless` | `haato` / `heart` | **Mind** / **Regretful** / **Ruthless** | `024`, `054`, `056` |
+| `変更` / `交換` | `change` | **Modification** / **Swap** | `025`, `064` |
+| `幻` / `幻の` / `幻影` (no `ファントム`) | `fantomu` (`幻竜` stays `Phantom Dragon`) | **Illusory** / **Illusion** / **Fantasy** | `026`, `058`, `064`, `066` |
+| `霊` / `Spiritual` / `聖` (no `セイクリッド`) | `ritua` / `seikuriddo` | **Spirit** (`Spiritial`) / **Holy** | `042`, `048`, `064`, `068` |
+| `傀儡` / `魔弾の射手` | `papetto` / `juushi` | **Marionette** / **Magibullet Shooter** | `022`, `033`, `036` |
+| `鮫`・`サメ` / `月影` / `電脳` | `shaaku` / `muunraito` / `cyber` | **Selachian** (or `Samegalon`) / **Moonlit** / **Electronic Mind** | `042`, `048`, `049`, `066` |
+| `深淵`・`奈落` / `茨` / `翻弄` | `abisu` / `roozu` / `toi` | **Chasm** / **Depths** / **Briar** / **Elusive** | `027`, `049`, `055` |
+| `珠`・`宝玉` / `宝石` / `生贄` | `hougyoku` / `jemu` / `sakurifaisu` | **Orb** / **Crystal** / **Sacrificial** or **Offering** | `035`, `050`, `057` |
+| `カウンター` / `エンカウンター` / `スマイル` / `陽炎` | `kauntaa` / `sumairu` / `heizu` | **Resilience**, **Retaliatory**, **Encount**, **Meeting** / **Smiling** / **Heat Shimmer** | `054`, `057`, `059`, `066` |
+| `彼岸`・`カクリヨ` / `電磁` / `正義の味方` | `higan` / `Magnet` / `aarii_obu_jasutisu` | **Netherworld** / **Electromagnetic** (closed) / **Champion of Justice** | `051`, `057`, `061` |
+| `穴` / bare `融` / `創争` | `Hole` / `fusion` / `Chaos` | **Pit** / **Fusing** / **Creation Strife** | `067`, `068` |
+| **`鬼` readings:** `おに` / `き` / `鬼神` (`きしん`) | Reading-dependent | **Oni** / **Ghost** / **Fierce God** | `028`, `035`, `054`, `060` |
+| `死霊` / `死神` / `物の怪` / `影武者` | Standard DB lexical locks | **Ghost** / per-card Yugipedia (`Grim Reaper`/`Reaper`/`Death God`) / **Wretched Ghost** / **Body Double** | `038`, `050`, `060`, `061` |
+| `混沌` (non-`kaosu`) | Context-dependent | **Chaotic** (adjectival `Name the Title`) / **Turmoil** (comma titles & `1C.4`) | `028`, `032`, `066` |
+| `帝` (even unlinked) vs. `王` | Monarch/Emperor split | **Emperor** (`帝`) vs. **Monarch** / **King** (`王`) | `056`, `066` |
+| `守護神` / `キマイラ` (unlinked) / `封魔` | Context-dependent | **Defender God** (Exodia/Exxod) vs. **Tutelary Deity** / **Chimera** / **Sealing Magic** (`Magic-Sealing`) | `028`, `030`, `052` |
+| **Shared-prefix locks** | Uniform across families | `琰魔竜` **Enma Dragon** (`022`), `電磁石` **Electric Lodestone** (`032`), `海咬龍` **Marine Biting Dragon** (`032`), `雷神` **Thunder God** (`035`), `閃術兵器` **Flash-Tactical Weapon** (`041`), `神鳥` **Divine Bird** (`042`), `一族` **Tribe** (`050`), `木人` **Wooden Man** (`050`), `超戦士` **Super Combatant** (`055`), `機動要塞` **Mobile Fortress** (`056`), `巨神竜` **Giant Divine Dragon(s)** (`056`), `超電導` **Superconductive** (`059`), `六武` **Six War** (`060`), `超魔` **Super Magical** (`063`), `暗黒の邪竜` **Wicked Dragon of Darkness** (`067`) | Various |
+
+---
+
+## 7. Locked Archetypes, Series & Family Templates
+
+### Key Locked Archetypes & Series (Stage 0a/0b + Later Amendments)
+* **Unified / Special Case:** `yuugou_fyuujon` → **`fusion`** (`tcg_name`: `"Fusion; Polymerization"`, `DEC-002`); `gaeru` → **`gaeru`**, `kaeru` → **`kaeru`** (all member puns romanized from kana in `DEC-006` Hepburn: `Desugaeru`, `Yomigaeru`, `Negaeru`, `Migaeru`, `Entermate Hikkurikaeru`, `DEC-052`); `reon` → **`-leon`** (`DEC-065`).
+* **Mythic Quartet (`DEC-019`, `020`, `021`):** `genma` → **`Mythic Demon`**, `sangenma` → **`Three Mythic Demons`**, `sangenshin` → **`Three Mythic Gods`**, `genjuu` → **`Mythic Beast`**, `genjuuki` → **`Mythic Beast Machine`**.
+* **Gaia Reorder (`DEC-040`):** `ankokukishigaia` → **`Gaia the Dark Knight`**, `ryuukishigaia` → **`Gaia the Dragon Knight`**, `kishigaia` → **`Gaia the`**; pattern `[Suffix] Gaia the [Epithet] Knight`.
+* **Walküre (`DEC-045`):** `warukyuure` → **`Walküre`** (`Walküren Ritt`).
+* **Other Stage 0a Archetypes (`DEC-019`):** `genouryuu` `Phantasmagoric Dragon`, `genseki` `Primoredial`, `gensou` `Fantasia`, `gensounootohime` `Fantasia Princess`, `gouki` `Gouki`, `gunkan` `Suship`, `hakai`/`hakaishin` `Hakai`/`Hakaishin`, `harukeshou` `Vernalizer Fairy`, `houkai` `Houkai`, `ikai` `Ikai△`, `juunishishi` `Juunishishi`, `rokubushuu`/`kagerokubushuu`/`rokubushiki` `Six Warmen`/`Shadow Six Warmen`/`Six Warstyle`, `kenran` `Magnifistorm`, `kowakuma` `Mesmerizing Maneater`, `nekurosu` `Necloth`, `ninpou` `Ninpou`, `Rank-Up/Down-Magic`, `ryuuge` `Ryu-Ge`, `seireijuu` `Noble Spirit Beast`, `souten` `Souten`, `takemitsu` `Bamboo Sword`, `tenki` `Weathery`, `densetsunokishi` `Knight of Legend`, `ereki` `Elek`, `jishakunosenshi` `Lodestone Combatant`, `majutsushi` `Spellcaster`, `surasshubasutaa` `/Buster` (unspaced), `touki` `Battle Tool`, `keiyakusho` `Covenant`, `retsuou` `of Kings`; `jemu` kept `Gem`.
+* **Other Stage 0b Series (`DEC-020`):** `True Six Warmen`, `Black Time Spellcaster`, `Cataclysmic Spirit Charmer`, `α Burn`, `Transcendrake`, `Delight Princess`, `Wicked Dog`, `:P`, `Atlantis, the Dragon City`, `Deep Sea`, `Sky Demon God`, `Yokai Girl`, `Blessed Lightning`, `Little Person`, `Signature Move`, `Match Kill`, plus Title-Case metadata series.
+
+### Key Family Word-Order & Template Locks
+* **Keep Japanese `[Archetype/Prefix] [Name]` order:** `DDD X King <Name>` (`025`), `Jack-Knights Orphegel <Name>` (`030`), `X Palladion` (`036`), `Holy Sword <Name>` (no ` - `, `041`), `Snow/Clear/Moon Weathery <Name>` & `[Adj] Weathery Condition` (`045`), `X Draco` (`手Xドラコ`, `062`), `Mythic Sword X` (`幻刃`, `062`), `X Emblema` (`026`), `Horus the Black Flame X` (`030`), `DDDD` (`025`), `[Era] Petrifaction Cavalier Skull [X]` (`032`), `The Heavens/Material/Spiritial Road` (`048`).
+* **Keep `Name (,) the [Epithet]` / `[Title]` order:** `Bee Force` / `Black Feather` (`023`), `Mayakashi` (`034`), `[X]の忍者－[Name]` → `Name the X Ninja` (except `黄昏`/`機甲`/`ヴァリアンツ`, `036`), `Labrynth` singular `Name the Labrynth Servant/Butler` (`037`), `Rikka` `Name the Rikka X` (`038`), `Dragon Rulers` `Name, Dragon Ruler of X` (`041`), `True Dragon` / `Simorgh` / `Shinra` / `Voiceless Voice` / `White Forest` (`042`), `High Emperor` (`044`), `Emperor's Squire` (`056`), `Superconductive` `Name the Superconductive X` (`059`), `Shadow Flowerfang` (`063`), `Skysavior` `Name the Skysavior Angel/Knight` (`064`), Rush `Spirit X Art Master` (`068`).
+* **Specific Templates:** `Spirit [Attr] Art - "<Translated Kanji>"` (`024`); `[Name] of the Four Heavenly Dragons` (`026`); `Branded in <Color>` (`037`); `Meteor/Star Sign/Super-Rebirth of the Sacred` (`041`); `Name of the Souten Fists/Feet` (`042`); `One Lurking in the X` (`051`, `055`); `Sword of Kusanagi` / `Magatama of Yasaka` / `Mirror of Yata` (`060`, `061`); `Early αccess Burn Drake` (`062`); `Spiral, the Phantasmagoric Dragon` vs. `Phantasmagoric Dragon Spiral X` S/Ts (`028`).
+
+---
+
+## 8. Retired / Superseded Precedents & Watchlist
+
+* **Retired / Superseded:**
+  * `DEC-013`/`014` → retired (replaced by strict `of`-comma rule in §4.4).
+  * `DEC-006` → amended by `DEC-017` (TCG-romanized Japanese wins) and `DEC-059`/`060`/`063` (source-support rule).
+  * `DEC-020` Gaia keep → superseded by `DEC-040` (`Gaia the …`).
+  * `DEC-028` `Sleep Gaeru` → superseded by `DEC-052` (`Negaeru`).
+  * `DEC-030` `Shinigami` keep → superseded by `DEC-060` (per-card Yugipedia).
+  * Unsupported romanization keeps in `DEC-048`, `052`–`058` → superseded by `DEC-060`/`061` (`Mallet of Luck`, `Wretched Ghost`, `Swallow Flip`, `Acorn/Pinecone Fairy`, `Great Wolf Thunderclap`, `Corner Squid`, `Thunder God of Everlasting Summer`, `Inaba White Rabbit`, `Crow Tengu`, `Evil Horizontally-Striped Zebra`, `Blood Blossoms from the Netherworld`).
+* **Completion Status & Explicit Cross-Stage Follow-Ups to Double-Check:**
+  * **Completed:** Stage 0a (`615/615` archetypes), Stage 0b (`369/369` series), Stage 1 (`8,225` archetype-linked Master cards), Stage 2 (Rounds 1–12 through id `900036` + romanized-name audit), and Stage 3b (Rush Batches 1–41 through id `24157`).
+  * **Explicitly flagged follow-ups (verify applied if not already swept in later Bucket A passes):** `4206` (`プチリュウ` → `Pettyryu`, `DEC-030`); unlinked Master `10824`/`10825` (`…の騎士ガイア`) and Rush Gaia card names (`19309`, `19995`, `22233`, …, `DEC-040`).
+
+---
+
+# Part II — Full Decision Log
+
+*Verbatim `DEC-001`…`DEC-069` entries. Grep `### DEC-###` for a single entry; Part I is the topical index.*
 
 ## Baseline Project Rulings (v2)
 
@@ -757,3 +949,13 @@ Authoritative log of baseline policy rulings and resolved batch precedents for `
   - **Real-word `Chaoskampf` replaced (`DEC-064`, `#4`):** `23530` `創争獣レヴィアトリトン` → **`Creation Strife Beast Leviatriton`** (`創争` literal; `Chaos` needs `カオス`).
   - **`拳` + `フィスト` anti-doubling (`1C.4`, `#5`):** `23723` `救惺の轟拳 フィスト` → **`Fist the Wise Salvation Roaring Blow`** (family `救惺` → `Wise Salvation`, sibling `23722`).
   - **DEC-064 `Sacred` leftovers fixed (owner, after the sweep):** series `arutene` cards whose `聖` has no `セイクリッド` → **`Holy`** (`23743` **`Holy Spear of Arthenée`**, `23744` **`Holy Shield of Arthenée`**, `23745` **`Arthenée the Defender of Holy Silence`**, `23770` **`Holy War of Arthenée`**, `23778` **`Disciple of Holy Silence`**). No Rush name now carries `Sacred` without `セイクリッド`.
+
+### DEC-069 — `洗脳` Anti-Doubling (`Mindwash`) & Tag Force / Speed Spell Variant Cleanup
+- **Date:** 2026-12-01
+- **Status:** Active
+- **Scope:** `dump/cards.jsonl` (`ocg_name`, `tcg_name`, `ocg_text`, `overriden_check`)
+- **Ruling:** Owner-made standalone fixes after Stage 3 (`batch/mindwash-decisions-index`). Totals: `2` card renames, `1` `tcg_name` backfill, `8` `ocg_text` rows, `0` collisions.
+  - **`洗脳` + `ブレインコントロール` anti-doubling (`1C.4`):** `4803` `洗脳－ブレインコントロール` → **`Mindwash - Brain Control`** and Speed Spell variant `3531` → **`Speed Spell - Mindwash - Brain Control`** (over Yugipedia `Brainwashing - Brain Control`, which repeats `Brain`; `overriden_check = 1`; `tcg_name` `Brain Control` / `Speed Spell - Brain Control` unchanged). Cascaded into `21170` `Brain Controller` text.
+  - **Variants keep their base card's dash (`DEC-048`):** `3628` stays **`Better Fortune - Miracle Stone (Tag Force Special)`**, matching base `14557` and Yugipedia, although `開運ミラクルストーン` has no `－` (a proposed strip on the variant alone was reverted).
+  - **`tcg_name` backfill (`DEC-016`):** `3731` `The Material Road` (verified Yugipedia redirect) gets `tcg_name` **`The Material Lord`** (Yugipedia page / official name).
+  - **Variant `ocg_text` term & name alignment (`DEC-011`):** legacy `remove(d)` → **`exclude(d)`** on `3424`, `3574`, `3586`, `3762`; `3705` `Jester's Panic` `of the same Race` → **`of the same type`** (card type, not monster Race); `3747` `Time Stream (Tag Force Special)` quotes the family names **`Cenozoic` / `Mesozoic` / `Paleozoic Petrifaction Cavalier`** (matching `7253`, `15366`, `15367`); `3417` self-reference `Instantaneous Fusion` (a different card, `11161` `瞬間融合`) → **`Instant Fusion`**.
