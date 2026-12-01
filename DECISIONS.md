@@ -986,3 +986,12 @@ Whenever JA pairs a kanji/native term with its exact katakana English equivalent
   - **Family / token quotes follow OCG names:** `5174` `"Dizzy"` (TCG) → **`"Drunken"`** (`酔いどれ`, `5171`/`5172`); `20204` `"Paralyzing Token"` (TCG) → **`"Tingling Token"`** (official OCG text 「シビレルトークン」, matching `Tingling Mushroom`).
   - **Rush race `魔導騎士族` (owner choice):** keeps **`Magical Knight`** (TCG race name; `8` Rush texts incl. `20342`), distinct from Master `魔導騎士` card names (`Spellcraft Knight`, `4395`).
   - **Already correct:** `19521` quotes the current names `Saffira, Princess Deity of Dragons` (`11259`) and `Sauravis, the Ancient Holy Crowned One` (`12627`).
+
+### DEC-072 — Data Fixes 1: Official Ruby for `ja_kana`, Unsourceable JA Left Null, Metadata Series
+- **Date:** 2026-12-01
+- **Status:** Active
+- **Scope:** `dump/rush_cards.jsonl` (`ja_kana`), `dump/series.jsonl` (no change)
+- **Ruling:** Standalone `batch/data-fixes-1` over the `STATUS.md` data-fix backlog. Totals: `2` `ja_kana` rows.
+  - **Source:** card `id` equals the Konami `cid`, so the official card database (`db.yugioh-card.com`, `yugiohdb` / `rushdb`, `ope=2&cid=<id>`) is the source for `ja_base`/`ja_kana`. Rush `16994` `せばんご９９` → **`せばんごう９９`**, `17013` `けっけつ` → **`ねっけつ`** (official ruby).
+  - **No official JA → stay null:** the `13` null-JA rows are tokens/game-only cards absent from the Konami database (`3751`, `3970`, `5936`, `13298`, `13797`–`13799`, `13968`) or TCG-first cards with no OCG release yet (`23297`–`23300`, `23303`, `23419`). Pure-katakana tokens with null `ja_base` already satisfy the invariant. Never invent JA (AGENTS provenance rule).
+  - **Metadata series keep null JA:** `duel_winner`, `cosmic_synchro_monster`, `gun_dragon`, `baboon_of_the_forest`, `token_celebration`, `martial_art_spirit`, `mythical_dragon`, `attribute_booster`, `field_searcher`, `psychic_musician` are Yugipedia groupings with no contiguous JA name shared by their cards, so `DEC-015` does not apply by design.
