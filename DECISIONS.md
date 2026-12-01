@@ -172,7 +172,7 @@ Whenever JA pairs a kanji/native term with its exact katakana English equivalent
 ## 7. Locked Archetypes, Series & Family Templates
 
 ### Key Locked Archetypes & Series (Stage 0a/0b + Later Amendments)
-* **Unified / Special Case:** `yuugou_fyuujon` → **`fusion`** (`tcg_name`: `"Fusion; Polymerization"`, `DEC-002`); `gaeru` → **`gaeru`**, `kaeru` → **`kaeru`** (all member puns romanized from kana in `DEC-006` Hepburn: `Desugaeru`, `Yomigaeru`, `Negaeru`, `Migaeru`, `Entermate Hikkurikaeru`, `DEC-052`); `reon` → **`-leon`** (`DEC-065`).
+* **Unified / Special Case:** `yuugou_fyuujon` → **`fusion`** (`tcg_name`: `"Fusion; Polymerization"`, `DEC-002`); `gaeru` → **`gaeru`**, `kaeru` → **`kaeru`** (all member puns romanized from kana in `DEC-006` Hepburn: `Desugaeru`, `Yomigaeru`, `Negaeru`, `Migaeru`, `Entermate Hikkurikaeru`, `DEC-052`); `reon` → **`-leon`** (`DEC-065`); `reddo_deemon` → lowercase **`red Daemon`** so `Scarred Daemon` keeps the substring (`DEC-074`).
 * **Mythic Quartet (`DEC-019`, `020`, `021`):** `genma` → **`Mythic Demon`**, `sangenma` → **`Three Mythic Demons`**, `sangenshin` → **`Three Mythic Gods`**, `genjuu` → **`Mythic Beast`**, `genjuuki` → **`Mythic Beast Machine`**.
 * **Gaia Reorder (`DEC-040`):** `ankokukishigaia` → **`Gaia the Dark Knight`**, `ryuukishigaia` → **`Gaia the Dragon Knight`**, `kishigaia` → **`Gaia the`**; pattern `[Suffix] Gaia the [Epithet] Knight`.
 * **Walküre (`DEC-045`):** `warukyuure` → **`Walküre`** (`Walküren Ritt`).
@@ -1010,14 +1010,14 @@ Whenever JA pairs a kanji/native term with its exact katakana English equivalent
 
 ### DEC-074 — Optional Consistency Rulings: One Rendering per Word (Owner Choices)
 - **Date:** 2026-12-01
-- **Status:** Active (`19021` and Rush `16350` pending owner answer)
-- **Scope:** `dump/cards.jsonl`, `dump/rush_cards.jsonl` (`ocg_name`, `tcg_name`, `ocg_text`, `overriden_check`)
-- **Ruling:** Owner settled the STATUS "optional consistency rulings" list (`batch/consistency-rulings`). Totals: `24` renames (`16` Master, `8` Rush), `10` quoted `ocg_text` cascade rows, `0` collisions. Owner-supplied names (Step 3 custom; `overriden_check = 1`, old names backfilled per `DEC-016`):
-  - **`スカーレッド` → `Scarred` everywhere:** `12066` **`Scarred Cocoon`**, `15002` **`Scarred Familiar`**, `15060` **`Scarred Reign`**. `19021` `Scar-Red Daemon` held: `Scarred Daemon` would break the `Red Daemon` archetype substring (`スカーレッド・デーモン` contains `レッド・デーモン`).
+- **Status:** Active
+- **Scope:** `dump/archetypes.jsonl` (`reddo_deemon`), `dump/cards.jsonl`, `dump/rush_cards.jsonl` (`ocg_name`, `tcg_name`, `ocg_text`, `overriden_check`)
+- **Ruling:** Owner settled the STATUS "optional consistency rulings" list (`batch/consistency-rulings`). Totals: `1` archetype case change, `26` renames (`17` Master, `9` Rush), `15` quoted `ocg_text` cascade rows, `0` collisions. Owner-supplied names (Step 3 custom; `overriden_check = 1`, old names backfilled per `DEC-016`):
+  - **`スカーレッド` → `Scarred` everywhere:** `12066` **`Scarred Cocoon`**, `15002` **`Scarred Familiar`**, `15060` **`Scarred Reign`**, `19021` **`Scarred Daemon`** (Yugipedia). To keep `スカーレッド・デーモン` ⊃ `レッド・デーモン` matched, archetype `reddo_deemon` becomes lowercase-initial **`red Daemon`** (matches `Scarred Daemon` and `Red Daemon's Dragon`); quoted archetype references in `ocg_text` follow the lowercase (`"red Daemon" monster`: `12079`, `12272`, `12414`, `12469`, `22511`).
   - **`絶海` → `Distant-Seas`:** `17141` **`Distant-Seas Mare`** (matches `10254`).
   - **`深淵` → `Depths` everywhere (retires `Chasm`):** `4175` **`Depths King of the Underworld`**, `4585` **`Flower Blooming in the Depths`**, `6132` **`Depths Designator`**, `14204` **`DDD Depths King Bilgameš`**, `17146` **`Alba-Renatus the Depths Dragon`**.
   - **`超電導` → `Superconductive`:** `15836` **`Superconductive Wave Thunder Force`** (`DEC-059` lock).
-  - **`天帝` → `Heavenly Emperor` in Rush too:** `15905` **`Yggdrago the Heavenly Emperor Dragon Tree`** with its `[L]`/`[R]` pieces `15904`/`15906`.
+  - **`天帝` → `Heavenly Emperor` in Rush too:** `15905` **`Yggdrago the Heavenly Emperor Dragon Tree`** with its `[L]`/`[R]` pieces `15904`/`15906`, and `16350` **`Mighty Gaze of the Heavenly Emperor`**.
   - **`守護獣` → `Protector Beast`:** `10944` **`Protector Beast of the Divine Tree - Gaou`** (matches `21036`).
   - **`魔法陣` → `Magic Circle`:** `12851` **`Runaway Magic Circle`** (matches `6224`).
   - **`混沌` adjectival → `Chaotic` (`DEC-028`):** `15477` **`Chaotic Valkyria`**.

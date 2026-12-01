@@ -423,7 +423,7 @@
 {"archetype_id": "ravaru", "ja_base": null, "ja_kana": "ラヴァル", "ocg_name": "Laval", "tcg_name": null}
 {"archetype_id": "rearu_jenekusu", "ja_base": null, "ja_kana": "レアル・ジェネクス", "ocg_name": "Real Genex", "tcg_name": "R-Genex"}
 {"archetype_id": "reberu", "ja_base": "ＬＶ", "ja_kana": "レベル", "ocg_name": "LV", "tcg_name": null}
-{"archetype_id": "reddo_deemon", "ja_base": null, "ja_kana": "レッド・デーモン", "ocg_name": "Red Daemon", "tcg_name": "Red Dragon Archfiend"}
+{"archetype_id": "reddo_deemon", "ja_base": null, "ja_kana": "レッド・デーモン", "ocg_name": "red Daemon", "tcg_name": "Red Dragon Archfiend"}
 {"archetype_id": "reddoaizu", "ja_base": "真紅眼", "ja_kana": "レッドアイズ", "ocg_name": "Red-Eyes", "tcg_name": null}
 {"archetype_id": "reido_raputaazu", "ja_base": "ＲＲ", "ja_kana": "レイド・ラプターズ", "ocg_name": "Raid Raptors", "tcg_name": "Raidraptor"}
 {"archetype_id": "reijuu", "ja_base": "霊獣", "ja_kana": "れいじゅう", "ocg_name": "Spirit Beast", "tcg_name": "Ritual Beast"}
