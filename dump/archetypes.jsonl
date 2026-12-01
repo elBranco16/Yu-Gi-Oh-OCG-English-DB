@@ -239,7 +239,7 @@
 {"archetype_id": "jakkunaitsu", "ja_base": null, "ja_kana": "ジャックナイツ", "ocg_name": "Jack-Knights", "tcg_name": "Mekk-Knight"}
 {"archetype_id": "janku", "ja_base": null, "ja_kana": "ジャンク", "ocg_name": "Junk", "tcg_name": null}
 {"archetype_id": "jemu", "ja_base": null, "ja_kana": "ジェム", "ocg_name": "Gem", "tcg_name": "Gem-"}
-{"archetype_id": "jemunaito", "ja_base": null, "ja_kana": "ジェムナイト", "ocg_name": "Gem-Knight", "tcg_name": null}
+{"archetype_id": "jemunaito", "ja_base": null, "ja_kana": "ジェムナイト", "ocg_name": "Gemknight", "tcg_name": null}
 {"archetype_id": "jenekusu", "ja_base": null, "ja_kana": "ジェネクス", "ocg_name": "Genex", "tcg_name": null}
 {"archetype_id": "jenereido", "ja_base": null, "ja_kana": "ジェネレイド", "ocg_name": "Generaid", "tcg_name": "Generaider"}
 {"archetype_id": "jenomikusu", "ja_base": "ＧＭＸ", "ja_kana": "ジェノミクス", "ocg_name": "Genomix", "tcg_name": "GMX"}
