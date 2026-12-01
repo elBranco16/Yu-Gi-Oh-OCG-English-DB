@@ -1026,3 +1026,13 @@ Whenever JA pairs a kanji/native term with its exact katakana English equivalent
   - **`・` as a space (§4.6):** `4073` **`Ultimate Perfect Form Great Moth`** (matches `23566`).
   - **Doubled words removed:** `13959` **`Hyakurai Thunder Dragon`** (`百雷` romanized, `DEC-006`); `23498` **`Holy Spirit Barrier —Mind Force—`**.
   - **Kept:** Rush `Jounin` vs Master `12124` `Chunin` (`DEC-017`).
+
+### DEC-075 — Kept Series Mismatches Resolved: `Rite` Lock, `Creator Star God`, Cycliptron Flavor
+- **Date:** 2026-12-01
+- **Status:** Active
+- **Scope:** `dump/series.jsonl` (`gishiki`), `dump/cards.jsonl` (`ocg_name`, `overriden_check`), `dump/rush_cards.jsonl` (`ocg_text`)
+- **Ruling:** Owner settled the last STATUS "kept" items (`batch/kept-mismatches`). `0` collisions, `0` quoted `ocg_text` cascades.
+  - **Series `gishiki` (`儀式`) lock → singular `Rite`** (old `Rites` kept in `tcg_name` per `DEC-016`). `Rites` contains `Rite`, so all members now satisfy `DEC-015` (`7188`, `8491`, `12021`, `21627` singular; `8492`, `12337` plural). `21629` `供物の下ごしらえ` stays linked as a thematic link (`DEC-073`).
+  - **`創星神` → `Creator Star God`** (`創` + series `星神`, like `双星神` → `Twin Star God`): `9997` **`Sophia, the Creator Star God`**, `12762` **`Tierra, the Creator Star God`** (Step 3 custom over Yugipedia `Star-Creator God`, which lacks the series string; `overriden_check = 1`; TCG names already in `tcg_name`).
+  - **`18436` `Cattycorn` vs series `Corn`:** no change; a coined lowercase compound matches case-insensitively (`DEC-062`).
+  - **Rush `16590` Cycliptron flavor text:** `The keystone of the Sky Emperor` → **`The keystone of the Dragon Tree`** — the official JA reads `龍樹の礎` (Konami Rush DB, `DEC-072`), the `龍樹` of `15905` `Yggdrago the Heavenly Emperor Dragon Tree`, not `天帝`. Rest of the prose unchanged.
