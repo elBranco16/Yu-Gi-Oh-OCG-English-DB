@@ -76,6 +76,14 @@ TRIMMED_NULLABLE_COLS: dict[str, tuple[str, ...]] = {
     "terms": ("ja_base", "ja_kana", "tcg_en", "en_legacy_terms"),
 }
 
+EMBEDDED_CHILD_TABLES: dict[str, str] = {
+    "character_aliases": "characters",
+}
+
+CHARACTER_ALIAS_TYPES: tuple[str, ...] = ("short", "persona", "title", "nickname")
+CHARACTER_ALIAS_TYPE_SET: frozenset[str] = frozenset(CHARACTER_ALIAS_TYPES)
+CHARACTER_ALIAS_KEYS: frozenset[str] = frozenset(("type", "ocg", "tcg"))
+
 BAD_TITLE_CHARS_RE = re.compile(r"[#\[\]{}|]")
 REF_BLOCK_RE = re.compile(r"<ref[^>]*>.*?</ref>", re.DOTALL | re.IGNORECASE)
 REF_SELF_RE = re.compile(r"<ref[^>]*/?>", re.IGNORECASE)
@@ -91,6 +99,23 @@ def get_pk_columns(con: sqlite3.Connection, table: str) -> list[str]:
     rows = con.execute(f'PRAGMA table_info("{table}")').fetchall()
     pks = sorted(((r[5], r[1]) for r in rows if r[5] > 0), key=lambda x: x[0])
     return [col for _, col in pks]
+
+
+def _load_character_aliases_map(con: sqlite3.Connection) -> dict[str, list[dict[str, Any]]]:
+    has_table = con.execute(
+        "SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'character_aliases'"
+    ).fetchone()
+    if not has_table:
+        return {}
+    aliases_by_char: dict[str, list[dict[str, Any]]] = {}
+    for cid, atype, ocg_name, tcg_name in con.execute(
+        "SELECT character_id, type, ocg_name, tcg_name "
+        "FROM character_aliases ORDER BY character_id, alias_order"
+    ):
+        aliases_by_char.setdefault(cid, []).append(
+            {"type": atype, "ocg": ocg_name, "tcg": tcg_name}
+        )
+    return aliases_by_char
 
 
 def export_db(db_path: Path) -> None:
@@ -134,13 +159,16 @@ def export_db(db_path: Path) -> None:
             )
         ]
 
-        expected_files = {f"{t}.jsonl" for t in table_names}
+        exported_tables = [t for t in table_names if t not in EMBEDDED_CHILD_TABLES]
+        expected_files = {f"{t}.jsonl" for t in exported_tables}
         for existing in DUMP_DIR.glob("*.jsonl"):
             if existing.name not in expected_files:
                 existing.unlink()
 
+        aliases_by_char = _load_character_aliases_map(con) if "character_aliases" in table_names else {}
+
         total_rows = 0
-        for table in table_names:
+        for table in exported_tables:
             cols = [r[1] for r in con.execute(f'PRAGMA table_info("{table}")')]
             pks = get_pk_columns(con, table)
             order_by = ", ".join(f'"{c}"' for c in pks) if pks else "rowid"
@@ -150,12 +178,18 @@ def export_db(db_path: Path) -> None:
             with out_path.open("w", encoding="utf-8", newline="\n") as f:
                 for row in con.execute(f'SELECT * FROM "{table}" ORDER BY {order_by}'):
                     obj = dict(zip(cols, row))
+                    if table == "characters":
+                        obj["aliases"] = aliases_by_char.get(obj["character_id"], [])
                     f.write(json.dumps(obj, ensure_ascii=False) + "\n")
                     count += 1
             total_rows += count
-            print(f"  exported {table:18s} ({count:,} rows)")
+            if table == "characters" and aliases_by_char:
+                alias_total = sum(len(v) for v in aliases_by_char.values())
+                print(f"  exported {table:18s} ({count:,} rows, {alias_total:,} aliases)")
+            else:
+                print(f"  exported {table:18s} ({count:,} rows)")
 
-        print(f"Done: exported {len(table_names)} tables ({total_rows:,} total rows) to {DUMP_DIR.name}/")
+        print(f"Done: exported {len(exported_tables)} tables ({total_rows:,} total rows) to {DUMP_DIR.name}/")
     finally:
         con.close()
 
@@ -179,6 +213,12 @@ def _build_db(target_db: Path, verbose: bool = True, dump_dir: Path = DUMP_DIR) 
         con.execute("PRAGMA foreign_keys = OFF")
         con.executescript(tables_sql)
 
+        has_char_aliases = bool(
+            con.execute(
+                "SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'character_aliases'"
+            ).fetchone()
+        )
+
         total_rows = 0
         for jsonl_path in sorted(dump_dir.glob("*.jsonl")):
             table = jsonl_path.stem
@@ -188,6 +228,7 @@ def _build_db(target_db: Path, verbose: bool = True, dump_dir: Path = DUMP_DIR) 
             sql = f'INSERT INTO "{table}" ({col_list}) VALUES ({placeholders})'
 
             batch = []
+            alias_batch: list[tuple[Any, ...]] = []
             with jsonl_path.open("r", encoding="utf-8") as f:
                 for line_no, line in enumerate(f, 1):
                     line = line.strip()
@@ -198,11 +239,32 @@ def _build_db(target_db: Path, verbose: bool = True, dump_dir: Path = DUMP_DIR) 
                     except json.JSONDecodeError as exc:
                         sys.exit(f"JSON error in {jsonl_path.name}:{line_no}: {exc}")
                     batch.append([obj.get(c) for c in cols])
+                    if table == "characters" and has_char_aliases:
+                        raw_aliases = obj.get("aliases")
+                        if raw_aliases is not None:
+                            if not isinstance(raw_aliases, list):
+                                sys.exit(f"Invalid aliases in {jsonl_path.name}:{line_no}: expected list")
+                            cid = obj.get("character_id")
+                            for idx, alias in enumerate(raw_aliases):
+                                if not isinstance(alias, dict):
+                                    sys.exit(f"Invalid alias entry in {jsonl_path.name}:{line_no}: expected object")
+                                alias_batch.append(
+                                    (cid, idx, alias.get("type"), alias.get("ocg"), alias.get("tcg"))
+                                )
 
             con.executemany(sql, batch)
+            if table == "characters" and has_char_aliases and alias_batch:
+                con.executemany(
+                    'INSERT INTO "character_aliases" ("character_id", "alias_order", "type", "ocg_name", "tcg_name") '
+                    "VALUES (?, ?, ?, ?, ?)",
+                    alias_batch,
+                )
             total_rows += len(batch)
             if verbose:
-                print(f"  imported {table:18s} ({len(batch):,} rows)")
+                if table == "characters" and alias_batch:
+                    print(f"  imported {table:18s} ({len(batch):,} rows, {len(alias_batch):,} aliases)")
+                else:
+                    print(f"  imported {table:18s} ({len(batch):,} rows)")
 
         if other_sql.strip():
             con.executescript(other_sql)
@@ -242,7 +304,9 @@ def compare_db_with_dump(db_path: Path, dump_dir: Path = DUMP_DIR) -> dict[str, 
             for r in con.execute(
                 "SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%'"
             )
+            if r[0] not in EMBEDDED_CHILD_TABLES
         }
+        aliases_by_char = _load_character_aliases_map(con)
         dump_files = {p.stem: p for p in sorted(dump_dir.glob("*.jsonl"))}
         all_names = sorted(db_tables | set(dump_files))
 
@@ -271,6 +335,8 @@ def compare_db_with_dump(db_path: Path, dump_dir: Path = DUMP_DIR) -> dict[str, 
                 h_db = hashlib.sha256()
                 for row in con.execute(f'SELECT * FROM "{table}" ORDER BY {order_by}'):
                     obj = dict(zip(cols, row))
+                    if table == "characters":
+                        obj["aliases"] = aliases_by_char.get(obj["character_id"], [])
                     h_db.update((json.dumps(obj, ensure_ascii=False) + "\n").encode("utf-8"))
                     db_rows += 1
                 db_hash = h_db.hexdigest()
@@ -346,6 +412,7 @@ def check_invariants(dump_dir: Path = DUMP_DIR) -> list[str]:
         table = jsonl_path.stem
         rows = load_jsonl(jsonl_path)
         seen_names: dict[str, str] = {}
+        series_tcg_aliases: dict[tuple[str, str], tuple[str, str]] = {}
 
         for row in rows:
             pk = _pk_label(table, row)
@@ -397,6 +464,52 @@ def check_invariants(dump_dir: Path = DUMP_DIR) -> list[str]:
                     violations.append(
                         f"{table}[{pk}]: tcg_dub_name equals ocg_name ({tcg_dub!r}); set tcg_dub_name to null"
                     )
+
+            if table == "characters":
+                aliases = row.get("aliases")
+                if "aliases" not in row or not isinstance(aliases, list):
+                    violations.append(f"{table}[{pk}].aliases: must be a list (got {aliases!r})")
+                else:
+                    seen_char_aliases: set[tuple[Any, ...]] = set()
+                    char_series = row.get("series") or ""
+                    for idx, alias in enumerate(aliases):
+                        if not isinstance(alias, dict) or set(alias) != CHARACTER_ALIAS_KEYS:
+                            violations.append(
+                                f"{table}[{pk}].aliases[{idx}]: must be an object with exact keys {{type, ocg, tcg}} (got {alias!r})"
+                            )
+                            continue
+                        atype = alias.get("type")
+                        aocg = alias.get("ocg")
+                        atcg = alias.get("tcg")
+                        if not isinstance(atype, str) or atype not in CHARACTER_ALIAS_TYPE_SET:
+                            violations.append(
+                                f"{table}[{pk}].aliases[{idx}].type: must be one of {CHARACTER_ALIAS_TYPES} (got {atype!r})"
+                            )
+                        if not isinstance(aocg, str) or not aocg.strip() or aocg != aocg.strip():
+                            violations.append(
+                                f"{table}[{pk}].aliases[{idx}].ocg: must be a non-empty trimmed string (got {aocg!r})"
+                            )
+                        if atcg is not None and (not isinstance(atcg, str) or not atcg.strip() or atcg != atcg.strip()):
+                            violations.append(
+                                f"{table}[{pk}].aliases[{idx}].tcg: must be null or a non-empty trimmed string (got {atcg!r})"
+                            )
+                        dedup_key = (atype, aocg, atcg)
+                        if dedup_key in seen_char_aliases:
+                            violations.append(
+                                f"{table}[{pk}].aliases[{idx}]: duplicate alias {dedup_key!r} on character"
+                            )
+                        else:
+                            seen_char_aliases.add(dedup_key)
+                        if isinstance(atcg, str) and atcg.strip():
+                            st_key = (char_series, atcg)
+                            if st_key in series_tcg_aliases:
+                                prev_ocg, prev_pk = series_tcg_aliases[st_key]
+                                violations.append(
+                                    f"{table}[{pk}].aliases[{idx}]: ambiguous (series={char_series!r}, tcg={atcg!r}) "
+                                    f"maps to {aocg!r} (already mapped to {prev_ocg!r} on {prev_pk})"
+                                )
+                            else:
+                                series_tcg_aliases[st_key] = (str(aocg), pk)
 
             for list_col in ("en_legacy_names", "en_legacy_terms"):
                 if list_col in row and row.get(list_col) is not None:

@@ -34,6 +34,16 @@ CREATE TABLE "cards" (
                         overriden_check INTEGER NOT NULL DEFAULT 0
                     );
 
+CREATE TABLE character_aliases (
+                character_id TEXT NOT NULL,
+                alias_order INTEGER NOT NULL,
+                type TEXT NOT NULL CHECK (type IN ('short', 'persona', 'title', 'nickname')),
+                ocg_name TEXT NOT NULL,
+                tcg_name TEXT,
+                PRIMARY KEY (character_id, alias_order),
+                FOREIGN KEY (character_id) REFERENCES characters(character_id) ON DELETE CASCADE
+            );
+
 CREATE TABLE characters (
                 character_id TEXT PRIMARY KEY,
                 series TEXT NOT NULL,
@@ -106,6 +116,12 @@ CREATE INDEX idx_cards_ja_base ON cards(ja_base);
 CREATE INDEX idx_cards_ocg_name ON cards(ocg_name);
 
 CREATE INDEX idx_cards_tcg_name ON cards(tcg_name);
+
+CREATE INDEX idx_character_aliases_char ON character_aliases(character_id);
+
+CREATE INDEX idx_character_aliases_tcg ON character_aliases(tcg_name);
+
+CREATE UNIQUE INDEX idx_character_aliases_uniq ON character_aliases(character_id, type, ocg_name, COALESCE(tcg_name, ''));
 
 CREATE INDEX idx_characters_ocg_name ON characters(ocg_name);
 

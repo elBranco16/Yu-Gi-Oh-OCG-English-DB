@@ -32,6 +32,7 @@ Authoritative log of baseline policy rulings and resolved batch precedents for `
 * **Metadata Invariants:**
   * **`tcg_name` / `tcg_dub_name` Backfill (`DEC-016`):** `null` means identical to `ocg_name`. Renaming any row with `null` *must* copy the old `ocg_name` into `tcg_name` (and clear back to `null` if it later matches again). Enforced by `sync_db.py diff-ids` (`--allow-null-tcg` only for verified OCG-only rows).
   * **`overriden_check` (`DEC-012`):** `1` = differs from Yugipedia baseline; `0` = matches/default. Auto-maintained by `sync_db.py check` / Studio; set manually during `--skip-yugipedia` runs.
+  * **Character Aliases (`DEC-076`):** `dump/characters.jsonl` embeds `"aliases": [{"type", "ocg", "tcg"}, ...]` (`type ∈ {short, persona, title, nickname}`, always `[]` when empty), backed by SQLite child table `character_aliases`. Unlike top-level `tcg_dub_name`, alias `"tcg": null` means **OCG-only** (not "same as OCG"), while `"tcg" == "ocg"` is valid for shared aliases. Non-null `(series, tcg)` must be unique within each series.
   * **Variants & Tokens (`DEC-048`, `DEC-053`):** Tag Force / Speed Spell variants align with their base card + tag; Tokens and creators align with each other. Drop unneeded disambiguators (`Speed Turn`, `DEC-064`).
 
 ---
@@ -1036,3 +1037,13 @@ Whenever JA pairs a kanji/native term with its exact katakana English equivalent
   - **`創星神` → `Creator Star God`** (`創` + series `星神`, like `双星神` → `Twin Star God`): `9997` **`Sophia, the Creator Star God`**, `12762` **`Tierra, the Creator Star God`** (Step 3 custom over Yugipedia `Star-Creator God`, which lacks the series string; `overriden_check = 1`; TCG names already in `tcg_name`).
   - **`18436` `Cattycorn` vs series `Corn`:** no change; a coined lowercase compound matches case-insensitively (`DEC-062`).
   - **Rush `16590` Cycliptron flavor text:** `The keystone of the Sky Emperor` → **`The keystone of the Dragon Tree`** — the official JA reads `龍樹の礎` (Konami Rush DB, `DEC-072`), the `龍樹` of `15905` `Yggdrago the Heavenly Emperor Dragon Tree`, not `天帝`. Rest of the prose unchanged.
+
+### DEC-076 — Paired `aliases` Field on `characters.jsonl` & 24 `Game` Persona Merges
+- **Date:** 2026-12-02
+- **Status:** Active
+- **Scope:** `dump/schema.sql`, `dump/characters.jsonl`, `sync_db.py`, Studio (`app/`)
+- **Ruling:** Adopted the paired `aliases` rework for `characters.jsonl` (`batch/character-aliases`), replacing the earlier naming-convention field idea:
+  - **Storage & round-trip:** Normalized SQLite child table `character_aliases(character_id, alias_order, type, ocg_name, tcg_name)` (`ON DELETE CASCADE`) aggregates deterministically into an embedded `"aliases": [{"type", "ocg", "tcg"}, ...]` array on every row of `dump/characters.jsonl` (always `"aliases": []` when empty; no standalone `character_aliases.jsonl`).
+  - **Allowed `type` values:** `"short"`, `"persona"`, `"title"`, `"nickname"`.
+  - **Semantics & invariants (`sync_db.py check`):** Unlike top-level `tcg_dub_name` (`DEC-016`), alias `"tcg": null` marks an **OCG-only** alias (excluded from TCG→OCG lookup), whereas `"tcg" == "ocg"` (e.g. `"Nash"` / `"Nash"`, `"Playmaker"` / `"Playmaker"`) is valid and intentional for shared aliases. Within any `(series, tcg)` pair, a non-null `tcg` alias must map uniquely across the series.
+  - **`series: "Game"` persona merges (`24` rows):** Merged 24 1-to-1 `Game` persona/title rows into their main character rows (`amnael` → `daitokuji`, `antinomy` → `bruno`, `blood_shepherd` → `kengo_dojun`, `blue_angel`/`blue_maiden` → `aoi_zaizen`, `brainwashed_jonouchi` → `katsuya_jonouchi`, `brave_max` → `naoki_shima`, `dark_kuroda` → `yami_kuroda`, `ds_carly_nagisa` → `carly_nagisa`, `ds_kyosuke_kiryu` → `kyosuke_kiryu`, `ds_rex_goodwin` → `rex_goodwin`, `ghost_girl` → `ema_bessho`, `hell_kaiser`/`kaiser_ryo` → `ryo_marufuji`, `light_tsukiko` → `tsukiko_kuroda`, `masked_fubuki` → `fubuki_tenjoin`, `merag` → `rio_kamishiro`, `mirror_macho` → `takeo_kagami`, `nash` → `ryoga_kamishiro`, `playmaker` → `yusaku_fujiki`, `psychic_tendo` → `saiko_tendo`, `soulburner` → `takeru_homura`, `strong_jukyu` → `jukyu_goriki`, `supreme_king_judai` → `judai_yuki`). Existing canonical `ocg_name`/`tcg_dub_name` values were left untouched; `characters.jsonl` now holds `1,450` rows with `24` embedded aliases.

@@ -1,6 +1,6 @@
 # Yu-Gi-Oh! OCG Standard Database
 
-A Git-friendly Master OCG Standard database covering **34,414 rows across 10 tables** of Yu-Gi-Oh! cards (OCG, Rush Duel, and game-only), archetypes, thematic series, characters, and core terminology, with English names and card text translated faithfully from the OCG/Japanese originals.
+A Git-friendly Master OCG Standard database covering **34,405 rows across 10 dump files (11 SQLite tables)** of Yu-Gi-Oh! cards (OCG, Rush Duel, and game-only), archetypes, thematic series, characters (with paired aliases), and core terminology, with English names and card text translated faithfully from the OCG/Japanese originals.
 
 All tables are stored as deterministic, primary-key-sorted **JSON Lines (`dump/*.jsonl`)** alongside `dump/schema.sql`, and can be rebuilt into a local SQLite database (`ocg_standard.db`) on demand with `sync_db.py`.
 
@@ -25,7 +25,7 @@ All tables are stored as deterministic, primary-key-sorted **JSON Lines (`dump/*
     ├── card_archetypes.jsonl         # 10,098 Master card <-> archetype links
     ├── card_series.jsonl             # 2,049 Master card <-> series links
     ├── rush_card_series.jsonl        # 1,943 Rush card <-> series links
-    ├── characters.jsonl              # 1,474 characters
+    ├── characters.jsonl              # 1,450 characters (with embedded paired aliases)
     └── terms.jsonl                   # 24 core OCG terminology entries
 ```
 
@@ -43,7 +43,8 @@ All tables are stored as deterministic, primary-key-sorted **JSON Lines (`dump/*
 | `card_archetypes` | `card_id`, `archetype_id`, `is_rule_override` |
 | `card_series` | `card_id`, `series_id` |
 | `rush_card_series` | `card_id`, `series_id` |
-| `characters` | `character_id`, `series`, `ja_base`, `ja_kana`, `ocg_name`, `tcg_dub_name` |
+| `characters` | `character_id`, `series`, `ja_base`, `ja_kana`, `ocg_name`, `tcg_dub_name`, `aliases` *(embedded from SQLite `character_aliases`)* |
+| `character_aliases` *(SQLite child table)* | `character_id`, `alias_order`, `type` (`short`/`persona`/`title`/`nickname`), `ocg_name`, `tcg_name` |
 | `terms` | `term_id`, `category`, `ja_base`, `ja_kana`, `ocg_name`, `tcg_en`, `en_legacy_terms` |
 
 ### Key Conventions
