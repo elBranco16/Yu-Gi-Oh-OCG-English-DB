@@ -51,6 +51,7 @@ TABLE_PKS: dict[str, tuple[str, ...]] = {
     "gba_cards": ("id",),
     "characters": ("character_id",),
     "terms": ("term_id",),
+    "lore_terms": ("term_id",),
     "card_archetypes": ("card_id", "archetype_id"),
     "card_series": ("card_id", "series_id"),
     "rush_card_series": ("card_id", "series_id"),
@@ -64,6 +65,7 @@ ENTITY_REQUIRED_STR_COLS: dict[str, tuple[str, ...]] = {
     "gba_cards": ("ocg_name",),
     "characters": ("character_id", "series", "ocg_name"),
     "terms": ("term_id", "category", "ocg_name"),
+    "lore_terms": ("term_id", "series", "category", "ocg_name"),
 }
 
 TRIMMED_NULLABLE_COLS: dict[str, tuple[str, ...]] = {
@@ -74,6 +76,7 @@ TRIMMED_NULLABLE_COLS: dict[str, tuple[str, ...]] = {
     "gba_cards": ("ja_base", "ja_kana", "tcg_name", "en_legacy_names"),
     "characters": ("ja_base", "ja_kana", "tcg_dub_name"),
     "terms": ("ja_base", "ja_kana", "tcg_en", "en_legacy_terms"),
+    "lore_terms": ("ja_base", "ja_kana", "tcg_dub_name", "en_legacy_terms"),
 }
 
 EMBEDDED_CHILD_TABLES: dict[str, str] = {
@@ -537,6 +540,7 @@ TCG_BACKFILL_COLUMNS = {
     "archetypes": "tcg_name",
     "series": "tcg_name",
     "characters": "tcg_dub_name",
+    "lore_terms": "tcg_dub_name",
 }
 
 

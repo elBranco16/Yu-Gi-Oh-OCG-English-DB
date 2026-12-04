@@ -1,6 +1,6 @@
 # Yu-Gi-Oh! OCG Standard Database
 
-A Git-friendly Master OCG Standard database covering **34,405 rows across 10 dump files (11 SQLite tables)** of Yu-Gi-Oh! cards (OCG, Rush Duel, and game-only), archetypes, thematic series, characters (with paired aliases), and core terminology, with English names and card text translated faithfully from the OCG/Japanese originals.
+A Git-friendly Master OCG Standard database covering **34,405 rows across 11 dump files (12 SQLite tables)** of Yu-Gi-Oh! cards (OCG, Rush Duel, and game-only), archetypes, thematic series, characters (with paired aliases), core terminology, and lore terminology, with English names and card text translated faithfully from the OCG/Japanese originals.
 
 All tables are stored as deterministic, primary-key-sorted **JSON Lines (`dump/*.jsonl`)** alongside `dump/schema.sql`, and can be rebuilt into a local SQLite database (`ocg_standard.db`) on demand with `sync_db.py`.
 
@@ -26,7 +26,8 @@ All tables are stored as deterministic, primary-key-sorted **JSON Lines (`dump/*
     ├── card_series.jsonl             # 2,049 Master card <-> series links
     ├── rush_card_series.jsonl        # 1,943 Rush card <-> series links
     ├── characters.jsonl              # 1,450 characters (with embedded paired aliases)
-    └── terms.jsonl                   # 24 core OCG terminology entries
+    ├── terms.jsonl                   # 24 core OCG terminology entries
+    └── lore_terms.jsonl              # Anime/manga/media lore terminology entries
 ```
 
 ---
@@ -46,6 +47,7 @@ All tables are stored as deterministic, primary-key-sorted **JSON Lines (`dump/*
 | `characters` | `character_id`, `series`, `ja_base`, `ja_kana`, `ocg_name`, `tcg_dub_name`, `aliases` *(embedded from SQLite `character_aliases`)* |
 | `character_aliases` *(SQLite child table)* | `character_id`, `alias_order`, `type` (`short`/`persona`/`title`/`nickname`), `ocg_name`, `tcg_name` |
 | `terms` | `term_id`, `category`, `ja_base`, `ja_kana`, `ocg_name`, `tcg_en`, `en_legacy_terms` |
+| `lore_terms` | `term_id`, `series`, `category`, `ja_base`, `ja_kana`, `ocg_name`, `tcg_dub_name`, `en_legacy_terms` |
 
 ### Key Conventions
 - **Card IDs (`cards.id` / `rush_cards.id` / `gba_cards.id`):** Uses the official Konami Card Database ID (`cid`, e.g., `4007` for *Blue-Eyes White Dragon*, `15150` for *Sevens Road Magician*) as well as `< 4007` retro/video-game IDs. Cards without a Konami `cid` or whose `< 4007` slot is occupied (such as Tokens or older game variants) use sequential IDs starting at `900001`. Standalone `gba_cards.id` uses the official in-game DM7 card number with DM8 fallback (`110`–`898`).

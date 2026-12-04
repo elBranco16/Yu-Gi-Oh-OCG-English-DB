@@ -788,6 +788,7 @@
 {"card_id": 6863, "archetype_id": "hiiroo", "is_rule_override": 0}
 {"card_id": 6866, "archetype_id": "erementaruhiiroo", "is_rule_override": 0}
 {"card_id": 6866, "archetype_id": "hiiroo", "is_rule_override": 0}
+{"card_id": 6868, "archetype_id": "toi", "is_rule_override": 0}
 {"card_id": 6870, "archetype_id": "aryuuru_kwiin", "is_rule_override": 0}
 {"card_id": 6870, "archetype_id": "reberu", "is_rule_override": 0}
 {"card_id": 6871, "archetype_id": "aryuuru_kwiin", "is_rule_override": 0}
@@ -798,6 +799,7 @@
 {"card_id": 6877, "archetype_id": "reberu", "is_rule_override": 0}
 {"card_id": 6878, "archetype_id": "reberu", "is_rule_override": 0}
 {"card_id": 6897, "archetype_id": "eerian", "is_rule_override": 0}
+{"card_id": 6901, "archetype_id": "yuugou_fyuujon", "is_rule_override": 0}
 {"card_id": 6902, "archetype_id": "kauntaa", "is_rule_override": 0}
 {"card_id": 6909, "archetype_id": "chenji", "is_rule_override": 0}
 {"card_id": 6927, "archetype_id": "erementaruhiiroo", "is_rule_override": 0}
@@ -3292,6 +3294,7 @@
 {"card_id": 10916, "archetype_id": "bujin", "is_rule_override": 0}
 {"card_id": 10917, "archetype_id": "hakamori", "is_rule_override": 0}
 {"card_id": 10918, "archetype_id": "hakamori", "is_rule_override": 0}
+{"card_id": 10919, "archetype_id": "hakamori", "is_rule_override": 0}
 {"card_id": 10920, "archetype_id": "hakamori", "is_rule_override": 0}
 {"card_id": 10922, "archetype_id": "morinoseijuu", "is_rule_override": 0}
 {"card_id": 10928, "archetype_id": "ekushiizu", "is_rule_override": 0}
@@ -4184,6 +4187,7 @@
 {"card_id": 11924, "archetype_id": "gogogo", "is_rule_override": 0}
 {"card_id": 11926, "archetype_id": "gyarakushii", "is_rule_override": 0}
 {"card_id": 11926, "archetype_id": "waamu", "is_rule_override": 0}
+{"card_id": 11927, "archetype_id": "raanoyokushinryuu", "is_rule_override": 0}
 {"card_id": 11929, "archetype_id": "reddoaizu", "is_rule_override": 0}
 {"card_id": 11930, "archetype_id": "hiiroo", "is_rule_override": 0}
 {"card_id": 11930, "archetype_id": "masukudohiiroo", "is_rule_override": 0}
@@ -5128,6 +5132,7 @@
 {"card_id": 12990, "archetype_id": "dainamisuto", "is_rule_override": 0}
 {"card_id": 12991, "archetype_id": "sefira", "is_rule_override": 0}
 {"card_id": 12994, "archetype_id": "dasuton", "is_rule_override": 0}
+{"card_id": 12995, "archetype_id": "genouryuu", "is_rule_override": 0}
 {"card_id": 12996, "archetype_id": "gandora", "is_rule_override": 0}
 {"card_id": 12997, "archetype_id": "antiiku_gia", "is_rule_override": 0}
 {"card_id": 13016, "archetype_id": "diidii", "is_rule_override": 0}
@@ -5357,6 +5362,7 @@
 {"card_id": 13290, "archetype_id": "seiibutsu", "is_rule_override": 0}
 {"card_id": 13291, "archetype_id": "metafaizu", "is_rule_override": 0}
 {"card_id": 13296, "archetype_id": "ojama", "is_rule_override": 0}
+{"card_id": 13301, "archetype_id": "vendetto", "is_rule_override": 0}
 {"card_id": 13304, "archetype_id": "diidii", "is_rule_override": 0}
 {"card_id": 13304, "archetype_id": "diidiidii", "is_rule_override": 0}
 {"card_id": 13307, "archetype_id": "kagerokubushuu", "is_rule_override": 0}
@@ -5464,6 +5470,7 @@
 {"card_id": 13443, "archetype_id": "seiibutsu", "is_rule_override": 0}
 {"card_id": 13445, "archetype_id": "goosutorikku", "is_rule_override": 0}
 {"card_id": 13446, "archetype_id": "deemon", "is_rule_override": 0}
+{"card_id": 13452, "archetype_id": "tindanguru", "is_rule_override": 0}
 {"card_id": 13459, "archetype_id": "sabuteraa", "is_rule_override": 0}
 {"card_id": 13460, "archetype_id": "koodo_tookaa", "is_rule_override": 0}
 {"card_id": 13461, "archetype_id": "howaito_oora", "is_rule_override": 0}
@@ -5843,6 +5850,7 @@
 {"card_id": 14004, "archetype_id": "ninja", "is_rule_override": 0}
 {"card_id": 14005, "archetype_id": "ninpou", "is_rule_override": 0}
 {"card_id": 14006, "archetype_id": "ninpou", "is_rule_override": 0}
+{"card_id": 14008, "archetype_id": "kauntaa", "is_rule_override": 0}
 {"card_id": 14009, "archetype_id": "nefutisu", "is_rule_override": 0}
 {"card_id": 14010, "archetype_id": "nefutisu", "is_rule_override": 0}
 {"card_id": 14011, "archetype_id": "nefutisu", "is_rule_override": 0}
@@ -5995,6 +6003,7 @@
 {"card_id": 14188, "archetype_id": "muunraito", "is_rule_override": 0}
 {"card_id": 14188, "archetype_id": "yuugou_fyuujon", "is_rule_override": 0}
 {"card_id": 14189, "archetype_id": "muunraito", "is_rule_override": 0}
+{"card_id": 14190, "archetype_id": "muunraito", "is_rule_override": 0}
 {"card_id": 14192, "archetype_id": "roozu", "is_rule_override": 0}
 {"card_id": 14192, "archetype_id": "roozu_doragon", "is_rule_override": 0}
 {"card_id": 14193, "archetype_id": "kaosu", "is_rule_override": 0}
@@ -6572,6 +6581,7 @@
 {"card_id": 14947, "archetype_id": "sentouki", "is_rule_override": 0}
 {"card_id": 14948, "archetype_id": "mayakashi", "is_rule_override": 0}
 {"card_id": 14949, "archetype_id": "teni", "is_rule_override": 0}
+{"card_id": 14951, "archetype_id": "teni", "is_rule_override": 0}
 {"card_id": 14952, "archetype_id": "madou", "is_rule_override": 0}
 {"card_id": 14952, "archetype_id": "reddoaizu", "is_rule_override": 0}
 {"card_id": 14953, "archetype_id": "buruuaizu", "is_rule_override": 0}
@@ -6668,6 +6678,7 @@
 {"card_id": 15062, "archetype_id": "madoruche", "is_rule_override": 0}
 {"card_id": 15063, "archetype_id": "witchikurafuto", "is_rule_override": 0}
 {"card_id": 15064, "archetype_id": "hooru", "is_rule_override": 0}
+{"card_id": 15067, "archetype_id": "attoigunisutaa", "is_rule_override": 0}
 {"card_id": 15068, "archetype_id": "jugan", "is_rule_override": 0}
 {"card_id": 15070, "archetype_id": "deemon", "is_rule_override": 0}
 {"card_id": 15075, "archetype_id": "purandorooru", "is_rule_override": 0}
@@ -6737,6 +6748,8 @@
 {"card_id": 15180, "archetype_id": "supiidoroido", "is_rule_override": 0}
 {"card_id": 15181, "archetype_id": "diidii", "is_rule_override": 0}
 {"card_id": 15182, "archetype_id": "mashinnaazu", "is_rule_override": 0}
+{"card_id": 15183, "archetype_id": "roido", "is_rule_override": 0}
+{"card_id": 15183, "archetype_id": "supiidoroido", "is_rule_override": 0}
 {"card_id": 15232, "archetype_id": "dennoukai", "is_rule_override": 0}
 {"card_id": 15233, "archetype_id": "dennoukai", "is_rule_override": 0}
 {"card_id": 15234, "archetype_id": "dennoukai", "is_rule_override": 0}
@@ -6818,6 +6831,7 @@
 {"card_id": 15326, "archetype_id": "purandorooru", "is_rule_override": 0}
 {"card_id": 15330, "archetype_id": "riakutaa", "is_rule_override": 0}
 {"card_id": 15331, "archetype_id": "gaadian", "is_rule_override": 0}
+{"card_id": 15334, "archetype_id": "bureizu_kyanon", "is_rule_override": 0}
 {"card_id": 15335, "archetype_id": "sennen", "is_rule_override": 0}
 {"card_id": 15336, "archetype_id": "taiyoushin", "is_rule_override": 0}
 {"card_id": 15337, "archetype_id": "kikou", "is_rule_override": 0}
@@ -7104,6 +7118,7 @@
 {"card_id": 15766, "archetype_id": "dennoukaimon", "is_rule_override": 0}
 {"card_id": 15767, "archetype_id": "souten", "is_rule_override": 0}
 {"card_id": 15768, "archetype_id": "yumemakyou", "is_rule_override": 0}
+{"card_id": 15772, "archetype_id": "senka", "is_rule_override": 0}
 {"card_id": 15773, "archetype_id": "myuutoria", "is_rule_override": 0}
 {"card_id": 15774, "archetype_id": "myuutoria", "is_rule_override": 0}
 {"card_id": 15775, "archetype_id": "myuutoria", "is_rule_override": 0}
@@ -7362,6 +7377,7 @@
 {"card_id": 16263, "archetype_id": "gunkan", "is_rule_override": 0}
 {"card_id": 16264, "archetype_id": "oopaatsu", "is_rule_override": 0}
 {"card_id": 16265, "archetype_id": "atorakushon", "is_rule_override": 0}
+{"card_id": 16270, "archetype_id": "sutaadasuto", "is_rule_override": 0}
 {"card_id": 16276, "archetype_id": "wookurai", "is_rule_override": 0}
 {"card_id": 16277, "archetype_id": "wookurai", "is_rule_override": 0}
 {"card_id": 16278, "archetype_id": "wookurai", "is_rule_override": 0}
@@ -7519,6 +7535,7 @@
 {"card_id": 16560, "archetype_id": "fuwandariizu", "is_rule_override": 0}
 {"card_id": 16561, "archetype_id": "fuwandariizu", "is_rule_override": 0}
 {"card_id": 16563, "archetype_id": "maken", "is_rule_override": 0}
+{"card_id": 16567, "archetype_id": "souken", "is_rule_override": 0}
 {"card_id": 16621, "archetype_id": "madou", "is_rule_override": 0}
 {"card_id": 16622, "archetype_id": "haapii", "is_rule_override": 0}
 {"card_id": 16628, "archetype_id": "biitoruupaa", "is_rule_override": 0}
@@ -7534,6 +7551,7 @@
 {"card_id": 16649, "archetype_id": "daikousha", "is_rule_override": 1}
 {"card_id": 16650, "archetype_id": "hyuperion", "is_rule_override": 0}
 {"card_id": 16651, "archetype_id": "daikousha", "is_rule_override": 0}
+{"card_id": 16656, "archetype_id": "biitoruupaa", "is_rule_override": 0}
 {"card_id": 16724, "archetype_id": "panku", "is_rule_override": 0}
 {"card_id": 16725, "archetype_id": "panku", "is_rule_override": 0}
 {"card_id": 16726, "archetype_id": "panku", "is_rule_override": 0}
@@ -7634,6 +7652,7 @@
 {"card_id": 16944, "archetype_id": "biitoruupaa", "is_rule_override": 0}
 {"card_id": 16945, "archetype_id": "biitoruupaa", "is_rule_override": 0}
 {"card_id": 16946, "archetype_id": "biitoruupaa", "is_rule_override": 0}
+{"card_id": 16949, "archetype_id": "dainorufia", "is_rule_override": 0}
 {"card_id": 17032, "archetype_id": "inzekutaa", "is_rule_override": 1}
 {"card_id": 17033, "archetype_id": "sentou", "is_rule_override": 1}
 {"card_id": 17034, "archetype_id": "sentou", "is_rule_override": 0}
@@ -7672,6 +7691,7 @@
 {"card_id": 17067, "archetype_id": "rakuin", "is_rule_override": 0}
 {"card_id": 17068, "archetype_id": "rakuin", "is_rule_override": 0}
 {"card_id": 17073, "archetype_id": "ekureshia", "is_rule_override": 0}
+{"card_id": 17074, "archetype_id": "toraiburigeedo", "is_rule_override": 0}
 {"card_id": 17105, "archetype_id": "nanbaazu", "is_rule_override": 0}
 {"card_id": 17106, "archetype_id": "sebunsu", "is_rule_override": 0}
 {"card_id": 17107, "archetype_id": "sebunsu", "is_rule_override": 0}
@@ -7971,6 +7991,7 @@
 {"card_id": 17660, "archetype_id": "jiigooremu", "is_rule_override": 0}
 {"card_id": 17661, "archetype_id": "jiigooremu", "is_rule_override": 0}
 {"card_id": 17662, "archetype_id": "jiigooremu", "is_rule_override": 1}
+{"card_id": 17663, "archetype_id": "gajetto", "is_rule_override": 0}
 {"card_id": 17664, "archetype_id": "jiigooremu", "is_rule_override": 0}
 {"card_id": 17727, "archetype_id": "hakamori", "is_rule_override": 0}
 {"card_id": 17728, "archetype_id": "apopisu", "is_rule_override": 0}
@@ -8173,6 +8194,7 @@
 {"card_id": 18227, "archetype_id": "morinoseijuu", "is_rule_override": 0}
 {"card_id": 18228, "archetype_id": "enseikishi", "is_rule_override": 1}
 {"card_id": 18228, "archetype_id": "seikishi", "is_rule_override": 1}
+{"card_id": 18231, "archetype_id": "purandorooru", "is_rule_override": 0}
 {"card_id": 18308, "archetype_id": "kowakuma", "is_rule_override": 0}
 {"card_id": 18309, "archetype_id": "kowakuma", "is_rule_override": 0}
 {"card_id": 18312, "archetype_id": "otoshiana", "is_rule_override": 0}
@@ -8297,6 +8319,7 @@
 {"card_id": 18538, "archetype_id": "resukyuu_eesu", "is_rule_override": 1}
 {"card_id": 18539, "archetype_id": "dainorufia", "is_rule_override": 0}
 {"card_id": 18540, "archetype_id": "yuugou_fyuujon", "is_rule_override": 0}
+{"card_id": 18544, "archetype_id": "hisui", "is_rule_override": 0}
 {"card_id": 18657, "archetype_id": "choujuumusha", "is_rule_override": 0}
 {"card_id": 18663, "archetype_id": "erementaruhiiroo", "is_rule_override": 0}
 {"card_id": 18663, "archetype_id": "hiiroo", "is_rule_override": 0}
@@ -8330,6 +8353,7 @@
 {"card_id": 18748, "archetype_id": "reshipi", "is_rule_override": 0}
 {"card_id": 18749, "archetype_id": "reshipi", "is_rule_override": 0}
 {"card_id": 18750, "archetype_id": "reshipi", "is_rule_override": 0}
+{"card_id": 18751, "archetype_id": "nuuberuzu", "is_rule_override": 0}
 {"card_id": 18788, "archetype_id": "shinkuro", "is_rule_override": 0}
 {"card_id": 18788, "archetype_id": "shinkuron", "is_rule_override": 0}
 {"card_id": 18789, "archetype_id": "shinkuro", "is_rule_override": 0}
@@ -8383,6 +8407,7 @@
 {"card_id": 18862, "archetype_id": "pyuarii", "is_rule_override": 0}
 {"card_id": 18863, "archetype_id": "mikanko", "is_rule_override": 0}
 {"card_id": 18864, "archetype_id": "otoshiana", "is_rule_override": 0}
+{"card_id": 18869, "archetype_id": "ruun", "is_rule_override": 0}
 {"card_id": 18908, "archetype_id": "saramangureito", "is_rule_override": 0}
 {"card_id": 18909, "archetype_id": "saramangureito", "is_rule_override": 0}
 {"card_id": 18910, "archetype_id": "saramangureito", "is_rule_override": 0}
@@ -8732,6 +8757,8 @@
 {"card_id": 19917, "archetype_id": "raika", "is_rule_override": 0}
 {"card_id": 19918, "archetype_id": "raitoroodo", "is_rule_override": 0}
 {"card_id": 19920, "archetype_id": "jibaku", "is_rule_override": 0}
+{"card_id": 19922, "archetype_id": "goorudo_puraido", "is_rule_override": 0}
+{"card_id": 19923, "archetype_id": "senchurion", "is_rule_override": 0}
 {"card_id": 19933, "archetype_id": "sentou", "is_rule_override": 1}
 {"card_id": 19933, "archetype_id": "sentouki", "is_rule_override": 1}
 {"card_id": 20034, "archetype_id": "hooru", "is_rule_override": 0}
@@ -8816,6 +8843,7 @@
 {"card_id": 20256, "archetype_id": "madoruche", "is_rule_override": 0}
 {"card_id": 20257, "archetype_id": "dominasu", "is_rule_override": 0}
 {"card_id": 20257, "archetype_id": "dominasu_paaji", "is_rule_override": 0}
+{"card_id": 20262, "archetype_id": "demonsumisu", "is_rule_override": 0}
 {"card_id": 20276, "archetype_id": "gyarakushii", "is_rule_override": 0}
 {"card_id": 20277, "archetype_id": "gyarakushii", "is_rule_override": 0}
 {"card_id": 20277, "archetype_id": "gyarakushiiaizu", "is_rule_override": 0}
@@ -8841,6 +8869,7 @@
 {"card_id": 20400, "archetype_id": "jibaku", "is_rule_override": 0}
 {"card_id": 20400, "archetype_id": "jibakushin", "is_rule_override": 0}
 {"card_id": 20401, "archetype_id": "antiiku_gia", "is_rule_override": 0}
+{"card_id": 20402, "archetype_id": "shaaku", "is_rule_override": 0}
 {"card_id": 20403, "archetype_id": "gimikku_papetto", "is_rule_override": 0}
 {"card_id": 20403, "archetype_id": "papetto", "is_rule_override": 0}
 {"card_id": 20405, "archetype_id": "entameiji", "is_rule_override": 0}
@@ -9546,6 +9575,7 @@
 {"card_id": 22176, "archetype_id": "deemon", "is_rule_override": 0}
 {"card_id": 22177, "archetype_id": "kuugadan", "is_rule_override": 0}
 {"card_id": 22178, "archetype_id": "yamii", "is_rule_override": 0}
+{"card_id": 22183, "archetype_id": "datenshi", "is_rule_override": 0}
 {"card_id": 22191, "archetype_id": "ekkusu_seibaa", "is_rule_override": 0}
 {"card_id": 22191, "archetype_id": "seibaa", "is_rule_override": 0}
 {"card_id": 22192, "archetype_id": "ekkusu_seibaa", "is_rule_override": 0}
@@ -9840,6 +9870,7 @@
 {"card_id": 23024, "archetype_id": "merufii", "is_rule_override": 0}
 {"card_id": 23025, "archetype_id": "kuraun_kuran", "is_rule_override": 0}
 {"card_id": 23026, "archetype_id": "otoshiana", "is_rule_override": 0}
+{"card_id": 23031, "archetype_id": "erufennootsu", "is_rule_override": 0}
 {"card_id": 23143, "archetype_id": "arukanafoosu", "is_rule_override": 0}
 {"card_id": 23144, "archetype_id": "genjuu", "is_rule_override": 0}
 {"card_id": 23145, "archetype_id": "jishakunosenshi", "is_rule_override": 1}
@@ -9864,6 +9895,13 @@
 {"card_id": 23175, "archetype_id": "hakai", "is_rule_override": 0}
 {"card_id": 23176, "archetype_id": "hakai", "is_rule_override": 0}
 {"card_id": 23302, "archetype_id": "morinoseijuu", "is_rule_override": 0}
+{"card_id": 23305, "archetype_id": "angelechy", "is_rule_override": 0}
+{"card_id": 23306, "archetype_id": "angelechy", "is_rule_override": 0}
+{"card_id": 23307, "archetype_id": "angelechy", "is_rule_override": 0}
+{"card_id": 23308, "archetype_id": "angelechy", "is_rule_override": 0}
+{"card_id": 23309, "archetype_id": "angelechy", "is_rule_override": 0}
+{"card_id": 23310, "archetype_id": "angelechy", "is_rule_override": 0}
+{"card_id": 23311, "archetype_id": "angelechy", "is_rule_override": 0}
 {"card_id": 23317, "archetype_id": "deemon", "is_rule_override": 0}
 {"card_id": 23318, "archetype_id": "deemon", "is_rule_override": 1}
 {"card_id": 23323, "archetype_id": "woriaa", "is_rule_override": 0}
@@ -9948,6 +9986,14 @@
 {"card_id": 23502, "archetype_id": "nanbaazu10x", "is_rule_override": 0}
 {"card_id": 23504, "archetype_id": "dominasu", "is_rule_override": 0}
 {"card_id": 23504, "archetype_id": "roozu", "is_rule_override": 0}
+{"card_id": 23521, "archetype_id": "kaosu", "is_rule_override": 0}
+{"card_id": 23522, "archetype_id": "angelechy", "is_rule_override": 0}
+{"card_id": 23523, "archetype_id": "angelechy", "is_rule_override": 0}
+{"card_id": 23524, "archetype_id": "angelechy", "is_rule_override": 0}
+{"card_id": 23525, "archetype_id": "angelechy", "is_rule_override": 0}
+{"card_id": 23526, "archetype_id": "angelechy", "is_rule_override": 0}
+{"card_id": 23527, "archetype_id": "angelechy", "is_rule_override": 0}
+{"card_id": 23528, "archetype_id": "angelechy", "is_rule_override": 0}
 {"card_id": 23532, "archetype_id": "seneto", "is_rule_override": 0}
 {"card_id": 23533, "archetype_id": "seneto", "is_rule_override": 0}
 {"card_id": 23534, "archetype_id": "seneto", "is_rule_override": 0}
@@ -10020,6 +10066,8 @@
 {"card_id": 23837, "archetype_id": "riinzerumu", "is_rule_override": 0}
 {"card_id": 23838, "archetype_id": "riinzerumu", "is_rule_override": 0}
 {"card_id": 23839, "archetype_id": "riinzerumu", "is_rule_override": 0}
+{"card_id": 23841, "archetype_id": "raanoyokushinryuu", "is_rule_override": 0}
+{"card_id": 23841, "archetype_id": "taiyoushin", "is_rule_override": 0}
 {"card_id": 23842, "archetype_id": "taiyoushin", "is_rule_override": 0}
 {"card_id": 23843, "archetype_id": "amazonesu", "is_rule_override": 0}
 {"card_id": 23844, "archetype_id": "haapii", "is_rule_override": 0}
@@ -10081,14 +10129,19 @@
 {"card_id": 24015, "archetype_id": "marinsesu", "is_rule_override": 0}
 {"card_id": 24016, "archetype_id": "marinsesu", "is_rule_override": 0}
 {"card_id": 24017, "archetype_id": "marinsesu", "is_rule_override": 0}
+{"card_id": 24018, "archetype_id": "haato", "is_rule_override": 0}
+{"card_id": 24018, "archetype_id": "marinsesu", "is_rule_override": 0}
 {"card_id": 24019, "archetype_id": "haato", "is_rule_override": 0}
 {"card_id": 24019, "archetype_id": "marinsesu", "is_rule_override": 0}
 {"card_id": 24020, "archetype_id": "marinsesu", "is_rule_override": 0}
+{"card_id": 24021, "archetype_id": "marinsesu", "is_rule_override": 0}
+{"card_id": 24022, "archetype_id": "goosutorikku", "is_rule_override": 0}
 {"card_id": 24023, "archetype_id": "goosutorikku", "is_rule_override": 0}
 {"card_id": 24024, "archetype_id": "goosutorikku", "is_rule_override": 0}
 {"card_id": 24025, "archetype_id": "goosutorikku", "is_rule_override": 0}
 {"card_id": 24026, "archetype_id": "goosutorikku", "is_rule_override": 0}
 {"card_id": 24027, "archetype_id": "goosutorikku", "is_rule_override": 0}
+{"card_id": 24028, "archetype_id": "goosutorikku", "is_rule_override": 0}
 {"card_id": 24035, "archetype_id": "kauntaa", "is_rule_override": 0}
 {"card_id": 900001, "archetype_id": "arukanafoosu", "is_rule_override": 0}
 {"card_id": 900002, "archetype_id": "arukanafoosu", "is_rule_override": 0}

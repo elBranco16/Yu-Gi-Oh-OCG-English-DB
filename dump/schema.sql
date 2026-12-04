@@ -64,6 +64,17 @@ CREATE TABLE "gba_cards" (
                         overriden_check INTEGER NOT NULL DEFAULT 0
                     );
 
+CREATE TABLE "lore_terms" (
+                        term_id TEXT PRIMARY KEY,
+                        series TEXT NOT NULL,
+                        category TEXT NOT NULL,
+                        ja_base TEXT,
+                        ja_kana TEXT,
+                        ocg_name TEXT NOT NULL,
+                        tcg_dub_name TEXT,
+                        en_legacy_terms TEXT
+                    );
+
 CREATE TABLE rush_card_series (
                 card_id INTEGER NOT NULL,
                 series_id TEXT NOT NULL,
@@ -134,6 +145,16 @@ CREATE INDEX idx_gba_cards_ja_base ON gba_cards(ja_base);
 CREATE INDEX idx_gba_cards_ocg_name ON gba_cards(ocg_name);
 
 CREATE INDEX idx_gba_cards_tcg_name ON gba_cards(tcg_name);
+
+CREATE INDEX idx_lore_terms_category ON lore_terms(category);
+
+CREATE INDEX idx_lore_terms_en_legacy ON lore_terms(en_legacy_terms);
+
+CREATE INDEX idx_lore_terms_ocg_name ON lore_terms(ocg_name);
+
+CREATE INDEX idx_lore_terms_series ON lore_terms(series);
+
+CREATE INDEX idx_lore_terms_tcg_dub_name ON lore_terms(tcg_dub_name);
 
 CREATE INDEX idx_rush_card_series_card ON rush_card_series(card_id);
 
