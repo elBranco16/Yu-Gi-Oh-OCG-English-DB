@@ -22,23 +22,23 @@
 {"term_id": "conquerors_coin", "series": "ZEXAL", "category": "item", "ja_base": "覇者のコイン", "ja_kana": null, "ocg_name": "Conqueror's Coin", "tcg_dub_name": "King's Coin", "en_legacy_terms": null}
 {"term_id": "cyber_art_reverse", "series": "GX", "category": "item", "ja_base": null, "ja_kana": null, "ocg_name": "Cyber Art Reverse", "tcg_dub_name": "Underworld Deck", "en_legacy_terms": null}
 {"term_id": "d_gazer", "series": "ZEXAL", "category": "item", "ja_base": "Ｄ－ゲイザー", "ja_kana": null, "ocg_name": "D-Gazer", "tcg_dub_name": "Duel Gazer", "en_legacy_terms": null}
-{"term_id": "d_wheel", "series": "Shared", "category": "item", "ja_base": null, "ja_kana": "Ｄ・ホイール", "ocg_name": "D-Wheel", "tcg_dub_name": "Duel Runner", "en_legacy_terms": null}
+{"term_id": "d_wheel", "series": "5D's", "category": "item", "ja_base": null, "ja_kana": "Ｄ・ホイール", "ocg_name": "D-Wheel", "tcg_dub_name": "Duel Runner", "en_legacy_terms": null}
 {"term_id": "dark_coliseum", "series": "DM", "category": "location", "ja_base": "闇のコロシアム", "ja_kana": null, "ocg_name": "Dark Coliseum", "tcg_dub_name": "Shadow Coliseum", "en_legacy_terms": null}
 {"term_id": "dark_item", "series": "GX", "category": "item", "ja_base": "闇のアイテム", "ja_kana": null, "ocg_name": "Dark Item", "tcg_dub_name": "Shadow Charm", "en_legacy_terms": null}
 {"term_id": "dark_mark", "series": "5D's", "category": "item", "ja_base": null, "ja_kana": null, "ocg_name": "Dark Mark", "tcg_dub_name": "Mark of the Shadows", "en_legacy_terms": null}
 {"term_id": "dark_rush_duel_tournament", "series": "SEVENS", "category": "event", "ja_base": null, "ja_kana": null, "ocg_name": "Dark Rush Duel Tournament", "tcg_dub_name": "Super Secret Rush Duel Tournament", "en_legacy_terms": null}
 {"term_id": "death_belt", "series": "GX", "category": "item", "ja_base": null, "ja_kana": null, "ocg_name": "Death-Belt", "tcg_dub_name": "Bio-Band", "en_legacy_terms": null}
 {"term_id": "death_t", "series": "DM", "category": "location", "ja_base": "ＤＥＡＴＨ－Ｔ", "ja_kana": null, "ocg_name": "Death-T", "tcg_dub_name": "Doom-T", "en_legacy_terms": null}
-{"term_id": "detention_center", "series": "Shared", "category": "location", "ja_base": "収容所", "ja_kana": "しゅうようじょ", "ocg_name": "Detention Center", "tcg_dub_name": "The Facility", "en_legacy_terms": null}
+{"term_id": "detention_center", "series": "5D's", "category": "location", "ja_base": "収容所", "ja_kana": "しゅうようじょ", "ocg_name": "Detention Center", "tcg_dub_name": "The Facility", "en_legacy_terms": null}
 {"term_id": "dimension_highway", "series": "ARC-V", "category": "location", "ja_base": null, "ja_kana": null, "ocg_name": "Dimension Highway", "tcg_dub_name": "Multiverse Speedway", "en_legacy_terms": null}
 {"term_id": "dragon_birthmark", "series": "5D's", "category": "item", "ja_base": "竜の痣", "ja_kana": null, "ocg_name": "Dragon Birthmark", "tcg_dub_name": "Mark of the Dragon", "en_legacy_terms": null}
-{"term_id": "duel_academia", "series": "Shared", "category": "location", "ja_base": null, "ja_kana": "デュエル・アカデミア", "ocg_name": "Duel Academia", "tcg_dub_name": "Duel Academy", "en_legacy_terms": null}
+{"term_id": "duel_academia", "series": "GX", "category": "location", "ja_base": null, "ja_kana": "デュエル・アカデミア", "ocg_name": "Duel Academia", "tcg_dub_name": "Duel Academy", "en_legacy_terms": null}
 {"term_id": "duel_academia_arctic_school", "series": "GX", "category": "location", "ja_base": "アークティック校", "ja_kana": null, "ocg_name": "Arctic School", "tcg_dub_name": "North Academy", "en_legacy_terms": null}
 {"term_id": "duel_academia_east_school", "series": "GX", "category": "location", "ja_base": "イースト校", "ja_kana": null, "ocg_name": "East School", "tcg_dub_name": "East Academy", "en_legacy_terms": null}
 {"term_id": "duel_dinosaur_research_club", "series": "SEVENS", "category": "group", "ja_base": "デュエル恐竜研究クラブ", "ja_kana": "デュエルきょうりゅうけんきゅうクラブ", "ocg_name": "Duel Dinosaur Research Club", "tcg_dub_name": "Duel Dinosaur Club", "en_legacy_terms": null}
 {"term_id": "duel_glove", "series": "DM", "category": "item", "ja_base": null, "ja_kana": "デュエル・グローブ", "ocg_name": "Duel Glove", "tcg_dub_name": "Dueling Glove", "en_legacy_terms": "Dueling Gauntlet"}
 {"term_id": "duel_lane", "series": "5D's", "category": "location", "ja_base": null, "ja_kana": "デュエルレーン", "ocg_name": "Duel Lane", "tcg_dub_name": "Combat Lane", "en_legacy_terms": null}
-{"term_id": "duel_lodge", "series": "Shared", "category": "location", "ja_base": "決闘庵", "ja_kana": "デュエルあん", "ocg_name": "Duel Lodge", "tcg_dub_name": "Duel Sanctuary", "en_legacy_terms": null}
+{"term_id": "duel_lodge", "series": "ZEXAL", "category": "location", "ja_base": "決闘庵", "ja_kana": "デュエルあん", "ocg_name": "Duel Lodge", "tcg_dub_name": "Duel Sanctuary", "en_legacy_terms": null}
 {"term_id": "duel_mad_scientists", "series": "SEVENS", "category": "group", "ja_base": null, "ja_kana": "デュエルマッドサイエンティスツ", "ocg_name": "Duel Mad Scientists", "tcg_dub_name": "Brain Animals", "en_legacy_terms": null}
 {"term_id": "duel_monsters_national_tournament", "series": "DM", "category": "event", "ja_base": "ュエルモンスターズ全国トーナメント大会", "ja_kana": null, "ocg_name": "Duel Monsters National Tournament", "tcg_dub_name": "Duel Monsters Championship", "en_legacy_terms": null}
 {"term_id": "duel_of_darkness", "series": "Shared", "category": "concept", "ja_base": null, "ja_kana": null, "ocg_name": "Duel of Darkness", "tcg_dub_name": "Shadow Duel", "en_legacy_terms": null}
@@ -56,10 +56,10 @@
 {"term_id": "goha_company", "series": "GO RUSH!!", "category": "group", "ja_base": "ゴーハ堂", "ja_kana": "ゴーハどう", "ocg_name": "Goha Company", "tcg_dub_name": "Goha Ventures", "en_legacy_terms": null}
 {"term_id": "goha_corporation", "series": "SEVENS", "category": "group", "ja_base": "ゴーハ社", "ja_kana": "ゴーハしゃ", "ocg_name": "Goha Corporation", "tcg_dub_name": "Goha Enterprises", "en_legacy_terms": null}
 {"term_id": "ikebana_club", "series": "ZEXAL", "category": "group", "ja_base": null, "ja_kana": null, "ocg_name": "Ikebana Club", "tcg_dub_name": "Floral Design Club", "en_legacy_terms": null}
-{"term_id": "industrial_illusion", "series": "Shared", "category": "group", "ja_base": null, "ja_kana": "インダストリアル・イリュージョン", "ocg_name": "Industrial Illusion", "tcg_dub_name": "Industrial Illusions", "en_legacy_terms": null}
+{"term_id": "industrial_illusion", "series": "DM", "category": "group", "ja_base": null, "ja_kana": "インダストリアル・イリュージョン", "ocg_name": "Industrial Illusion", "tcg_dub_name": "Industrial Illusions", "en_legacy_terms": null}
 {"term_id": "insect_duel_club", "series": "SEVENS", "category": "group", "ja_base": null, "ja_kana": null, "ocg_name": "Insect Duel Club", "tcg_dub_name": "Battle Bug Club", "en_legacy_terms": null}
 {"term_id": "jet_black_world", "series": "GX", "category": "location", "ja_base": "漆黒の世界", "ja_kana": null, "ocg_name": "Jet-Black World", "tcg_dub_name": "Darkness Duel World", "en_legacy_terms": null}
-{"term_id": "kaiba_corporation", "series": "Shared", "category": "group", "ja_base": "海馬コーポレイション", "ja_kana": "かいばコーポレイション", "ocg_name": "Kaiba Corporation", "tcg_dub_name": "KaibaCorp", "en_legacy_terms": null}
+{"term_id": "kaiba_corporation", "series": "DM", "category": "group", "ja_base": "海馬コーポレイション", "ja_kana": "かいばコーポレイション", "ocg_name": "Kaiba Corporation", "tcg_dub_name": "KaibaCorp", "en_legacy_terms": null}
 {"term_id": "kamijo_gear_company", "series": "SEVENS", "category": "group", "ja_base": null, "ja_kana": "カミジョウ・ギヤ・カンパニー", "ocg_name": "Kamijo Gear Company", "tcg_dub_name": "Kallister Gears", "en_legacy_terms": null}
 {"term_id": "kappa_heavenly_cleaning", "series": "GO RUSH!!", "category": "location", "ja_base": "カッパ天国クリーニング", "ja_kana": null, "ocg_name": "Kappa Heavenly Cleaning", "tcg_dub_name": "Kappa Cleaners", "en_legacy_terms": null}
 {"term_id": "kc_grand_prix", "series": "DM", "category": "event", "ja_base": "ＫＣシーグランプリ", "ja_kana": "ケイシーグランプリ", "ocg_name": "KC Grand Prix", "tcg_dub_name": "Grand Championship", "en_legacy_terms": null}
@@ -81,7 +81,7 @@
 {"term_id": "moment", "series": "5D's", "category": "item", "ja_base": null, "ja_kana": null, "ocg_name": "Moment", "tcg_dub_name": "Ener-D", "en_legacy_terms": "Enerdy"}
 {"term_id": "moment_investigation", "series": "5D's", "category": "group", "ja_base": null, "ja_kana": null, "ocg_name": "Moment Investigation and Development Section", "tcg_dub_name": "Reactor Research Division", "en_legacy_terms": null}
 {"term_id": "muscle_hunters", "series": "DM", "category": "group", "ja_base": null, "ja_kana": "マッスルハンター", "ocg_name": "Muscle Hunters", "tcg_dub_name": "Venoms", "en_legacy_terms": null}
-{"term_id": "neo_domino_city", "series": "Shared", "category": "location", "ja_base": "ネオ童実野シティ", "ja_kana": "ネオどみのシティ", "ocg_name": "Neo Domino City", "tcg_dub_name": "New Domino City", "en_legacy_terms": null}
+{"term_id": "neo_domino_city", "series": "5D's", "category": "location", "ja_base": "ネオ童実野シティ", "ja_kana": "ネオどみのシティ", "ocg_name": "Neo Domino City", "tcg_dub_name": "New Domino City", "en_legacy_terms": null}
 {"term_id": "niko_niko_duel_school", "series": "ARC-V", "category": "location", "ja_base": null, "ja_kana": null, "ocg_name": "Niko Niko Duel School", "tcg_dub_name": "Super Duelist School", "en_legacy_terms": null}
 {"term_id": "numbers_club", "series": "ZEXAL", "category": "group", "ja_base": null, "ja_kana": "ナンバーズ・クラブ", "ocg_name": "Numbers Club", "tcg_dub_name": "Super Secret Number Card Investigation Club", "en_legacy_terms": "S.S.N.I.C."}
 {"term_id": "nyakayoshi", "series": "GO RUSH!!", "category": "location", "ja_base": null, "ja_kana": "ニャカヨシ", "ocg_name": "Nyakayoshi", "tcg_dub_name": "Planet Meowmeowmeow", "en_legacy_terms": null}

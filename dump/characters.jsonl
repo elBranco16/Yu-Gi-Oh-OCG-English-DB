@@ -45,7 +45,7 @@
 {"character_id": "braun_honya", "series": "SEVENS", "ja_base": "本屋 ブラウン", "ja_kana": "ほんや ブラウン", "ocg_name": "Braun Honya", "tcg_dub_name": "Booster Page", "aliases": []}
 {"character_id": "brave", "series": "5D's", "ja_base": null, "ja_kana": "ブレイブ", "ocg_name": "Brave", "tcg_dub_name": "Broder", "aliases": []}
 {"character_id": "burning_toramaru", "series": "ZEXAL", "ja_base": "バーニング虎丸", "ja_kana": "バーニングとらまる", "ocg_name": "Burning Toramaru", "tcg_dub_name": "Tricky Tommy Noble", "aliases": []}
-{"character_id": "card_majin", "series": "DM", "ja_base": "カード魔神", "ja_kana": "カードまじん", "ocg_name": "Card Majin", "tcg_dub_name": "DarkNite", "aliases": [{"type": "persona", "ocg": "Nitemare", "tcg": "Card Majin (true form)"}]}
+{"character_id": "card_majin", "series": "DM", "ja_base": "カード魔神", "ja_kana": "カードまじん", "ocg_name": "Card Majin", "tcg_dub_name": "DarkNite", "aliases": [{"type": "persona", "ocg": "Card Majin (true form)", "tcg": "Nitemare"}]}
 {"character_id": "carefree_academy_student", "series": "Game", "ja_base": "のんびり学園生", "ja_kana": "のんびりがくえんせい", "ocg_name": "Carefree Academy Student", "tcg_dub_name": "Mia", "aliases": []}
 {"character_id": "carly_nagisa", "series": "5D's", "ja_base": "カーリー渚", "ja_kana": "カーリーなぎさ", "ocg_name": "Carly Nagisa", "tcg_dub_name": "Carly Carmine", "aliases": [{"type": "persona", "ocg": "DS Carly Nagisa", "tcg": "Dark Signer Carly Carmine"}]}
 {"character_id": "carly_nanosa", "series": "5D's", "ja_base": null, "ja_kana": "カーリー なのさ", "ocg_name": "Carly Nanosa", "tcg_dub_name": "Carly Carmen", "aliases": []}
@@ -72,7 +72,7 @@
 {"character_id": "daimon", "series": "DM", "ja_base": "大門", "ja_kana": "だいもん", "ocg_name": "Daimon", "tcg_dub_name": "Hobson", "aliases": []}
 {"character_id": "daisuke_katagiri", "series": "ZEXAL", "ja_base": "片桐 大輔", "ja_kana": "かたぎリ だいすけ", "ocg_name": "Daisuke Katagiri", "tcg_dub_name": "Devon Knox", "aliases": []}
 {"character_id": "daitokuji", "series": "GX", "ja_base": "大徳寺", "ja_kana": "だいとくじ", "ocg_name": "Daitokuji", "tcg_dub_name": "Lyman Banner", "aliases": []}
-{"character_id": "damas", "series": "GO RUSH!!", "ja_base": null, "ja_kana": "ダマス", "ocg_name": "Damas", "tcg_dub_name": "Deceptus", "aliases": [{"type": "persona", "ocg": "Nomurandamas", "tcg": "Nostradeceptus"}]}
+{"character_id": "damas", "series": "GO RUSH!!", "ja_base": null, "ja_kana": "ダマス", "ocg_name": "Damas", "tcg_dub_name": "Deceptus", "aliases": []}
 {"character_id": "dark_bakura", "series": "DM", "ja_base": "闇の獏良", "ja_kana": "やみのばくら", "ocg_name": "Dark Bakura", "tcg_dub_name": "Yami Bakura", "aliases": []}
 {"character_id": "dark_marik", "series": "DM", "ja_base": "闇マリク", "ja_kana": "やみマリク", "ocg_name": "Dark Marik", "tcg_dub_name": "Yami Marik", "aliases": []}
 {"character_id": "dark_yugi", "series": "DM", "ja_base": "闇遊戯", "ja_kana": "やみゆうぎ", "ocg_name": "Dark Yugi", "tcg_dub_name": "Yami Yugi", "aliases": []}
@@ -131,7 +131,7 @@
 {"character_id": "gentleman", "series": "GX", "ja_base": "紳士", "ja_kana": "しんし", "ocg_name": "Gentleman", "tcg_dub_name": "Zane's sponsor", "aliases": []}
 {"character_id": "getta_taira", "series": "SEVENS", "ja_base": "平 月太", "ja_kana": "たいら げった", "ocg_name": "Getta Taira", "tcg_dub_name": "Tyler Getz", "aliases": []}
 {"character_id": "ghost_kotsuzuka", "series": "DM", "ja_base": "ゴースト骨塚", "ja_kana": "ゴーストこつづか", "ocg_name": "Ghost Kotsuzuka", "tcg_dub_name": "Bonz", "aliases": []}
-{"character_id": "ghouls", "series": "DM", "ja_base": null, "ja_kana": "グールズ", "ocg_name": "Ghouls", "tcg_dub_name": "Rare Hunters", "aliases": []}
+{"character_id": "ghouls", "series": "DM", "ja_base": null, "ja_kana": "グール", "ocg_name": "Ghoul", "tcg_dub_name": "Rare Hunter", "aliases": []}
 {"character_id": "gibumi_purisaki", "series": "SEVENS", "ja_base": "プリ崎 ギブ美", "ja_kana": "プリさき ギブみ", "ocg_name": "Gibumi Purisaki", "tcg_dub_name": "Gwendoline Purdy", "aliases": []}
 {"character_id": "giese_hunt", "series": "GX", "ja_base": null, "ja_kana": "ギース・ハント", "ocg_name": "Giese Hunt", "tcg_dub_name": "Trapper", "aliases": []}
 {"character_id": "giragu", "series": "ZEXAL", "ja_base": null, "ja_kana": "ギラグ", "ocg_name": "Giragu", "tcg_dub_name": "Girag", "aliases": []}
@@ -312,6 +312,7 @@
 {"character_id": "masato_danzai", "series": "ZEXAL", "ja_base": "壇財 正人", "ja_kana": "だんざい まさと", "ocg_name": "Masato Danzai", "tcg_dub_name": "Max Daniels", "aliases": []}
 {"character_id": "masaya_nakamura", "series": "5D's", "ja_base": "中村 マサヤ", "ja_kana": "なかむら マサヤ", "ocg_name": "Masaya Nakamura", "tcg_dub_name": "Rio", "aliases": []}
 {"character_id": "mask_of_darkness", "series": "DM", "ja_base": "闇の仮面", "ja_kana": "やみのかめん", "ocg_name": "Mask of Darkness", "tcg_dub_name": "Umbra", "aliases": []}
+{"character_id": "mask_of_light", "series": "DM", "ja_base": "光の仮面", "ja_kana": "ひかりのかめん", "ocg_name": "Mask of Light", "tcg_dub_name": "Lumis", "aliases": []}
 {"character_id": "masumi_kotsu", "series": "ARC-V", "ja_base": "光津 真澄", "ja_kana": "こうつ ますみ", "ocg_name": "Masumi Kotsu", "tcg_dub_name": "Julia Krystal", "aliases": []}
 {"character_id": "mathematica", "series": "GX", "ja_base": null, "ja_kana": "マティマティカ", "ocg_name": "Mathematica", "tcg_dub_name": "Mathmatica", "aliases": []}
 {"character_id": "mature_boy", "series": "Game", "ja_base": "大人びた男の子", "ja_kana": "おとなびたおとこのこ", "ocg_name": "Mature Boy", "tcg_dub_name": "Nick", "aliases": []}
@@ -337,7 +338,7 @@
 {"character_id": "misty_lola", "series": "5D's", "ja_base": null, "ja_kana": "ミスティ・ローラ", "ocg_name": "Misty Lola", "tcg_dub_name": "Misty Tredwell", "aliases": []}
 {"character_id": "mitsuhiro_kaneda", "series": "GX", "ja_base": "金田 光弘", "ja_kana": "かねだ みつひろ", "ocg_name": "Mitsuhiro Kaneda", "tcg_dub_name": "Hayden", "aliases": []}
 {"character_id": "mitsuko_hiramori", "series": "GO RUSH!!", "ja_base": "平森 みつ子", "ja_kana": "ひらもり みつこ", "ocg_name": "Mitsuko Hiramori", "tcg_dub_name": "Terza Flatwood", "aliases": []}
-{"character_id": "mitsuo", "series": "GX", "ja_base": null, "ja_kana": "ミツオ", "ocg_name": "Mitsuo", "tcg_dub_name": "Pierre", "aliases": [{"type": "nickname", "ocg": "the Boy", "tcg": "the Gambler"}]}
+{"character_id": "mitsuo", "series": "GX", "ja_base": null, "ja_kana": "ミツオ", "ocg_name": "Mitsuo", "tcg_dub_name": "Pierre", "aliases": [{"type": "nickname", "ocg": "The Boy", "tcg": "The Gambler"}]}
 {"character_id": "mitsuru_ayanokoji", "series": "GX", "ja_base": "綾小路 ミツル", "ja_kana": "あやのこうじ ミツル", "ocg_name": "Mitsuru Ayanokoji", "tcg_dub_name": "Harrington Rosewood", "aliases": []}
 {"character_id": "miyako_kawai", "series": "5D's", "ja_base": "河合 都", "ja_kana": "かわい みやこ", "ocg_name": "Miyako Kawai", "tcg_dub_name": "Edith", "aliases": []}
 {"character_id": "mizael", "series": "ZEXAL", "ja_base": null, "ja_kana": "ミザエル", "ocg_name": "Mizael", "tcg_dub_name": "Mizar", "aliases": []}
@@ -377,7 +378,7 @@
 {"character_id": "noa_kaiba", "series": "DM", "ja_base": "海馬乃亜", "ja_kana": "かいばのあ", "ocg_name": "Noa Kaiba", "tcg_dub_name": "Noah Kaiba", "aliases": []}
 {"character_id": "noboru_gongenzaka", "series": "ARC-V", "ja_base": "権現坂 昇", "ja_kana": "ごんげんざか のぼる", "ocg_name": "Noboru Gongenzaka", "tcg_dub_name": "Gong Strong", "aliases": []}
 {"character_id": "nobuko_narita", "series": "5D's", "ja_base": "成田 伸子", "ja_kana": "なりた のぶこ", "ocg_name": "Nobuko Narita", "tcg_dub_name": "Nataly", "aliases": []}
-{"character_id": "nomura", "series": "GO RUSH!!", "ja_base": "野村", "ja_kana": "のむら", "ocg_name": "Nomura", "tcg_dub_name": "Nostra", "aliases": []}
+{"character_id": "nomura", "series": "GO RUSH!!", "ja_base": "野村", "ja_kana": "のむら", "ocg_name": "Nomura", "tcg_dub_name": "Nostra", "aliases": [{"type": "persona", "ocg": "Nomurandamas", "tcg": "Nostradeceptus"}]}
 {"character_id": "noodle_sorako", "series": "SEVENS", "ja_base": "ヌードル 宇宙子", "ja_kana": "ヌードル そらこ", "ocg_name": "Noodle Sorako", "tcg_dub_name": "Celestia Noodlina", "aliases": []}
 {"character_id": "noriko_ishihara", "series": "5D's", "ja_base": "石原 法子", "ja_kana": "いしはら のりこ", "ocg_name": "Noriko Ishihara", "tcg_dub_name": "Disa", "aliases": []}
 {"character_id": "numbers_96", "series": "Game", "ja_base": "Ｎｏ．９６", "ja_kana": "ナンバーズ９６", "ocg_name": "Numbers 96", "tcg_dub_name": "Number 96", "aliases": []}
@@ -472,6 +473,7 @@
 {"character_id": "schrodinger_nekoyama", "series": "SEVENS", "ja_base": "猫山 シュレディンガー", "ja_kana": "ねこやま シュレディンガー", "ocg_name": "Schrödinger Nekoyama", "tcg_dub_name": "Kit Schrödinger", "aliases": []}
 {"character_id": "schubel_kayama", "series": "SEVENS", "ja_base": "加山 シュベール", "ja_kana": "かやま シュベール", "ocg_name": "Schubel Kayama", "tcg_dub_name": "Schubel Quill", "aliases": []}
 {"character_id": "seaside_muramoto", "series": "5D's", "ja_base": "シーサイド 村本", "ja_kana": "シーサイド むらもと", "ocg_name": "Seaside Muramoto", "tcg_dub_name": "Maki", "aliases": []}
+{"character_id": "sebastian", "series": "SEVENS", "ja_base": null, "ja_kana": "セバスチャン", "ocg_name": "Sebastian", "tcg_dub_name": "Seatbastian", "aliases": []}
 {"character_id": "seiko", "series": "GX", "ja_base": null, "ja_kana": "セイコ", "ocg_name": "Seiko", "tcg_dub_name": "Sadie", "aliases": []}
 {"character_id": "self_paced_student", "series": "Game", "ja_base": "マイペースな学生", "ja_kana": "マイペースながくせい", "ocg_name": "Self-Paced Student", "tcg_dub_name": "Hailey", "aliases": []}
 {"character_id": "semimaru", "series": "ZEXAL", "ja_base": "蝉丸", "ja_kana": "せみまる", "ocg_name": "Semimaru", "tcg_dub_name": "Erazor", "aliases": []}
