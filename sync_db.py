@@ -97,6 +97,44 @@ WIKI_PIPED_LINK_RE = re.compile(r"\[\[[^|\]]+\|([^\]]+)\]\]")
 WIKI_SIMPLE_LINK_RE = re.compile(r"\[\[([^\]]+)\]\]")
 WS_RE = re.compile(r"\s+")
 
+PEND_MARKER = "\n[Pendulum Effect]\n"
+_PRE_FIRST_EFFECT_RE = re.compile(r"([.)]) +①")
+_MID_FOLLOWING_HOPT_RE = re.compile(
+    r"([.)\"']) +(You can only (?:use|activate) [^①-⑩\n]+?following effects[^①-⑩\n]+? per turn[^①-⑩\n]*\.) +([①-⑩])"
+)
+_TRAILING_HOPT_RE = re.compile(
+    r"([.)\"']) +(You can (?:only (?:use|activate|Special Summon|apply)|activate up to \d+) "
+    r"(?:(?!\. You can )[^①-⑩\n])+? per (?:turn|Duel)[^①-⑩\n]*\.)$"
+)
+_HOPT_LINE_START_RE = re.compile(
+    r"^You can (?:only (?:use|activate|Special Summon|apply)|activate up to \d+) "
+)
+
+
+def format_ocg_card_text(text: str) -> str:
+    """Place pre-① non-effect conditions and HOPT clauses on their own lines (keeping ①②③ inline)."""
+    if not text:
+        return text
+    text = text.replace("\r\n", "\n").replace("\r", "\n")
+    if "[requirement]" in text.lower():
+        return text
+
+    def _fmt_box(box: str) -> str:
+        # 1. Pre-① non-effect conditions
+        box = _PRE_FIRST_EFFECT_RE.sub(r"\1\n①", box, count=1)
+        # 2. Mid-box "You can only use each of the following effects..." headers
+        box = _MID_FOLLOWING_HOPT_RE.sub(r"\1\n\2\n\3", box)
+        # 3. Trailing HOPT / per-turn / per-Duel restriction clauses (Option A: keep consecutive HOPTs on one line)
+        lines = box.split("\n")
+        if lines and not _HOPT_LINE_START_RE.match(lines[-1]):
+            lines[-1] = _TRAILING_HOPT_RE.sub(r"\1\n\2", lines[-1])
+        return "\n".join(lines)
+
+    if PEND_MARKER in text:
+        norm_box, pend_box = text.split(PEND_MARKER, 1)
+        return _fmt_box(norm_box) + PEND_MARKER + _fmt_box(pend_box)
+    return _fmt_box(text)
+
 
 def get_pk_columns(con: sqlite3.Connection, table: str) -> list[str]:
     rows = con.execute(f'PRAGMA table_info("{table}")').fetchall()
@@ -178,13 +216,22 @@ def export_db(db_path: Path) -> None:
 
             out_path = DUMP_DIR / f"{table}.jsonl"
             count = 0
+            text_updates: list[tuple[str, Any]] = []
             with out_path.open("w", encoding="utf-8", newline="\n") as f:
                 for row in con.execute(f'SELECT * FROM "{table}" ORDER BY {order_by}'):
                     obj = dict(zip(cols, row))
                     if table == "characters":
                         obj["aliases"] = aliases_by_char.get(obj["character_id"], [])
+                    elif table == "cards" and isinstance(obj.get("ocg_text"), str):
+                        formatted = format_ocg_card_text(obj["ocg_text"])
+                        if formatted != obj["ocg_text"]:
+                            obj["ocg_text"] = formatted
+                            text_updates.append((formatted, obj["id"]))
                     f.write(json.dumps(obj, ensure_ascii=False) + "\n")
                     count += 1
+            if text_updates:
+                con.executemany('UPDATE "cards" SET "ocg_text" = ? WHERE "id" = ?', text_updates)
+                con.commit()
             total_rows += count
             if table == "characters" and aliases_by_char:
                 alias_total = sum(len(v) for v in aliases_by_char.values())
@@ -444,6 +491,16 @@ def check_invariants(dump_dir: Path = DUMP_DIR) -> list[str]:
                 if isinstance(flag, bool) or flag not in (0, 1):
                     violations.append(f"{table}[{pk}].overriden_check: must be 0 or 1 (got {flag!r})")
 
+            if table == "cards":
+                ocg_text = row.get("ocg_text")
+                if isinstance(ocg_text, str):
+                    if "\r" in ocg_text:
+                        violations.append(f"{table}[{pk}].ocg_text: must use canonical LF (\\n), not CR/CRLF")
+                    elif format_ocg_card_text(ocg_text) != ocg_text:
+                        violations.append(
+                            f"{table}[{pk}].ocg_text: line breaks not normalized by format_ocg_card_text()"
+                        )
+
             if table == "card_archetypes":
                 flag = row.get("is_rule_override")
                 if isinstance(flag, bool) or flag not in (0, 1):
@@ -700,6 +757,8 @@ def write_jsonl(path: Path, rows: list[dict[str, Any]]) -> None:
     with path.open("w", encoding="utf-8", newline="\n") as f:
         for row in rows:
             ordered = {col: row.get(col) for col in columns}
+            if table == "cards" and isinstance(ordered.get("ocg_text"), str):
+                ordered["ocg_text"] = format_ocg_card_text(ordered["ocg_text"])
             f.write(json.dumps(ordered, ensure_ascii=False) + "\n")
 
 
